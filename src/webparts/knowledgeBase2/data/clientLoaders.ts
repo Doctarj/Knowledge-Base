@@ -9,6 +9,7 @@ const unwrap = <T,>(m: any): T => (m && m.default !== undefined ? m.default : m)
 export const CLIENT_LOADERS: Record<string, () => Promise<ClientTree>> = {
   'ARB': () => import(/* webpackChunkName: "kb-client-arb" */ './clients/ARB.json').then(m => unwrap<ClientTree>(m)),
   'BGR': () => import(/* webpackChunkName: "kb-client-bgr" */ './clients/BGR.json').then(m => unwrap<ClientTree>(m)),
+  'BOU': () => import(/* webpackChunkName: "kb-client-bou" */ './clients/BOU.json').then(m => unwrap<ClientTree>(m)),
   'CHG': () => import(/* webpackChunkName: "kb-client-chg" */ './clients/CHG.json').then(m => unwrap<ClientTree>(m)),
   'CMG': () => import(/* webpackChunkName: "kb-client-cmg" */ './clients/CMG.json').then(m => unwrap<ClientTree>(m)),
   'CWC': () => import(/* webpackChunkName: "kb-client-cwc" */ './clients/CWC.json').then(m => unwrap<ClientTree>(m)),

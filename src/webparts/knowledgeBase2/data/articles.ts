@@ -39,7 +39,7 @@ export const ARTICLES: KbArticle[] = [
    },
    {
     "type": "p",
-    "text": "Some clubs have designated individuals who are the only people allowed to submit these requests, whatever another employee’s position. Check the account authorization reference spreadsheet in TechTeamDocs before acting, and add new instructions to it when a club gives them."
+    "text": "Some clubs have designated individuals who are the only people allowed to submit these requests, whatever another employee’s position. Check the client’s Support Policies in this KB and the account authorization reference spreadsheet in TechTeamDocs before acting, and add new instructions to both when a club gives them."
    },
    {
     "type": "sub",
@@ -63,42 +63,6 @@ export const ARTICLES: KbArticle[] = [
    {
     "type": "p",
     "text": "At Royal Glenora Club a junior staff member asked us to disable a terminated employee’s account. We did it and also gave the junior employee the account’s new password. The request may have been legitimate, but the person had no authority to receive those credentials. This exposes clients to security, privacy, legal and HR risk."
-   }
-  ]
- },
- {
-  "id": "client-authorized-approvers",
-  "section": "policies",
-  "icon": "✅",
-  "title": "Client-Specific Authorized Approvers",
-  "summary": "Clubs where only named people may approve VPN, geoblock or account changes.",
-  "source": "Dan LeClerc, Support Manager",
-  "updated": "2026-10-01",
-  "blocks": [
-   {
-    "type": "p",
-    "text": "Some clubs have asked that certain changes are approved only by named people. Hold the change and ask for approval if a request comes from anyone else."
-   },
-   {
-    "type": "table",
-    "rows": [
-     [
-      "Club",
-      "Change type",
-      "Authorized approvers",
-      "Since"
-     ],
-     [
-      "Boulevard Club (BOU)",
-      "VPN access, geoblock exclusions",
-      "Greg MacNiel, Paul Morrell, Alena Miatlushka",
-      "2026-10-01"
-     ]
-    ]
-   },
-   {
-    "type": "note",
-    "text": "The full and current list is the account authorization reference spreadsheet in TechTeamDocs. Add new clubs here and there when a club gives new instructions."
    }
   ]
  },
@@ -194,7 +158,7 @@ export const ARTICLES: KbArticle[] = [
      "The traveller’s full UPN (e.g. john.smith@clientdomain.com).",
      "Exact departure date (start).",
      "Exact return date, when access is no longer needed (end).",
-     "Approval from an authorized person. At Boulevard Club only named approvers may approve; see \"Client-Specific Authorized Approvers\"."
+     "Approval from an authorized person. Some clubs allow only named approvers: check the client’s Support Policies (e.g. Boulevard Club)."
     ]
    },
    {
@@ -700,23 +664,8 @@ export const ARTICLES: KbArticle[] = [
     "text": "The COO sends this requirement to club controllers."
    },
    {
-    "type": "sub",
-    "text": "Club-specific arrangements"
-   },
-   {
-    "type": "table",
-    "rows": [
-     [
-      "Club",
-      "Arrangement",
-      "Date"
-     ],
-     [
-      "The Glencoe Club (GLC)",
-      "Desktops stay on and locked when not in use. Laptops stay on every Thursday overnight for scheduled maintenance and security updates. The CFO (Garrett Cook) communicates this to staff.",
-      "2026-12-01"
-     ]
-    ]
+    "type": "p",
+    "text": "Club-specific arrangements are in each client’s Support Policies (e.g. The Glencoe Club → Computers Powered On)."
    }
   ]
  },
@@ -887,13 +836,13 @@ export const ARTICLES: KbArticle[] = [
   "section": "security",
   "icon": "🔑",
   "title": "Passwords & Secrets: CSMS Secret Sharing Only",
-  "summary": "Zero tolerance: no passwords or secrets in emails, tickets or Teams. Send a Secret Sharing link.",
-  "source": "Justin Rideout (policy); Kanstantsin Famin asked for it in the KB",
-  "updated": "2026-07-01",
+  "summary": "Zero tolerance: no passwords or secrets in emails, tickets or Teams. Send an expiring Secret Sharing link.",
+  "source": "Justin Rideout (policy and Secret Sharing User Guide); Kanstantsin Famin asked for it in the KB",
+  "updated": "2026-07-08",
   "blocks": [
    {
     "type": "note",
-    "text": "All passwords and sensitive information shared with clients or colleagues must go through the Secret Sharing tool in CSMS. There is zero tolerance for passwords or secrets in emails, ticket comments, Teams messages and similar."
+    "text": "All passwords and sensitive information shared with clients or colleagues must go through Secret Sharing in CSMS (Support → Secret Sharing). There is zero tolerance for passwords or secrets in emails, ticket comments, Teams messages and similar: they stay in inboxes and message history forever."
    },
    {
     "type": "sub",
@@ -909,31 +858,106 @@ export const ARTICLES: KbArticle[] = [
    },
    {
     "type": "sub",
-    "text": "How to use it"
-   },
-   {
-    "type": "step",
-    "num": 1,
-    "text": "Open CSMS → Support → Secret Sharing."
-   },
-   {
-    "type": "step",
-    "num": 2,
-    "text": "Generate or paste the secret."
-   },
-   {
-    "type": "step",
-    "num": 3,
-    "text": "Set an expiry and a view limit."
-   },
-   {
-    "type": "step",
-    "num": 4,
-    "text": "Copy the link and send the link instead of the secret."
+    "text": "Step 1 — Generate or paste the secret"
    },
    {
     "type": "p",
-    "text": "The client sees a clean page with the value, and the link burns after it is viewed. The full guide is attached to the original announcement email."
+    "text": "The top card has three tabs. You can also skip them and paste your own value into the Secret field."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Tab",
+      "Use it for",
+      "Options"
+     ],
+     [
+      "Simple (Passphrase)",
+      "Passwords the user types by hand, e.g. logging in at the front desk",
+      "3–7 words, separator, add a number, capitalize"
+     ],
+     [
+      "Complex (Password)",
+      "Values that will be pasted: Wi-Fi keys, system account credentials",
+      "8–32 characters, upper case, numbers, symbols; strength bar"
+     ],
+     [
+      "Strength Checker",
+      "Checking an existing password",
+      "Length, entropy, estimated crack time and tips"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Click \"Use this passphrase/password ↓\" to push the value into the form."
+   },
+   {
+    "type": "sub",
+    "text": "Step 2 — Create the secure link"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Label (required): what it is, e.g. \"John’s new Windows password\". The recipient sees it on the reveal page.",
+     "Secret: the value itself (eye icon to check it).",
+     "Expiry: 1 hour, 4 hours, 24 hours, 3 days or 7 days.",
+     "Views: one-time only, up to 3, up to 10, or unlimited until expiry."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Both limits apply independently: whichever comes first ends the link."
+   },
+   {
+    "type": "note",
+    "text": "Recommended for passwords: one-time only + 24 hours (the default). The client gets a full business day and the link self-destructs on first view."
+   },
+   {
+    "type": "sub",
+    "text": "Step 3 — Share the link"
+   },
+   {
+    "type": "p",
+    "text": "Click Generate Secure Link, then Copy, and send the link by email, Teams or whatever channel you are using. The link is a random code with no information about the secret."
+   },
+   {
+    "type": "note",
+    "text": "Never send the secret and the label in the same message. Just send the link with a short note like \"Your new password is in this secure link.\""
+   },
+   {
+    "type": "sub",
+    "text": "What the recipient sees"
+   },
+   {
+    "type": "p",
+    "text": "A branded Club Support page with the label, the secret, a copy button, the expiry time (Toronto time zone) and a one-time notice. No login is needed. If the link was already viewed, expired or revoked, the page says so."
+   },
+   {
+    "type": "sub",
+    "text": "Managing your secrets"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Your Active Secrets (right side) lists everything you created, with status and view count.",
+     "Copy link: resend an active link without making a new one.",
+     "Revoke: kills a link within seconds, e.g. if it went to the wrong person.",
+     "Restore: creates a new link for a burned secret, only within a limited vault window."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Tips"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Recipient says the link doesn’t work: if it shows Burned it was already viewed; if the expiry is red it may have expired. Create a new link.",
+     "Same password for several people: set Views to the number of people instead of sending separate links.",
+     "Sent to the wrong address: revoke immediately."
+    ]
    }
   ]
  },
@@ -942,66 +966,187 @@ export const ARTICLES: KbArticle[] = [
   "section": "security",
   "icon": "🛡️",
   "title": "PAM Access: Privileged Access to Client Servers",
-  "summary": "All domain admin access goes through PAM in CSMS: ticket number, time-limited sessions, MFA.",
-  "source": "Justin Rideout (go-live 2026-07-08); CSMS update by Dakotah Makortoff",
+  "summary": "All domain admin access goes through PAM in CSMS: your CSI-* account, ticket reference, time-limited sessions.",
+  "source": "Justin Rideout (go-live 2026-07-08, PAM Access User Guide); CSMS update by Dakotah Makortoff",
   "updated": "2026-08-20",
   "blocks": [
    {
     "type": "note",
-    "text": "PAM Access in CSMS is the only supported way to get privileged (domain admin) access to client environments. The shared CSupport accounts are being disabled; do not rely on them. Microsoft 365 admin access is not part of PAM yet."
+    "text": "PAM Access in CSMS is the only supported way to get domain admin access to client Active Directory environments. The shared CSupport accounts are being disabled; do not rely on them. Microsoft 365 admin access is not part of PAM yet. If a club is not in PAM yet, it still uses its standard/legacy credentials."
    },
    {
     "type": "sub",
-    "text": "Rules"
+    "text": "How it works"
+   },
+   {
+    "type": "p",
+    "text": "Each technician has one AD account per client domain, named CSI-Firstname. It stays disabled with a random password between sessions. When you request access, CSMS generates a one-time session password, enables your CSI-* account and adds it to Domain Admins. When the session ends (revoked or expired) you are removed from the group, the account is disabled and the password is rotated."
    },
    {
     "type": "list",
     "items": [
-     "Every session needs a ticket number or reason. Have it ready before requesting access.",
-     "Sessions are time-limited and expire automatically. Request access when you are ready to start work.",
-     "MFA setup must be completed before access is allowed (there is a setup button on the PAM page).",
-     "You get a Teams message 5 minutes before a session expires. Use Extend on the PAM page to add time; otherwise you are logged off.",
-     "Revoke your session when you are finished.",
-     "Field Technician access is available when you are marked on site.",
-     "Ignore mentions of RDP in PAM: we still connect with Splashtop through Atera.",
-     "If a club is not in PAM yet, it still uses its standard/legacy credentials."
+     "Before your first session: PAM must be enabled on your CSMS account, MFA set up, and your CSI-* account provisioned on the client domain. \"No provisioned account found\" → contact an admin.",
+     "Session passwords are shown once and cannot be retrieved later.",
+     "CSMS checks for expired sessions every 2 minutes. Every action is in the audit log: who, which client, how long, and the ticket reference."
     ]
    },
    {
     "type": "sub",
-    "text": "Getting started"
+    "text": "Requesting access"
    },
    {
     "type": "step",
     "num": 1,
-    "text": "Open PAM Access from the PAM section in CSMS."
+    "text": "Select a client in the left panel. Green = online, requests are processed in seconds. Red = offline, requests queue until the client is reachable; contact an admin if it stays offline."
    },
    {
     "type": "step",
     "num": 2,
-    "text": "Complete MFA setup."
+    "text": "Select a target device. Credentials are domain-wide; the device only decides which machine the session connects to. Domain Controllers (DC badge) are the standard target."
    },
    {
     "type": "step",
     "num": 3,
-    "text": "Request access with the ticket number, connect, and do the work."
+    "text": "Set duration (1, 2, 4 or 8 hours; choose the shortest that covers the work) and the ticket/reason, e.g. the Atera ticket number or \"GP config change\". Always enter a meaningful reference."
    },
    {
     "type": "step",
     "num": 4,
-    "text": "Revoke the session when done."
+    "text": "Click Request Domain Admin Access. The Access Granted panel shows the session password, your CSI-* account, the server, the domain and the expiry. Copy the password before leaving the panel."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Connect to the server (we use Splashtop through Atera; ignore mentions of RDP in PAM). Log in as Domain\\CSI-Name with the session password. If login fails right after granting, wait 10–15 seconds and retry."
+   },
+   {
+    "type": "step",
+    "num": 6,
+    "text": "When done, click Revoke Session (grant panel or Active Sessions card). Within about 30 seconds you are removed from Domain Admins and disabled. Always revoke manually rather than letting the session expire."
+   },
+   {
+    "type": "p",
+    "text": "When normal clipboard pasting is restricted, use the remote-support app’s \"paste as keystrokes\" feature, and make sure the password goes into the intended field."
    },
    {
     "type": "sub",
-    "text": "Entering passwords in a PAM session"
+    "text": "Active sessions and expiry"
    },
    {
     "type": "p",
-    "text": "When normal clipboard pasting is restricted, use the remote-support application’s \"paste as keystrokes\" feature. Make sure the password goes into the intended field and session."
+    "text": "The Active Sessions card refreshes every 15 seconds and shows client, account and server, run time, ticket reference and a countdown (red in the last 10 minutes). You get a Teams message 5 minutes before expiry; use Extend to add time, or you will be logged off."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Status",
+      "Meaning"
+     ],
+     [
+      "Pending",
+      "Request received, not yet picked up"
+     ],
+     [
+      "Granting",
+      "Account being enabled and added to Domain Admins"
+     ],
+     [
+      "Active",
+      "Access is live"
+     ],
+     [
+      "Revoking",
+      "Group membership being removed, account being disabled"
+     ],
+     [
+      "Revoked",
+      "Session ended: account disabled, password rotated"
+     ],
+     [
+      "Failed",
+      "Something went wrong: contact an admin"
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Field Technician Access"
    },
    {
     "type": "p",
-    "text": "Report PAM bugs to Justin or Dakotah. A full user guide (PAM-Access-User-Guide.pdf) is attached to the go-live email."
+    "text": "For on-site visits a yellow \"Field Technician Access\" button appears when your CSMS status is On-Site (top bar) and a client is selected."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "",
+      "Domain Admin Access",
+      "Field Tech Access"
+     ],
+     [
+      "Password",
+      "Random, shown once in CSMS",
+      "Fixed shared secret managed by an admin, never shown"
+     ],
+     [
+      "Duration",
+      "Up to 8 hours",
+      "Always 30 minutes, auto-revoked"
+     ],
+     [
+      "Status required",
+      "Any",
+      "On-Site only"
+     ],
+     [
+      "Use case",
+      "Remote work, server/AD configuration",
+      "Quick on-site login at the club"
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Troubleshooting"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Problem",
+      "What to do"
+     ],
+     [
+      "Login fails right after granting",
+      "Wait 10–15 s and retry. Still failing after 30 s with status Active → contact an admin."
+     ],
+     [
+      "Client shows offline",
+      "Requests queue but will not activate. Contact an admin."
+     ],
+     [
+      "\"No provisioned account found\"",
+      "Your CSI-* account is not on that domain yet. Contact an admin."
+     ],
+     [
+      "Session stuck on Granting",
+      "Revoke and request again. If it keeps happening for one client, contact an admin."
+     ],
+     [
+      "Forgot to copy the password",
+      "It cannot be retrieved. Revoke, wait about 30 s, request again."
+     ],
+     [
+      "Session expired while working",
+      "Request a new session and reconnect. For long work choose a longer duration up front."
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Report PAM bugs to Justin or Dakotah."
    }
   ]
  },

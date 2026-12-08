@@ -96,7 +96,7 @@ The 7 older clients (CHG, CMG, CWC, EGR, GLC, PRG, SSG) have no source zips here
 Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `security`, `patching`, `servers`, `tools`, `playbooks`, `templates`; Client Templates is empty for now and shows a placeholder), `source` and `updated` date. Sections list their articles automatically. Content so far comes from team emails (Jan–Dec 2026). Client-specific rules go into that client's JSON instead, e.g. CWC → `Support Policies`.
 
 ## Status
-- **Documented: 27 of 88 clients.**
+- **Documented: 27 of 88 clients** (+ BOU with Support Policies only).
   - AB: CHG, CMG, CWC, EGR, GLC, PRG, SSG; Edmonton batch (Dec 2026): DER, ECC, EPG, GLN, HLN, RGL
   - BC: BGR, MDG, PIT, PGR, RIC, SHA, ARB, RVYC, VGC, VLT, VRC
   - US: INV, LCC, TRC

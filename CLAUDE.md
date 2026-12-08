@@ -93,7 +93,7 @@ The 7 older clients (CHG, CMG, CWC, EGR, GLC, PRG, SSG) have no source zips here
 3. The harness renders the compiled component with React 17 from cdnjs. Its output in `temp/` is wiped by `gulp clean`, so just rebuild it.
 
 ## KB articles
-Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `security`, `patching`, `templates`), `source` and `updated` date. Sections list their articles automatically. Content so far comes from team emails (Oct–Dec 2026). Client-specific rules go into that client's JSON instead, e.g. CWC → `Support Policies`.
+Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `security`, `patching`, `templates`; Client Templates is empty for now and shows a placeholder), `source` and `updated` date. Sections list their articles automatically. Content so far comes from team emails (Oct–Dec 2026). Client-specific rules go into that client's JSON instead, e.g. CWC → `Support Policies`.
 
 ## Status
 - **Documented: 27 of 88 clients.**

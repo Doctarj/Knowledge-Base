@@ -735,7 +735,7 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
           {card('sop',C.navy,'📋','Standard Operating Procedures','Most common ticket and call handling procedures.','12 procedures',()=>this.nav('sop'))}
           {card('pol',C.purple,'📄','Internal Policies','Account requests, approvers, phone etiquette, alerts, geo-exclusions, licenses.',`${articlesIn('policies').length} policies`,()=>this.nav('policies'))}
           {card('tls',C.teal,'🔧','Tools','RDP, VPN, Atera, M365 Admin guides.','RDP · VPN',()=>this.nav('tools'))}
-          {card('tpl',C.blue,'✉️','Client Templates','Ready-to-send client notices and emails.',`${articlesIn('templates').length} templates`,()=>this.nav('templates'))}
+          {card('tpl',C.blue,'✉️','Client Templates','Ready-to-send client notices and emails.',articlesIn('templates').length>0 ? `${articlesIn('templates').length} templates` : 'Coming soon',()=>this.nav('templates'))}
         </div>
       </div>
     );
@@ -924,8 +924,9 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       <div>
         <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
         <PageHeader title="Client Templates" subtitle="Approved wording for notices and emails sent to clubs"/>
-        <Callout type="info">✉️ Replace the [placeholders] before sending. Templates are written by management; keep the meaning unchanged.</Callout>
-        <ArticleList articles={articlesIn('templates')} onOpen={openArticle}/>
+        {articlesIn('templates').length>0
+          ? <ArticleList articles={articlesIn('templates')} onOpen={openArticle}/>
+          : <Callout type="info">✉️ No templates yet. Approved client notices and emails will be added here.</Callout>}
       </div>
     );
 

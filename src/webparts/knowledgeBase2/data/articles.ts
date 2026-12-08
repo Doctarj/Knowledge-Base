@@ -581,7 +581,7 @@ export const ARTICLES: KbArticle[] = [
    },
    {
     "type": "p",
-    "text": "The COO sends this requirement to club controllers. The client email is in Client Templates → \"Keep Computers Powered On 24/7\"."
+    "text": "The COO sends this requirement to club controllers."
    },
    {
     "type": "sub",
@@ -601,44 +601,6 @@ export const ARTICLES: KbArticle[] = [
       "2026-12-01"
      ]
     ]
-   }
-  ]
- },
- {
-  "id": "tpl-computers-on",
-  "section": "templates",
-  "icon": "✉️",
-  "title": "Keep Computers Powered On 24/7",
-  "summary": "Email to club controllers explaining the 24/7 requirement.",
-  "source": "Kanstantsin Famin, COO",
-  "updated": "2026-11-16",
-  "blocks": [
-   {
-    "type": "note",
-    "text": "Sent by the COO to controllers. Use it as the wording when a club asks why computers must stay on."
-   },
-   {
-    "type": "indent",
-    "text": "Good day, [Client Name],\n\nAs cybersecurity threats continue to evolve and cyberattacks become increasingly sophisticated, Club Support Inc. is taking additional proactive measures to strengthen the security and protection of our clients’ IT environments.\n\nEffective immediately, Club Support Inc. requires all clubs to keep their computers powered on and connected to the network 24 hours a day, 7 days a week, including overnight, weekends, and holidays.\n\nWhy is this important?\nClub Support performs critical security and maintenance activities outside regular business hours, including:\n• Security updates and patching\n• Endpoint security monitoring\n• Scheduled vulnerability assessments and security scans\n• Preventive maintenance and health checks\n• Support for the club’s cybersecurity policies and cyber insurance requirements, where applicable\n\nWhat do we ask from your team?\n• Do not shut down computers at the end of the workday.\n• Employees may lock their computers or sign out of Windows when leaving for the day.\n• Computers should remain powered on and connected to the network overnight and during weekends.\n• Laptop users should leave their devices connected to power and the network whenever practical.\n• Computer monitors may be turned off to conserve energy.\n\nCybercriminals do not operate on a 9-to-5 schedule, and neither does cybersecurity. When computers are turned off, critical security updates, vulnerability scans, and maintenance may be delayed, leaving systems exposed to known vulnerabilities.\n\nWe kindly ask all Club Controllers to share this requirement with their department managers and employees.\n\nClub Support Inc."
-   }
-  ]
- },
- {
-  "id": "tpl-apple-updates",
-  "section": "templates",
-  "icon": "🍎",
-  "title": "Apple Devices Security Update",
-  "summary": "Notice asking club staff to update iPhones, iPads and Macs, including personal devices.",
-  "source": "Kanstantsin Famin, COO",
-  "updated": "2026-11-13",
-  "blocks": [
-   {
-    "type": "note",
-    "text": "Replace [Client Name]. Send when Apple releases important security updates."
-   },
-   {
-    "type": "indent",
-    "text": "Hi [Client Name],\n\nApple has released important security updates to address vulnerabilities affecting iPhones, iPads, and Mac computers, including MacBooks. These vulnerabilities could potentially allow unauthorized access to sensitive information or compromise device security.\n\nThese vulnerabilities affect both business-owned and personal Apple devices. Whether a device is used for work, personal activities, or both, it is important to update it to the latest supported software version.\n\nClub Support Inc. strongly recommends that all club employees update their Apple devices as soon as possible, including personally owned devices.\n\nHow to update:\n• iPhone / iPad: Settings → General → Software Update\n• Mac / MacBook: Apple menu → System Settings → General → Software Update\n\nBefore installing updates, please save your work and connect the device to power. A restart may be required.\n\nWhy is this important? A compromised personal device can expose passwords, email accounts and other data, putting both personal and business information at risk.\n\nPlease share this notice with all club employees. If you need help with club-owned devices, contact Club Support.\n\nClub Support Inc.\nIT Support & Cybersecurity Team"
    }
   ]
  }

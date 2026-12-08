@@ -18,6 +18,8 @@ The planned KB has four sections: **Clients**, **Technical Library**, **Process 
 src/webparts/knowledgeBase2/
   components/KnowledgeBase2.tsx   UI: CLIENTS list, SOPS, pages, doc renderer, gallery, lightbox
   data/types.ts                   DocBlock / TreeNode / Photo / ClientTree types
+  data/articles.ts                KB articles (Internal Policies, Security procedures, Patching & Maintenance,
+                                  Client Templates): DocBlock content, rendered by the same renderer as client docs
   data/json.d.ts                  `*.json` module declaration (keeps tsc from parsing huge JSON)
   data/clientLoaders.ts           GENERATED: lazy import() map for each client and photo gallery
   data/clients/<CODE>.json        one client's documentation tree (docs + screenshots)
@@ -89,6 +91,9 @@ The 7 older clients (CHG, CMG, CWC, EGR, GLC, PRG, SSG) have no source zips here
 1. Run `npx gulp bundle --ship`, then `node tools/preview/build.js`.
 2. Serve `temp/preview` with `python -m http.server 8765 --directory temp/preview`. There's also a `kb-preview` entry in `.claude/launch.json`.
 3. The harness renders the compiled component with React 17 from cdnjs. Its output in `temp/` is wiped by `gulp clean`, so just rebuild it.
+
+## KB articles
+Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `security`, `patching`, `templates`), `source` and `updated` date. Sections list their articles automatically. Content so far comes from team emails (Oct–Dec 2026). Client-specific rules go into that client's JSON instead, e.g. CWC → `Support Policies`.
 
 ## Status
 - **Documented: 27 of 88 clients.**

@@ -3,6 +3,8 @@ import * as ReactDOM from 'react-dom';
 import type { IKnowledgeBaseProps } from './IKnowledgeBaseProps';
 import type { ClientTree, DocBlock, Photo, TreeNode } from '../data/types';
 import { CLIENT_LOADERS, PHOTO_LOADERS } from '../data/clientLoaders';
+import { ARTICLES } from '../data/articles';
+import type { ArticleSection, KbArticle } from '../data/articles';
 
 const C = {
   navy:'#000735',blue:'#012169',teal:'#004B44',purple:'#3D1063',
@@ -114,7 +116,7 @@ const SOPS = [
   {icon:'💻',title:'Slow Computer',time:'~20 min',steps:['Ask when slowness started and if anything changed.','Check Task Manager for high CPU/RAM/Disk usage.','End runaway processes.','Run Disk Cleanup and empty Recycle Bin.','Ensure at least 10% free space on C: drive.','Run quick malware scan.','Disable unnecessary startup programs.','Restart and test.','If still slow: check RAM, consider SSD upgrade.']},
 ];
 
-type Page = 'home'|'clients'|'client-detail'|'client-folder'|'sop'|'sop-detail'|'networks'|'security'|'servers'|'policies'|'tools';
+type Page = 'home'|'clients'|'client-detail'|'client-folder'|'sop'|'sop-detail'|'networks'|'security'|'servers'|'policies'|'tools'|'patching'|'templates'|'article';
 interface Client {name:string;province:string;code:string;}
 interface Sop {icon:string;title:string;time:string;steps:string[];official?:boolean;}
 
@@ -245,6 +247,7 @@ const folderIcon = (name:string):string => {
   if(n==='phones') return '📞';
   if(n==='printers') return '🖨️';
   if(n==='photos') return '📷';
+  if(n==='support policies') return '📑';
   return '📁';
 };
 
@@ -607,10 +610,50 @@ const SopDetail: React.FC<{sop:Sop;onBack:()=>void}> = ({sop,onBack}) => (
   </div>
 );
 
+// ── KB ARTICLES — policies, security procedures, patching, client templates ──
+const SECTION_PAGE: Record<ArticleSection,{page:Page;label:string}> = {
+  policies:{page:'policies',label:'Internal Policies'},
+  security:{page:'security',label:'Security'},
+  patching:{page:'patching',label:'Patching & Maintenance'},
+  templates:{page:'templates',label:'Client Templates'},
+};
+
+const articlesIn = (section:ArticleSection):KbArticle[] => ARTICLES.filter(a=>a.section===section);
+
+const ArticleList: React.FC<{articles:KbArticle[];onOpen:(a:KbArticle)=>void}> = ({articles,onOpen}) => (
+  <div>
+    {articles.map(a=>(
+      <div key={a.id} onClick={()=>onOpen(a)} style={{background:C.white,border:`1px solid ${C.border}`,borderRadius:7,padding:'0.85rem 1rem',marginBottom:'0.5rem',display:'flex',alignItems:'center',gap:'0.9rem',cursor:'pointer',transition:'all 0.15s'}}
+        onMouseEnter={e=>{e.currentTarget.style.borderColor=C.navy;e.currentTarget.style.background=C.bg;}}
+        onMouseLeave={e=>{e.currentTarget.style.borderColor=C.border;e.currentTarget.style.background=C.white;}}>
+        <div style={{width:32,height:32,borderRadius:6,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.9rem',flexShrink:0,background:'rgba(0,75,68,0.08)'}}>{a.icon}</div>
+        <div style={{minWidth:0}}>
+          <div style={{fontSize:'0.82rem',fontWeight:600,color:C.navy}}>{a.title}</div>
+          <div style={{fontSize:'0.7rem',color:C.sub,marginTop:2}}>{a.summary}</div>
+        </div>
+        <span style={{marginLeft:'auto',color:C.muted,flexShrink:0}}>→</span>
+      </div>
+    ))}
+  </div>
+);
+
+const ArticleDetail: React.FC<{article:KbArticle;onBack:()=>void}> = ({article,onBack}) => (
+  <div>
+    <BackBtn label={`Back to ${SECTION_PAGE[article.section].label}`} onClick={onBack}/>
+    <PageHeader title={`${article.icon} ${article.title}`} subtitle={article.summary} extra={
+      <div style={{marginTop:'0.6rem',fontSize:'0.68rem',color:C.muted}}>Source: {article.source} · Updated {article.updated}</div>
+    }/>
+    <div style={{background:C.white,border:`1px solid ${C.border}`,borderRadius:8,padding:'1.3rem 1.5rem'}}>
+      {article.blocks.map((b,i)=>renderDocBlock(b,i))}
+    </div>
+  </div>
+);
+
 interface KBState {
   page: Page;
   selectedClient: Client|null;
   selectedSop: Sop|null;
+  selectedArticle: KbArticle|null;
   treePath: string[];
   search: string;
 }
@@ -618,13 +661,14 @@ interface KBState {
 export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, KBState> {
   public constructor(props: IKnowledgeBaseProps) {
     super(props);
-    this.state = {page:'home', selectedClient:null, selectedSop:null, treePath:[], search:''};
+    this.state = {page:'home', selectedClient:null, selectedSop:null, selectedArticle:null, treePath:[], search:''};
   }
 
   private nav = (page: Page): void => { this.setState({page, search:'', treePath:[]}); }
 
   public render(): React.ReactElement<IKnowledgeBaseProps> {
-    const {page, selectedClient, selectedSop, treePath, search} = this.state;
+    const {page, selectedClient, selectedSop, selectedArticle, treePath, search} = this.state;
+    const openArticle = (a:KbArticle):void => this.setState({page:'article',selectedArticle:a});
 
     const filtered = CLIENTS.filter(c =>
       c.name.toLowerCase().includes(search.toLowerCase()) ||
@@ -684,12 +728,14 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
           {card('net',C.teal,'🌐','Networks','Configurations, VLAN, IP addressing, troubleshooting.','Reference',()=>this.nav('networks'))}
           {card('sec',C.rose,'🔒','Security','Incident response, password policies, best practices.','Critical',()=>this.nav('security'))}
           {card('srv',C.teal,'🖥️','Server Guides','Setup, maintenance, and administration documentation.','Admin Guides',()=>this.nav('servers'))}
+          {card('pat',C.amber,'🩹','Patching & Maintenance','Atera patch profiles, maintenance nights, computers-on requirement.',`${articlesIn('patching').length} articles`,()=>this.nav('patching'))}
         </div>
         <SectionHeading text="Operations"/>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(200px,1fr))',gap:12,marginBottom:'2rem'}}>
           {card('sop',C.navy,'📋','Standard Operating Procedures','Most common ticket and call handling procedures.','12 procedures',()=>this.nav('sop'))}
-          {card('pol',C.purple,'📄','Internal Policies','On-site ticket creation and license management.','2 policy areas',()=>this.nav('policies'))}
+          {card('pol',C.purple,'📄','Internal Policies','Account requests, approvers, phone etiquette, alerts, geo-exclusions, licenses.',`${articlesIn('policies').length} policies`,()=>this.nav('policies'))}
           {card('tls',C.teal,'🔧','Tools','RDP, VPN, Atera, M365 Admin guides.','RDP · VPN',()=>this.nav('tools'))}
+          {card('tpl',C.blue,'✉️','Client Templates','Ready-to-send client notices and emails.',`${articlesIn('templates').length} templates`,()=>this.nav('templates'))}
         </div>
       </div>
     );
@@ -805,6 +851,8 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
             <FieldGroup label="MFA" value="Required for all remote access and admin portals"/>
           </div>
         </Accordion>
+        <SectionHeading text="Procedures"/>
+        <ArticleList articles={articlesIn('security')} onOpen={openArticle}/>
       </div>
     );
 
@@ -835,13 +883,13 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       <div>
         <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
         <PageHeader title="Internal Policies" subtitle="Support & Service Department procedures and policies"/>
-        {[{icon:'🎫',title:'How to Create an On-Site Ticket',sub:'Step-by-step guide for logging on-site work tickets'},{icon:'📜',title:'License Management',sub:'Tracking and managing software licenses across clients'},{icon:'🏷️',title:'Asset Management',sub:'Tracking hardware assets across all clients'}].map(item=>(
-          <div key={item.title} style={{background:C.white,border:`1px solid ${C.border}`,borderRadius:7,padding:'0.85rem 1rem',marginBottom:'0.5rem',display:'flex',alignItems:'center',gap:'0.9rem',cursor:'pointer'}}
-            onMouseEnter={e=>{e.currentTarget.style.borderColor=C.navy;e.currentTarget.style.background=C.bg;}}
-            onMouseLeave={e=>{e.currentTarget.style.borderColor=C.border;e.currentTarget.style.background=C.white;}}>
+        <SectionHeading text="Policies"/>
+        <ArticleList articles={articlesIn('policies')} onOpen={openArticle}/>
+        <SectionHeading text="Coming soon"/>
+        {[{icon:'🎫',title:'How to Create an On-Site Ticket',sub:'Step-by-step guide for logging on-site work tickets'},{icon:'🏷️',title:'Asset Management',sub:'Tracking hardware assets across all clients'}].map(item=>(
+          <div key={item.title} style={{background:C.white,border:`1px dashed ${C.border}`,borderRadius:7,padding:'0.85rem 1rem',marginBottom:'0.5rem',display:'flex',alignItems:'center',gap:'0.9rem',opacity:0.7}}>
             <div style={{width:32,height:32,borderRadius:6,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.9rem',background:'rgba(0,75,68,0.08)'}}>{item.icon}</div>
             <div><div style={{fontSize:'0.82rem',fontWeight:600,color:C.navy}}>{item.title}</div><div style={{fontSize:'0.7rem',color:C.sub,marginTop:2}}>{item.sub}</div></div>
-            <span style={{marginLeft:'auto',color:C.muted}}>→</span>
           </div>
         ))}
       </div>
@@ -864,7 +912,25 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       </div>
     );
 
+    const PatchingPage = (
+      <div>
+        <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
+        <PageHeader title="Patching & Maintenance" subtitle="How workstations are patched and when clubs keep computers on for maintenance"/>
+        <ArticleList articles={articlesIn('patching')} onOpen={openArticle}/>
+      </div>
+    );
+
+    const TemplatesPage = (
+      <div>
+        <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
+        <PageHeader title="Client Templates" subtitle="Approved wording for notices and emails sent to clubs"/>
+        <Callout type="info">✉️ Replace the [placeholders] before sending. Templates are written by management; keep the meaning unchanged.</Callout>
+        <ArticleList articles={articlesIn('templates')} onOpen={openArticle}/>
+      </div>
+    );
+
     const renderPage = () => {
+      if (page==='article' && selectedArticle) return <ArticleDetail article={selectedArticle} onBack={()=>this.nav(SECTION_PAGE[selectedArticle.section].page)}/>;
       if (page==='client-detail' && selectedClient) return <ClientDetail client={selectedClient} onBack={()=>this.nav('clients')} onNavigate={(p)=>this.setState({page:'client-folder',treePath:p})}/>;
       if (page==='client-folder' && selectedClient) return <ClientTreePage client={selectedClient} path={treePath} onBack={()=>this.setState({page:'client-detail',treePath:[]})} onNavigate={(p)=>this.setState({treePath:p})}/>;
       if (page==='sop-detail'    && selectedSop)    return <SopDetail    sop={selectedSop}       onBack={()=>this.nav('sop')}/>;
@@ -875,6 +941,8 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       if (page==='servers')  return ServersPage;
       if (page==='policies') return PoliciesPage;
       if (page==='tools')    return ToolsPage;
+      if (page==='patching') return PatchingPage;
+      if (page==='templates') return TemplatesPage;
       return HomePage;
     };
 
@@ -904,15 +972,17 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
             <div>
               <div style={{fontSize:'0.6rem',fontWeight:700,letterSpacing:'0.16em',textTransform:'uppercase',color:'rgba(255,255,255,0.45)',padding:'0 1.2rem 0.3rem'}}>Technical</div>
               <NavItem icon="🌐" label="Networks"      active={page==='networks'} onClick={()=>this.nav('networks')}/>
-              <NavItem icon="🔒" label="Security"      active={page==='security'} onClick={()=>this.nav('security')}/>
+              <NavItem icon="🔒" label="Security"      active={page==='security'||(page==='article'&&selectedArticle?.section==='security')} onClick={()=>this.nav('security')}/>
               <NavItem icon="🖥️" label="Server Guides" active={page==='servers'}  onClick={()=>this.nav('servers')}/>
+              <NavItem icon="🩹" label="Patching & Maintenance" active={page==='patching'||(page==='article'&&selectedArticle?.section==='patching')} onClick={()=>this.nav('patching')}/>
             </div>
             <div style={{height:1,background:'rgba(255,255,255,0.07)',margin:'0.7rem 1.2rem'}}/>
             <div>
               <div style={{fontSize:'0.6rem',fontWeight:700,letterSpacing:'0.16em',textTransform:'uppercase',color:'rgba(255,255,255,0.45)',padding:'0 1.2rem 0.3rem'}}>Operations</div>
               <NavItem icon="📋" label="SOPs"              active={page==='sop'||page==='sop-detail'} badge="9" onClick={()=>this.nav('sop')}/>
-              <NavItem icon="📄" label="Internal Policies" active={page==='policies'} onClick={()=>this.nav('policies')}/>
+              <NavItem icon="📄" label="Internal Policies" active={page==='policies'||(page==='article'&&selectedArticle?.section==='policies')} onClick={()=>this.nav('policies')}/>
               <NavItem icon="🔧" label="Tools"             active={page==='tools'}    onClick={()=>this.nav('tools')}/>
+              <NavItem icon="✉️" label="Client Templates"  active={page==='templates'||(page==='article'&&selectedArticle?.section==='templates')} onClick={()=>this.nav('templates')}/>
             </div>
             <div style={{padding:'1.5rem 1.2rem',fontSize:'0.6rem',color:'rgba(255,255,255,0.22)',lineHeight:1.8,marginTop:'auto'}}>
               clubsupportinc.com<br/>IT Services & Cyber Security<br/>for Clubs. Only.

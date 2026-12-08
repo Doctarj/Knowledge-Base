@@ -1608,6 +1608,108 @@
      ]
     }
    ]
+  },
+  {
+   "type": "folder",
+   "name": "Support Policies",
+   "children": [
+    {
+     "type": "file",
+     "name": "Ticket Classification & Documentation",
+     "blocks": [
+      {
+       "type": "note",
+       "text": "Every support-related interaction with Calgary Winter Club must have a ticket, and every ticket must carry the right subject prefix. Source: Ticket Classification and Documentation Policy (Kanstantsin Famin / Dan LeClerc)."
+      },
+      {
+       "type": "sub",
+       "text": "Purpose"
+      },
+      {
+       "type": "p",
+       "text": "CWC management wants full visibility into support activity. Tickets and their classification feed the monthly SLA report, resource planning and trend analysis. The club’s main contact, Michael Scullen (IT Manager / Business Systems Manager), puts significant weight on this."
+      },
+      {
+       "type": "sub",
+       "text": "Support phone calls"
+      },
+      {
+       "type": "p",
+       "text": "Create a ticket for every support-related phone call from CWC, regardless of complexity, call length, whether it was resolved immediately, or whether remote access was needed."
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Ticket type",
+         "Subject prefix",
+         "Examples"
+        ],
+        [
+         "Phone call",
+         "[P]",
+         "[P] Unable to Print Membership Statements\n[P] User Unable to Access Email\n[P] Password Reset Request"
+        ],
+        [
+         "Onsite work",
+         "[S]",
+         "[S] Workstation Replacement in Accounting Office\n[S] Network Equipment Installation\n[S] Boardroom AV Troubleshooting"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Existing ticket that needs an onsite visit"
+      },
+      {
+       "type": "step",
+       "num": 1,
+       "text": "Do not create a duplicate ticket."
+      },
+      {
+       "type": "step",
+       "num": 2,
+       "text": "Open the existing ticket and edit the subject line."
+      },
+      {
+       "type": "step",
+       "num": 3,
+       "text": "Add the [S] prefix to the start of the title, e.g. \"Printer Not Responding\" becomes \"[S] Printer Not Responding\"."
+      },
+      {
+       "type": "sub",
+       "text": "Every CWC ticket must contain"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Accurate contact information",
+        "Clear issue description",
+        "Troubleshooting performed",
+        "Resolution details",
+        "Time entries where applicable",
+        "Notes on onsite work, if performed"
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Not permitted"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Providing support without a ticket.",
+        "Creating CWC tickets without the right prefix.",
+        "Creating a second ticket only because an onsite visit became necessary; update the existing one instead."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Team leads and managers periodically review ticket compliance."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

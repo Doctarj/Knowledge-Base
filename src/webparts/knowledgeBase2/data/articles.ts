@@ -1,8 +1,8 @@
-// Knowledge Base articles: internal policies, security procedures, patching & maintenance, client templates.
+// Knowledge Base articles: policies, security, patching & maintenance, server guides, tools, process playbooks, client templates.
 // Sourced from team emails (see each article's source and updated date). Rendered with the client DocBlock renderer.
 import type { DocBlock } from './types';
 
-export type ArticleSection = 'policies' | 'security' | 'patching' | 'templates';
+export type ArticleSection = 'policies' | 'security' | 'patching' | 'templates' | 'servers' | 'tools' | 'playbooks';
 
 export interface KbArticle {
   id: string;
@@ -167,33 +167,145 @@ export const ARTICLES: KbArticle[] = [
   "id": "geo-exclusions",
   "section": "policies",
   "icon": "🌍",
-  "title": "Geo-Exclusion Requests",
-  "summary": "Schedule exclusions in Entra PIM as soon as the request arrives, and record them in CSMS.",
-  "source": "Dan LeClerc, Support Manager",
+  "title": "Geo-Exclusion Requests (Travel Outside Canada/USA)",
+  "summary": "Temporary geo-block exclusions through Entra PIM: what to collect, step by step, verify, record in CSMS.",
+  "source": "Dan LeClerc, Support Manager (process 2026-03-25, updates 2026-08-20 and 2026-10-06)",
   "updated": "2026-10-06",
   "blocks": [
    {
+    "type": "note",
+    "text": "Every client tenant has a Conditional Access policy \"Geo-Block Canada/USA\" that allows Microsoft 365 sign-ins only from Canada or the USA. A traveller is excluded temporarily by a PIM assignment to the group \"GeoPolicy-Exclusions\". Entra adds and removes the user automatically on the dates you set."
+   },
+   {
+    "type": "sub",
+    "text": "Why it matters"
+   },
+   {
     "type": "p",
-    "text": "Missed or late geo-exclusions have caused friction with club GMs who arrived abroad without access. Pre-schedule exclusions as soon as a request comes in."
+    "text": "A client mailbox left unprotected after travel led to an account breach. Missed or late exclusions have also left club GMs abroad without access. Pre-schedule exclusions as soon as a request comes in, and never leave an exclusion open after the return date."
+   },
+   {
+    "type": "sub",
+    "text": "What you need first"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The traveller’s full UPN (e.g. john.smith@clientdomain.com).",
+     "Exact departure date (start).",
+     "Exact return date, when access is no longer needed (end).",
+     "Approval from an authorized person. At Boulevard Club only named approvers may approve; see \"Client-Specific Authorized Approvers\"."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If you are still waiting for details (for example the return date), create the assignment for one week anyway, then extend or shorten it once the client replies."
+   },
+   {
+    "type": "sub",
+    "text": "Add the exclusion"
    },
    {
     "type": "step",
     "num": 1,
-    "text": "Create the geo-exclusion in Entra through PIM management right away, for the travel dates requested."
+    "text": "Sign in to the client tenant at entra.microsoft.com."
    },
    {
     "type": "step",
     "num": 2,
-    "text": "If you are still waiting for details (for example the return date), create it for one week anyway, then extend or shorten it once the client replies."
+    "text": "Go to Identity → Groups → All groups, search for \"GeoPolicy-Exclusions\" and open it."
    },
    {
     "type": "step",
     "num": 3,
-    "text": "Record the exclusion in CSMS immediately after setting it up. Both steps are done together."
+    "text": "Select Privileged Identity Management, then Active assignments."
    },
    {
-    "type": "note",
-    "text": "Geo-exclusion and VPN changes at Boulevard Club need approval from a named approver. See \"Client-Specific Authorized Approvers\"."
+    "type": "step",
+    "num": 4,
+    "text": "Click + Add assignments. Role: Member. Member: the travelling user. Click Next."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Assignment type: Active (not Eligible). Start: departure date. End: return date (or the following day if they need access on the return date)."
+   },
+   {
+    "type": "step",
+    "num": 6,
+    "text": "Justification, e.g. \"Client travelling to [Country] – approved by [Client Contact]. Completed by [Technician Name].\" Click Assign."
+   },
+   {
+    "type": "step",
+    "num": 7,
+    "text": "Confirm the user appears under Active assignments with the correct dates."
+   },
+   {
+    "type": "step",
+    "num": 8,
+    "text": "Record the exclusion in the GeoPolicy section of CSMS. This replaces the old Geo tracking spreadsheet; the request is not closed until it is logged."
+   },
+   {
+    "type": "sub",
+    "text": "Verify it works"
+   },
+   {
+    "type": "list",
+    "items": [
+     "GeoPolicy-Exclusions → Members: the user appears on or after the start date.",
+     "Protection → Conditional Access → Policies → \"Geo-Block Canada\" → Users → Exclude: GeoPolicy-Exclusions is listed.",
+     "Before closing the ticket, double-check the user actually has access."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "If something goes wrong"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Problem",
+      "Action"
+     ],
+     [
+      "GeoPolicy-Exclusions group not found",
+      "Do not create it. Escalate to your team lead for tenant setup."
+     ],
+     [
+      "PIM option not visible",
+      "PIM may not be enabled. Escalate to your team lead."
+     ],
+     [
+      "User not added on the start date",
+      "Check the assignment type is Active, not Eligible. If wrong, recreate it."
+     ],
+     [
+      "Geo-Block policy not present",
+      "Look for any policy with geo restrictions. If unsure, escalate."
+     ],
+     [
+      "Error creating the assignment",
+      "Take a screenshot and escalate."
+     ],
+     [
+      "Client still cannot get email abroad",
+      "Confirm the assignment is Active with correct dates and the group is still excluded in Conditional Access. Escalate if the cause is unclear."
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Rules"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Always confirm travel dates with the client before creating the exclusion.",
+     "Never add users to GeoPolicy-Exclusions directly, outside PIM.",
+     "Update the assignment if travel dates change; delete it early if the client returns sooner.",
+     "Review the active exclusions for your clients; legacy (non-PIM) exclusions must be migrated to PIM."
+    ]
    }
   ]
  },
@@ -203,7 +315,7 @@ export const ARTICLES: KbArticle[] = [
   "icon": "📜",
   "title": "License Requests",
   "summary": "All license changes go through licenses@clubsupportinc.com so billing in Stellr stays correct.",
-  "source": "Daria Kochetkova, Administrative Assistant / Bookkeeper",
+  "source": "Daria Kochetkova, Administrative Assistant / Bookkeeper (reminders Apr, Jun, Oct 2026)",
   "updated": "2026-10-13",
   "blocks": [
    {
@@ -228,6 +340,10 @@ export const ARTICLES: KbArticle[] = [
     "type": "step",
     "num": 3,
     "text": "How the request came in: email, phone or Atera ticket."
+   },
+   {
+    "type": "p",
+    "text": "If you see unused licenses available in the Microsoft admin portal, confirm by email whether they can be used before assigning them."
    },
    {
     "type": "sub",
@@ -601,6 +717,775 @@ export const ARTICLES: KbArticle[] = [
       "2026-12-01"
      ]
     ]
+   }
+  ]
+ },
+ {
+  "id": "client-communication",
+  "section": "policies",
+  "icon": "💬",
+  "title": "Technician–Client Communication Guideline",
+  "summary": "Eight rules for every client interaction, from greeting to closing the ticket.",
+  "source": "Dan LeClerc, Support Manager (CSI Tech Communications Guide)",
+  "updated": "2026-04-09",
+  "blocks": [
+   {
+    "type": "note",
+    "text": "Every client interaction must be professional, clear and confidence-building. Good communication is just as important as fixing the issue. Keep this guideline at hand during the day."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Rule",
+      "What it means"
+     ],
+     [
+      "1. Be professional",
+      "Greet the client politely and introduce yourself and the company. Speak clearly and respectfully, stay calm even if the client is frustrated. No slang, sarcasm or blaming others."
+     ],
+     [
+      "2. Set expectations",
+      "Tell the client what the issue appears to be, what you are doing next, whether you need to escalate, and when they can expect the next update."
+     ],
+     [
+      "3. Respond promptly",
+      "Acknowledge tickets, emails and calls quickly. If there is no fix yet, still give a status update. Never go silent: \"still working on it\" is better than no update."
+     ],
+     [
+      "4. Keep it simple",
+      "Explain in plain language, avoid jargon, say what you are doing and confirm they understand the next step. If the client looks confused, simplify."
+     ],
+     [
+      "5. Handle frustrated clients",
+      "Listen first, do not argue, acknowledge the impact, move to a solution quickly, escalate internally if needed."
+     ],
+     [
+      "6. Document everything",
+      "Ticket notes include what the client reported, what you tested, found and changed, what you told the client, and any promises or next steps. If it was done or said, document it."
+     ],
+     [
+      "7. Own the ticket",
+      "You own the issue until it is resolved. Do not assume someone else will update the client. When escalating, include full notes and findings. No blind escalations, no dropped communication."
+     ],
+     [
+      "8. Close properly",
+      "Confirm with the client before closing, confirm the issue is resolved, summarize what was done, thank them and invite them to reach out again."
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Example phrases"
+   },
+   {
+    "type": "indent",
+    "text": "\"Good morning, this is [Name] from Club Support. I’m calling regarding your ticket and would like to help.\"\n\"I’ve identified the issue and need to escalate it to our server team. I will update you by 2:00 PM.\"\n\"I understand the urgency. We are treating this as a priority and I will keep you updated.\"\n\"The issue has been resolved by updating the workstation and restarting the application. Please let us know if anything further comes up.\""
+   },
+   {
+    "type": "sub",
+    "text": "Golden rules"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Do",
+      "Don’t"
+     ],
+     [
+      "Be polite",
+      "Blame others"
+     ],
+     [
+      "Be clear",
+      "Use confusing jargon"
+     ],
+     [
+      "Be responsive",
+      "Disappear without updates"
+     ],
+     [
+      "Be accountable",
+      "Escalate without notes"
+     ],
+     [
+      "Document everything",
+      "Close tickets too early"
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Fix the issue. Build confidence. Keep the client informed."
+   }
+  ]
+ },
+ {
+  "id": "team-coordination",
+  "section": "policies",
+  "icon": "🤝",
+  "title": "Team Coordination: Escalations, Lunch & On-Call",
+  "summary": "Who to escalate to, lunch coverage, the On-Lunch status, on-call reporting and weekly metrics.",
+  "source": "Dan LeClerc, Support Manager (Mar–May 2026)",
+  "updated": "2026-05-06",
+  "blocks": [
+   {
+    "type": "sub",
+    "text": "Troubleshooting and escalation"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Research and try a solution first, then ask a colleague; share what you have already tried.",
+     "Ask for help in the Call Teams chat so everyone sees it and can contribute.",
+     "Escalations go to the Support Manager (Dan), who involves others when needed. When he is away, Artem and Paul oversee the support department.",
+     "Contact managers after hours only for urgent situations; they are reachable by cell phone if something is critical."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Lunch coverage"
+   },
+   {
+    "type": "list",
+    "items": [
+     "No more than 2 technicians on lunch at the same time.",
+     "Coordinate lunch in the Teams chat.",
+     "Set the \"On-Lunch\" status in CSMS when you leave and switch it back when you return.",
+     "Exception: team members who use lunch to pick up children from school."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "On-call reporting"
+   },
+   {
+    "type": "p",
+    "text": "Enter on-call updates in CSMS as incidents happen, or as soon as possible after they are resolved, not all at once at the end of the rotation. The earned day off after an on-call rotation is linked to consistent on-call reporting."
+   },
+   {
+    "type": "sub",
+    "text": "Weekly metrics"
+   },
+   {
+    "type": "p",
+    "text": "Each Monday/Tuesday technicians get weekly statistics: tickets assigned and closed, and time on the phone. Baseline: 20 tickets and 5 hours of phone support per week; on-site visits are taken into account. Technicians below the baseline get a supportive check-in with management."
+   },
+   {
+    "type": "sub",
+    "text": "Where to find company information"
+   },
+   {
+    "type": "p",
+    "text": "The internal Club Support Hub (SharePoint) holds company policies, HR documents and forms (under Onboarding & Resources), team and department information, and client and service information. Technical documents for the support team are in TechTeamDocuments."
+   }
+  ]
+ },
+ {
+  "id": "secret-sharing",
+  "section": "security",
+  "icon": "🔑",
+  "title": "Passwords & Secrets: CSMS Secret Sharing Only",
+  "summary": "Zero tolerance: no passwords or secrets in emails, tickets or Teams. Send a Secret Sharing link.",
+  "source": "Justin Rideout (policy); Kanstantsin Famin asked for it in the KB",
+  "updated": "2026-07-01",
+  "blocks": [
+   {
+    "type": "note",
+    "text": "All passwords and sensitive information shared with clients or colleagues must go through the Secret Sharing tool in CSMS. There is zero tolerance for passwords or secrets in emails, ticket comments, Teams messages and similar."
+   },
+   {
+    "type": "sub",
+    "text": "This covers"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Temporary account passwords handed to clients.",
+     "Wi-Fi credentials, PIN codes and access keys.",
+     "Any other value you would not want sitting in an inbox indefinitely."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "How to use it"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Open CSMS → Support → Secret Sharing."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Generate or paste the secret."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Set an expiry and a view limit."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Copy the link and send the link instead of the secret."
+   },
+   {
+    "type": "p",
+    "text": "The client sees a clean page with the value, and the link burns after it is viewed. The full guide is attached to the original announcement email."
+   }
+  ]
+ },
+ {
+  "id": "pam-access",
+  "section": "security",
+  "icon": "🛡️",
+  "title": "PAM Access: Privileged Access to Client Servers",
+  "summary": "All domain admin access goes through PAM in CSMS: ticket number, time-limited sessions, MFA.",
+  "source": "Justin Rideout (go-live 2026-07-08); CSMS update by Dakotah Makortoff",
+  "updated": "2026-08-20",
+  "blocks": [
+   {
+    "type": "note",
+    "text": "PAM Access in CSMS is the only supported way to get privileged (domain admin) access to client environments. The shared CSupport accounts are being disabled; do not rely on them. Microsoft 365 admin access is not part of PAM yet."
+   },
+   {
+    "type": "sub",
+    "text": "Rules"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Every session needs a ticket number or reason. Have it ready before requesting access.",
+     "Sessions are time-limited and expire automatically. Request access when you are ready to start work.",
+     "MFA setup must be completed before access is allowed (there is a setup button on the PAM page).",
+     "You get a Teams message 5 minutes before a session expires. Use Extend on the PAM page to add time; otherwise you are logged off.",
+     "Revoke your session when you are finished.",
+     "Field Technician access is available when you are marked on site.",
+     "Ignore mentions of RDP in PAM: we still connect with Splashtop through Atera.",
+     "If a club is not in PAM yet, it still uses its standard/legacy credentials."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Getting started"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Open PAM Access from the PAM section in CSMS."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Complete MFA setup."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Request access with the ticket number, connect, and do the work."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Revoke the session when done."
+   },
+   {
+    "type": "sub",
+    "text": "Entering passwords in a PAM session"
+   },
+   {
+    "type": "p",
+    "text": "When normal clipboard pasting is restricted, use the remote-support application’s \"paste as keystrokes\" feature. Make sure the password goes into the intended field and session."
+   },
+   {
+    "type": "p",
+    "text": "Report PAM bugs to Justin or Dakotah. A full user guide (PAM-Access-User-Guide.pdf) is attached to the go-live email."
+   }
+  ]
+ },
+ {
+  "id": "jonas-verification",
+  "section": "security",
+  "icon": "☎️",
+  "title": "Verify All Jonas Support Requests",
+  "summary": "Unexpected requests from \"Jonas support\" for remote access are suspicious until verified.",
+  "source": "Dan LeClerc, Support Manager",
+  "updated": "2026-07-17",
+  "blocks": [
+   {
+    "type": "note",
+    "text": "Attackers impersonate Jonas support to get remote access to club systems. Jonas support will not call unexpectedly asking for access. Treat any unexpected Jonas access request as suspicious until you have verified it."
+   },
+   {
+    "type": "sub",
+    "text": "Before granting any access"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Confirm the caller is using a recognized Jonas phone number or an @jonasclub.com email address."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Get the technician’s full name and the Jonas case number."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Verify the request directly with Jonas, using a contact you already know, not one the caller gives you."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "If anything does not match, do not grant access and escalate to a manager."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Document it in a ticket: caller name, phone number, case number, club, and what access was requested."
+   }
+  ]
+ },
+ {
+  "id": "hyperv-live-migration",
+  "section": "servers",
+  "icon": "🔁",
+  "title": "Hyper-V Live Migration Checklist",
+  "summary": "Pre-migration, network, storage, migration and post-migration checks for every VM move.",
+  "source": "Kanstantsin Famin, COO",
+  "updated": "2026-05-13",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Use this checklist for all future VM migrations."
+   },
+   {
+    "type": "sub",
+    "text": "Pre-migration planning"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Source and destination run compatible versions of Windows Server and Hyper-V.",
+     "Both hosts are joined to the same Active Directory domain.",
+     "CPU compatibility between the hosts is confirmed.",
+     "The destination has enough RAM, CPU and storage.",
+     "Current VM configuration and network settings are documented.",
+     "Both hosts have the latest Windows updates.",
+     "Antivirus exclusions for Hyper-V are configured."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Network configuration"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Network connectivity between the hosts is verified.",
+     "DNS resolution works between the servers; test ping and name resolution.",
+     "Virtual switches exist on both hosts and are configured identically.",
+     "Firewall rules allow Hyper-V Live Migration.",
+     "CredSSP or Kerberos authentication is enabled as required."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Storage validation"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The destination storage location exists.",
+     "There is enough free disk space.",
+     "Permissions on the VM storage folders are correct.",
+     "Storage health and performance are checked.",
+     "Snapshots/checkpoints are reviewed before migration."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Migration"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Monitor CPU, memory and network use during the migration.",
+     "Check VM status afterwards.",
+     "Confirm VM network connectivity.",
+     "Validate that applications and services work.",
+     "Check event logs for warnings or errors.",
+     "Confirm users can reach services normally."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Post-migration"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Remove old VM files from the source host, only after validation.",
+     "Update documentation with the new VM location.",
+     "Verify backup jobs on the destination host.",
+     "Update monitoring systems."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "csms-app",
+  "section": "tools",
+  "icon": "🧩",
+  "title": "CSMS Web App",
+  "summary": "New address, status pages, feedback page, and where things live in CSMS.",
+  "source": "Dakotah Makortoff, IT Technician",
+  "updated": "2026-08-20",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "CSMS moved to a new, locally hosted provider: https://csms.clubsupport.app/. The old address redirects, but update your bookmarks and links."
+   },
+   {
+    "type": "list",
+    "items": [
+     "Status page: available inside the app, and publicly at https://statusclubsupport.app/ for CSMS status and known service issues.",
+     "Feedback page: submit ideas and suggestions to improve CSMS.",
+     "PAM: privileged server access (see \"PAM Access\").",
+     "Support → Secret Sharing: send passwords and secrets (see \"Passwords & Secrets\").",
+     "Service → Procurement Request: purchasing requests (see \"Purchasing Requests\").",
+     "GeoPolicy section: record every geo-exclusion.",
+     "Client documentation: site notes such as entrances, parking and check-in for on-site visits.",
+     "On-Lunch status and on-call reporting."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Most areas were redesigned. Take time to explore the app and send feedback."
+   }
+  ]
+ },
+ {
+  "id": "ventoy-usb",
+  "section": "tools",
+  "icon": "💾",
+  "title": "Ventoy USB & On-Site Toolkit",
+  "summary": "Required technician kit, and how to build the standard Ventoy USB with Windows 11 and Parted Magic.",
+  "source": "Dan LeClerc, Support Manager",
+  "updated": "2026-03-12",
+  "blocks": [
+   {
+    "type": "sub",
+    "text": "Required equipment for on-site visits"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Basic hand tools and a measuring tape.",
+     "Cable tester / tone generator.",
+     "Crimper with side cutter.",
+     "Cable straps / zip ties.",
+     "NVMe caddy and SATA-to-USB adapter.",
+     "An assortment of large and small prefab Ethernet cables in your vehicle (large CAT6 rolls are shared).",
+     "Ventoy USB drive, at least 32 GB.",
+     "External hard drive, at least 2 TB, for data migrations, temporary backups and cloning."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Confirm with your Regional Manager what you already have. You may buy the Ventoy USB, the external drive and prefab cables yourself and expense them at month-end; if that is hard, ask your manager and purchasing will buy them."
+   },
+   {
+    "type": "sub",
+    "text": "Build the Ventoy USB"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Download Ventoy from https://www.ventoy.net/en/download.html and install it on the USB (instructions: https://www.ventoy.net/en/doc_start.html)."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Enable Secure Boot support when creating the USB. Do not disable Secure Boot on a client PC to boot Ventoy: that can trigger BitLocker recovery."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Copy ISO files into the main (empty) partition; each ISO becomes a boot option."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Add the latest Windows 11 ISO (Media Creation Tool or https://www.microsoft.com/en-us/software-download/)."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Add the Parted Magic ISO (link in Dan’s email of 2026-03-12; more at https://partedmagic.com/). Other images such as Hiren’s are optional."
+   },
+   {
+    "type": "step",
+    "num": 6,
+    "text": "Test-boot the USB on at least one system."
+   },
+   {
+    "type": "note",
+    "text": "The first time Ventoy boots on a new machine, you are asked to enroll the Ventoy key in the UEFI MOK manager. It takes a few seconds and is required on Secure Boot systems. Steps: https://www.ventoy.net/en/doc_secure.html"
+   }
+  ]
+ },
+ {
+  "id": "atera-issue-report",
+  "section": "tools",
+  "icon": "🐞",
+  "title": "Reporting an Atera Problem (HAR File)",
+  "summary": "What to capture when Atera misbehaves, so Atera support can investigate.",
+  "source": "Kanstantsin Famin, COO",
+  "updated": "2026-08-18",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "As soon as an issue happens in Atera:"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Take a screenshot of the issue, including the time."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Open Atera in Chrome or Firefox and press F12 to open Dev Tools."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Select the Network tab."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Reproduce the issue and wait for the page to finish loading. Stop recording."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Right-click a record → Save as HAR with content."
+   },
+   {
+    "type": "step",
+    "num": 6,
+    "text": "Optionally save the Console tab logs too (right-click → Save as)."
+   },
+   {
+    "type": "step",
+    "num": 7,
+    "text": "Send the files to Atera support."
+   },
+   {
+    "type": "note",
+    "text": "Ask Atera for Tier 2 support right away, not Tier 1."
+   }
+  ]
+ },
+ {
+  "id": "onsite-dispatch",
+  "section": "playbooks",
+  "icon": "🚗",
+  "title": "On-Site Visits: Requests, Dispatch & After-Hours",
+  "summary": "How to request a site visit, after-hours email rule, dispatch tickets, notes, and first-visit prep.",
+  "source": "Cameron Gray, Service Manager; Justin Rideout; Dan LeClerc; Artem Musalov",
+  "updated": "2026-06-29",
+  "blocks": [
+   {
+    "type": "sub",
+    "text": "Requesting a site visit"
+   },
+   {
+    "type": "list",
+    "items": [
+     "During business hours: Teams messages and calls to the Service Manager are fine.",
+     "After business hours (Ontario time): every site visit request must be emailed to the Service Manager, even if you already mentioned it in Teams. This is non-negotiable.",
+     "If there is an Atera ticket, put the ticket number in the email so it can be moved to the Service Dept. ticketing system. An internal note in Atera alone is not enough.",
+     "If you assign an Atera ticket to the Service Manager, tell him and confirm he knows."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "What the email must include"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Client name.",
+     "Contact person and details.",
+     "What the issue is.",
+     "Why an on-site is required.",
+     "Any urgency or timing the client mentioned."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Dispatch and documentation"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "On-site tickets are created and dispatched ahead of time in CSMS, usually by your Regional Manager."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Mark the ticket En-Route when you start travelling to the club."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "After the visit, add clear, detailed notes of the work done, with photos where applicable."
+   },
+   {
+    "type": "sub",
+    "text": "Before visiting a club for the first time"
+   },
+   {
+    "type": "p",
+    "text": "Check the club’s documentation in CSMS: which entrance to use, parking, check-in, who to ask for. If something is not documented, add it for the next person."
+   },
+   {
+    "type": "sub",
+    "text": "Field technicians"
+   },
+   {
+    "type": "p",
+    "text": "Requests for information from field technicians, and client requests to speak to one, go through the Service Manager. Do not call field techs directly or transfer calls to their cells: they are working on site and may not have the latest support history, licensing, access or troubleshooting context."
+   }
+  ]
+ },
+ {
+  "id": "purchasing-requests",
+  "section": "playbooks",
+  "icon": "🛒",
+  "title": "Purchasing Requests",
+  "summary": "All client purchases go through the CSMS Procurement Request page or purchasing@clubsupportinc.com.",
+  "source": "Kanstantsin Famin, COO; Justin Rideout",
+  "updated": "2026-08-06",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Applies to the Support and Service teams. Requests in Teams are not accepted. Verbal or phone requests must be turned into a ticket and submitted."
+   },
+   {
+    "type": "sub",
+    "text": "How to submit"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Preferred: CSMS → Service → Procurement Request. It fills in the client and contact details for the purchasing team.",
+     "Or email purchasing@clubsupportinc.com (forwarding the client’s email is fine)."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Include"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Client name and site/location.",
+     "Requestor name.",
+     "Item(s) and quantity.",
+     "Business justification or purpose.",
+     "Required-by date and delivery instructions, if any."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "user-offboarding",
+  "section": "playbooks",
+  "icon": "🚪",
+  "title": "User Offboarding",
+  "summary": "Use the Employee IT Offboarding Form for every offboarding, and save it as a record.",
+  "source": "Dan LeClerc, Support Manager",
+  "updated": "2026-03-19",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "The Employee IT Offboarding Form lists the systems and access points to review and secure, and serves as a record of what was done."
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Confirm the request comes from an authorized person (see \"Account Request Authorization & Verification\")."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Copy the \"User Offboarding\" template from Tech Team Documents in SharePoint."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Name the copy \"Club – Full Name or Position Name\", e.g. \"DER – Billy Joel\"."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Work through the relevant sections. Not every section applies to every club or role."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Save the completed form in the same SharePoint folder."
+   },
+   {
+    "type": "note",
+    "text": "Club-specific steps are in the client’s Support Policies, e.g. Calgary Winter Club removes the user from all distribution and security groups."
+   }
+  ]
+ },
+ {
+  "id": "ticket-monitoring",
+  "section": "playbooks",
+  "icon": "👀",
+  "title": "Daily Ticket Monitoring",
+  "summary": "Use the Unassigned, Assigned to Me and Everything filters; watch Everything in the first third of your shift.",
+  "source": "Dan LeClerc, Support Manager",
+  "updated": "2026-09-11",
+  "blocks": [
+   {
+    "type": "sub",
+    "text": "Use these three Atera filters regularly"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Filter",
+      "Why"
+     ],
+     [
+      "Unassigned",
+      "New tickets nobody has picked up yet."
+     ],
+     [
+      "Assigned to Me",
+      "Updates and replies on your own tickets."
+     ],
+     [
+      "Everything",
+      "Incoming replies on all tickets, whoever they are assigned to."
+     ]
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Watch the Everything filter during the first third of your shift. Clients sometimes add urgent or unrelated requests to an existing ticket; if its technician has not started yet, the reply could sit unnoticed for hours. If something needs immediate attention, step in or get it in front of someone who can help."
    }
   ]
  }

@@ -93,7 +93,7 @@ The 7 older clients (CHG, CMG, CWC, EGR, GLC, PRG, SSG) have no source zips here
 3. The harness renders the compiled component with React 17 from cdnjs. Its output in `temp/` is wiped by `gulp clean`, so just rebuild it.
 
 ## KB articles
-Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `security`, `patching`, `templates`; Client Templates is empty for now and shows a placeholder), `source` and `updated` date. Sections list their articles automatically. Content so far comes from team emails (Oct–Dec 2026). Client-specific rules go into that client's JSON instead, e.g. CWC → `Support Policies`.
+Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `security`, `patching`, `servers`, `tools`, `playbooks`, `templates`; Client Templates is empty for now and shows a placeholder), `source` and `updated` date. Sections list their articles automatically. Content so far comes from team emails (Jan–Dec 2026). Client-specific rules go into that client's JSON instead, e.g. CWC → `Support Policies`.
 
 ## Status
 - **Documented: 27 of 88 clients.**
@@ -114,5 +114,5 @@ Add an entry to `ARTICLES` in `data/articles.ts` with a `section` (`policies`, `
    - TRC's "Router + Switches + P2P" spreadsheet is an empty template.
    - Some photo folders are named as to-dos ("update room name", "(I think)").
 3. Add documentation for the remaining 61 clients.
-4. Build out the planned sections: Technical Library, Process Playbooks and Internal Operations.
+4. Process Playbooks exists (articles, section `playbooks`). Still to build: Technical Library and Internal Operations.
 5. Fill in the placeholder content in `README.md` and in the `package-solution.json` metadata.

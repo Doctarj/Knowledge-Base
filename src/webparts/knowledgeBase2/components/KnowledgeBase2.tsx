@@ -116,7 +116,7 @@ const SOPS = [
   {icon:'💻',title:'Slow Computer',time:'~20 min',steps:['Ask when slowness started and if anything changed.','Check Task Manager for high CPU/RAM/Disk usage.','End runaway processes.','Run Disk Cleanup and empty Recycle Bin.','Ensure at least 10% free space on C: drive.','Run quick malware scan.','Disable unnecessary startup programs.','Restart and test.','If still slow: check RAM, consider SSD upgrade.']},
 ];
 
-type Page = 'home'|'clients'|'client-detail'|'client-folder'|'sop'|'sop-detail'|'networks'|'security'|'servers'|'policies'|'tools'|'patching'|'templates'|'article';
+type Page = 'home'|'clients'|'client-detail'|'client-folder'|'sop'|'sop-detail'|'networks'|'security'|'servers'|'policies'|'tools'|'patching'|'templates'|'playbooks'|'article';
 interface Client {name:string;province:string;code:string;}
 interface Sop {icon:string;title:string;time:string;steps:string[];official?:boolean;}
 
@@ -616,6 +616,9 @@ const SECTION_PAGE: Record<ArticleSection,{page:Page;label:string}> = {
   security:{page:'security',label:'Security'},
   patching:{page:'patching',label:'Patching & Maintenance'},
   templates:{page:'templates',label:'Client Templates'},
+  servers:{page:'servers',label:'Server Guides'},
+  tools:{page:'tools',label:'Tools'},
+  playbooks:{page:'playbooks',label:'Process Playbooks'},
 };
 
 const articlesIn = (section:ArticleSection):KbArticle[] => ARTICLES.filter(a=>a.section===section);
@@ -727,14 +730,15 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(200px,1fr))',gap:12,marginBottom:'2rem'}}>
           {card('net',C.teal,'🌐','Networks','Configurations, VLAN, IP addressing, troubleshooting.','Reference',()=>this.nav('networks'))}
           {card('sec',C.rose,'🔒','Security','Incident response, password policies, best practices.','Critical',()=>this.nav('security'))}
-          {card('srv',C.teal,'🖥️','Server Guides','Setup, maintenance, and administration documentation.','Admin Guides',()=>this.nav('servers'))}
+          {card('srv',C.teal,'🖥️','Server Guides','Setup, maintenance, and administration documentation.',`${articlesIn('servers').length} guides`,()=>this.nav('servers'))}
           {card('pat',C.amber,'🩹','Patching & Maintenance','Atera patch profiles, maintenance nights, computers-on requirement.',`${articlesIn('patching').length} articles`,()=>this.nav('patching'))}
         </div>
         <SectionHeading text="Operations"/>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(200px,1fr))',gap:12,marginBottom:'2rem'}}>
           {card('sop',C.navy,'📋','Standard Operating Procedures','Most common ticket and call handling procedures.','12 procedures',()=>this.nav('sop'))}
-          {card('pol',C.purple,'📄','Internal Policies','Account requests, approvers, phone etiquette, alerts, geo-exclusions, licenses.',`${articlesIn('policies').length} policies`,()=>this.nav('policies'))}
-          {card('tls',C.teal,'🔧','Tools','RDP, VPN, Atera, M365 Admin guides.','RDP · VPN',()=>this.nav('tools'))}
+          {card('pbk',C.teal,'🧭','Process Playbooks','On-site dispatch, after-hours visits, purchasing, offboarding, ticket monitoring.',`${articlesIn('playbooks').length} playbooks`,()=>this.nav('playbooks'))}
+          {card('pol',C.purple,'📄','Internal Policies','Account requests, approvers, communication, geo-exclusions, licenses, team rules.',`${articlesIn('policies').length} policies`,()=>this.nav('policies'))}
+          {card('tls',C.teal,'🔧','Tools','CSMS, PAM, Secret Sharing, Ventoy, Atera troubleshooting.',`${articlesIn('tools').length} guides`,()=>this.nav('tools'))}
           {card('tpl',C.blue,'✉️','Client Templates','Ready-to-send client notices and emails.',articlesIn('templates').length>0 ? `${articlesIn('templates').length} templates` : 'Coming soon',()=>this.nav('templates'))}
         </div>
       </div>
@@ -860,6 +864,7 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       <div>
         <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
         <PageHeader title="Server Guides" subtitle="Server administration, setup, and maintenance documentation"/>
+        <ArticleList articles={articlesIn('servers')} onOpen={openArticle}/>
         <Accordion icon="🖥️" title="Server Documentation Template" defaultOpen>
           <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:'0.9rem'}}>
             <FieldGroup label="Server Name / Hostname" value="e.g. SRV-DC01" placeholder/>
@@ -899,6 +904,7 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       <div>
         <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
         <PageHeader title="Tools" subtitle="Setup guides and documentation for essential IT tools"/>
+        <ArticleList articles={articlesIn('tools')} onOpen={openArticle}/>
         {[{icon:'🖥️',title:'RDP Setup App',sub:'Remote Desktop Protocol configuration. Installation, connection profiles, and troubleshooting.',tag:'Remote Access'},{icon:'🔐',title:'VPN Setup App',sub:'Installing, configuring, and troubleshooting the VPN client for secure remote access.',tag:'Security'},{icon:'🤖',title:'Atera RMM',sub:'Remote monitoring and management. Agent deployment, alerts, and remote access.',tag:'RMM'},{icon:'☁️',title:'Microsoft 365 Admin',sub:'Managing M365 tenants, users, licenses, and security settings for clients.',tag:'M365'}].map(item=>(
           <div key={item.title} style={{background:C.white,border:`1px solid ${C.border}`,borderRadius:8,padding:'1.2rem',display:'flex',gap:'1rem',alignItems:'flex-start',marginBottom:'0.7rem'}}>
             <div style={{width:44,height:44,borderRadius:8,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'1.3rem',flexShrink:0,background:'rgba(0,75,68,0.08)'}}>{item.icon}</div>
@@ -917,6 +923,14 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
         <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
         <PageHeader title="Patching & Maintenance" subtitle="How workstations are patched and when clubs keep computers on for maintenance"/>
         <ArticleList articles={articlesIn('patching')} onOpen={openArticle}/>
+      </div>
+    );
+
+    const PlaybooksPage = (
+      <div>
+        <BackBtn label="Back to Knowledge Base" onClick={()=>this.nav('home')}/>
+        <PageHeader title="Process Playbooks" subtitle="Step-by-step workflows for on-site visits, purchasing, offboarding and ticket handling"/>
+        <ArticleList articles={articlesIn('playbooks')} onOpen={openArticle}/>
       </div>
     );
 
@@ -944,6 +958,7 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
       if (page==='tools')    return ToolsPage;
       if (page==='patching') return PatchingPage;
       if (page==='templates') return TemplatesPage;
+      if (page==='playbooks') return PlaybooksPage;
       return HomePage;
     };
 
@@ -974,15 +989,16 @@ export default class KnowledgeBase extends React.Component<IKnowledgeBaseProps, 
               <div style={{fontSize:'0.6rem',fontWeight:700,letterSpacing:'0.16em',textTransform:'uppercase',color:'rgba(255,255,255,0.45)',padding:'0 1.2rem 0.3rem'}}>Technical</div>
               <NavItem icon="🌐" label="Networks"      active={page==='networks'} onClick={()=>this.nav('networks')}/>
               <NavItem icon="🔒" label="Security"      active={page==='security'||(page==='article'&&selectedArticle?.section==='security')} onClick={()=>this.nav('security')}/>
-              <NavItem icon="🖥️" label="Server Guides" active={page==='servers'}  onClick={()=>this.nav('servers')}/>
+              <NavItem icon="🖥️" label="Server Guides" active={page==='servers'||(page==='article'&&selectedArticle?.section==='servers')}  onClick={()=>this.nav('servers')}/>
               <NavItem icon="🩹" label="Patching & Maintenance" active={page==='patching'||(page==='article'&&selectedArticle?.section==='patching')} onClick={()=>this.nav('patching')}/>
             </div>
             <div style={{height:1,background:'rgba(255,255,255,0.07)',margin:'0.7rem 1.2rem'}}/>
             <div>
               <div style={{fontSize:'0.6rem',fontWeight:700,letterSpacing:'0.16em',textTransform:'uppercase',color:'rgba(255,255,255,0.45)',padding:'0 1.2rem 0.3rem'}}>Operations</div>
               <NavItem icon="📋" label="SOPs"              active={page==='sop'||page==='sop-detail'} badge="9" onClick={()=>this.nav('sop')}/>
+              <NavItem icon="🧭" label="Process Playbooks" active={page==='playbooks'||(page==='article'&&selectedArticle?.section==='playbooks')} onClick={()=>this.nav('playbooks')}/>
               <NavItem icon="📄" label="Internal Policies" active={page==='policies'||(page==='article'&&selectedArticle?.section==='policies')} onClick={()=>this.nav('policies')}/>
-              <NavItem icon="🔧" label="Tools"             active={page==='tools'}    onClick={()=>this.nav('tools')}/>
+              <NavItem icon="🔧" label="Tools"             active={page==='tools'||(page==='article'&&selectedArticle?.section==='tools')}    onClick={()=>this.nav('tools')}/>
               <NavItem icon="✉️" label="Client Templates"  active={page==='templates'||(page==='article'&&selectedArticle?.section==='templates')} onClick={()=>this.nav('templates')}/>
             </div>
             <div style={{padding:'1.5rem 1.2rem',fontSize:'0.6rem',color:'rgba(255,255,255,0.22)',lineHeight:1.8,marginTop:'auto'}}>

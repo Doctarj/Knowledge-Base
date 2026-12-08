@@ -1,0 +1,2647 @@
+{
+ "name": "Royal Glenora Club",
+ "children": [
+  {
+   "type": "folder",
+   "name": "Applications",
+   "children": [
+    {
+     "type": "file",
+     "name": "RGL Applications",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Applications & Software"
+      },
+      {
+       "type": "sub",
+       "text": "Jonas (Club Management Software)"
+      },
+      {
+       "type": "p",
+       "text": "Royal Glenora uses Jonas for club management, membership, F&B point-of-sale, and accounting. The Jonas application runs from the app server below; workstations connect via the Jonas UNC path."
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Server",
+         "Jonas UNC",
+         "JAM (SQL) UNC",
+         "Jonas Username",
+         "Jonas Password"
+        ],
+        [
+         "RGC-EDM-APP1",
+         "\\\\RGC-EDM-APP1\\Jonas\\GJCWIN",
+         "RGC-EDM-APP1\\SQLEXPRESS",
+         "CSUPPORT",
+         "SUPCSI"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Common Issues"
+      },
+      {
+       "type": "sub",
+       "text": "Microsoft 365 / Office 365"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Username",
+         "Password"
+        ],
+        [
+         "Csupport@royalglenora.com",
+         "CSInc2017!"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "This is the tenant admin account used to manage Royal Glenora's Microsoft 365 users, licenses, and mailboxes."
+      },
+      {
+       "type": "sub",
+       "text": "Adobe Creative Cloud"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Username",
+         "Password"
+        ],
+        [
+         "Support@clubsupport.ca",
+         "CSInc2020!"
+        ],
+        [
+         "Graphicdesign@royalglenora.com",
+         "RGC-Adob3-GD#"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Used by the Marketing / Graphic Design workstation (RGC-WKS-113). Install Adobe Creative Cloud under the CSupport account, consistent with other Club Support sites."
+      },
+      {
+       "type": "sub",
+       "text": "Phone System"
+      },
+      {
+       "type": "p",
+       "text": "Managed Externally by Sunco"
+      },
+      {
+       "type": "sub",
+       "text": "Camera System"
+      },
+      {
+       "type": "p",
+       "text": "Mostly handled by Paladin, with some Axis cameras in a pilot project. Yuri has access to all cameras."
+      },
+      {
+       "type": "sub",
+       "text": "TV / Cable"
+      },
+      {
+       "type": "p",
+       "text": "All handled by Rogers Business."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "General",
+   "children": [
+    {
+     "type": "folder",
+     "name": "Guides",
+     "children": [
+      {
+       "type": "files",
+       "tabs": [
+        {
+         "tab": "Information",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Royal Glenora Club — General Information"
+          },
+          {
+           "type": "sub",
+           "text": "Address"
+          },
+          {
+           "type": "p",
+           "text": "11160 River Valley Road NW"
+          },
+          {
+           "type": "p",
+           "text": "P.O. Box 3180"
+          },
+          {
+           "type": "p",
+           "text": "Edmonton, Alberta, Canada"
+          },
+          {
+           "type": "p",
+           "text": "T5J 2G7"
+          },
+          {
+           "type": "sub",
+           "text": "Main Phone"
+          },
+          {
+           "type": "p",
+           "text": "Main Desk: 780-482-2371"
+          },
+          {
+           "type": "sub",
+           "text": "Hours"
+          },
+          {
+           "type": "p",
+           "text": "Monday to Friday: 5:00 a.m. – 12:00 a.m."
+          },
+          {
+           "type": "p",
+           "text": "Saturday: 6:00 a.m. – 11:00 p.m."
+          },
+          {
+           "type": "p",
+           "text": "Sunday: 6:00 a.m. – 11:00 p.m."
+          },
+          {
+           "type": "p",
+           "text": "Actual operating hours may vary — call ahead to confirm."
+          },
+          {
+           "type": "sub",
+           "text": "Main Contacts"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Name",
+             "Title",
+             "Main",
+             "Cell"
+            ],
+            [
+             "Scott Hippe",
+             "CEO",
+             "780-482-2371 ext 100",
+             "TBD"
+            ],
+            [
+             "Dorant Ricketts",
+             "Operations Manager",
+             "780-482-2371 ext 114",
+             "780-862-6489"
+            ],
+            [
+             "Steve Buzak",
+             "F&B Manager",
+             "TBD",
+             "TBD"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Escalation / Support Contacts"
+          },
+          {
+           "type": "sub",
+           "text": "Vendor & Support Contacts"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Vendor",
+             "Service",
+             "Contact"
+            ],
+            [
+             "Shaw",
+             "ISP",
+             "Dorant Ricketts"
+            ],
+            [
+             "Fortinet",
+             "Firewall / switches / Wi-Fi controller (FortiGate, FortiSwitch, FortiWLC)",
+             "Internal – Order through Dorant with approval from Scott (CEO)"
+            ],
+            [
+             "Jonas",
+             "Club management software (Jonas GJCWin / JAM)",
+             "Jonas support contact"
+            ],
+            [
+             "Konica Minolta",
+             "Office copiers (BizHub C3350i, C750i)",
+             ""
+            ],
+            [
+             "Epson / Bixolon",
+             "POS and kitchen order printers",
+             "Club Support - Procurement"
+            ],
+            [
+             "Duo (Cisco)",
+             "MFA for VPN",
+             "Club Support – Use tech account or contact your manager."
+            ],
+            [
+             "Adobe",
+             "Creative Cloud",
+             "Support@clubsupport.ca (CSI-managed admin account)"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "tab": "Network Drives",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "User Folders"
+          },
+          {
+           "type": "p",
+           "text": "This club uses a combination of OneDrive / SharePoint / redirected folders to store user files."
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Path"
+            ],
+            [
+             "\\\\RGC-EDM-FILE1\\User$\\username"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "How to Map a Drive to a User's PC"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Add the user to the relevant security group based on the request, once shared drives are confirmed."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "If the drive doesn't show up automatically, open File Explorer."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Right-click \"This PC\", then choose \"Map Network Drive\"."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Choose the drive letter and enter the UNC path for the share."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Make sure \"Reconnect at sign-in\" is checked."
+          }
+         ]
+        },
+        {
+         "tab": "New User Setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Onboarding Process — Active Directory"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Have the hiring manager / original ticket creator fill in a New User Request Form, with as much detail as possible (department, third-party applications, distribution lists, security groups, Jonas access, etc.)."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Create the new user on the domain controller (RGC-EDM-DC1, domain RoyalGlenora.local), in the proper OU/folder for their department."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If applicable, use a departing user in the same role as a template for group memberships (confirm with the ticket creator first)."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Add the user's job title to the AD \"Description\" field if that's the existing convention for other users."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "If the user needs VPN access, add them to the \"DUO Users\" and \"SSLVPN\" security groups (see Network/VPN.docx) and set up their Duo Mobile enrollment."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "Force an AD sync from RGC-EDM-FILE1 (Start-ADSyncSyncCycle -PolicyType Delta) so the account appears in Microsoft 365."
+          },
+          {
+           "type": "step",
+           "num": 7,
+           "text": "Use the Club Support Secret Sharing system to send any generated passwords — never send them in plain email."
+          },
+          {
+           "type": "p",
+           "text": "."
+          },
+          {
+           "type": "sub",
+           "text": "Onboarding Process — Microsoft 365"
+          },
+          {
+           "type": "step",
+           "num": 8,
+           "text": "Log in to Microsoft 365 with the Csupport@royalglenora.com account."
+          },
+          {
+           "type": "step",
+           "num": 9,
+           "text": "Find the new user and assign the license requested on the New User Request Form. If license is not available, please request through our standard process."
+          },
+          {
+           "type": "step",
+           "num": 10,
+           "text": "If mailbox delegation, distribution lists, or shared-mailbox access is requested, configure it in Exchange (e.g. grant \"Read and Manage\" on a shared mailbox)."
+          },
+          {
+           "type": "step",
+           "num": 11,
+           "text": "If Outlook doesn't auto-add a shared mailbox, add it manually: right-click the account name in the folder pane → Add shared folder or mailbox → enter the mailbox address."
+          },
+          {
+           "type": "sub",
+           "text": "Jonas Account"
+          },
+          {
+           "type": "p",
+           "text": "Jonas account should be handled internally by the club controller/HR. Please speak to your point of contact regarding this set up."
+          }
+         ]
+        },
+        {
+         "tab": "User Disable",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "User Disable / Offboarding"
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process — Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Club Support policy: rarely, if ever, delete accounts once created. Permissions and security group memberships are generally left intact."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Reset the password so the user cannot sign in with their previous credentials."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Right-click the user and select \"Disable\", if requested by the ticket."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Remove the user from the \"DUO Users\" and \"SSLVPN\" security groups if they had VPN access."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Force an AD sync from RGC-EDM-FILE1 (Start-ADSyncSyncCycle -PolicyType Delta) to push the change to Microsoft 365."
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process — Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "The offboarding process differs by ticket — double check what the creator wants removed vs. retained (e.g. mailbox access for a manager)."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Log in to the Microsoft 365 portal with Csupport@royalglenora.com and find the user to be offboarded."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "Press both \"Block Sign-in\" and \"Sign Out Of All Sessions\" to prevent further access."
+          },
+          {
+           "type": "step",
+           "num": 7,
+           "text": "If the license isn't being immediately transferred to another user, remove it under Licenses."
+          },
+          {
+           "type": "step",
+           "num": 8,
+           "text": "In Exchange, convert the mailbox to a shared mailbox. If Read Access, Send, or Send As access is requested, grant it here. Set up email forwarding if requested."
+          },
+          {
+           "type": "sub",
+           "text": "Jonas Account"
+          },
+          {
+           "type": "p",
+           "text": "Handled by Club"
+          }
+         ]
+        },
+        {
+         "tab": "Workstation Setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "New PC / Laptop Setup Guide"
+          },
+          {
+           "type": "sub",
+           "text": "Step 1 — Gather Important Information"
+          },
+          {
+           "type": "p",
+           "text": "Before replacing the old PC/laptop, collect:"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Whether the user uses VPN and/or Remote Desktop (works remotely).",
+            "Whether the user uses OneDrive (may require re-login/MFA reset).",
+            "Any non-standard applications, and which Jonas access/modules the user needs.",
+            "Printer information (which printers they need access to — see General/Printers.docx).",
+            "Existing PC name (cmd → hostname) and login details (cmd → whoami).",
+            "The user's current password."
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Back up bookmarks, saved passwords, and anything in Downloads to the desktop/documents/OneDrive before wiping the old machine — always verify rather than assuming data is server-synced."
+          },
+          {
+           "type": "sub",
+           "text": "Step 2 — Add PC to the Domain"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to the domain controller (RGC-EDM-DC1) under your CSI-NAME account, or ask your supervisor for the csupport credentials."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Go to This PC → Properties → Domain or Workgroup → Change, and join the domain (RoyalGlenora.local). This requires a restart and domain admin credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Step 3 — Add Printers"
+          },
+          {
+           "type": "p",
+           "text": "See General/Printers.docx for the current printer list and IP-based install steps. Print a test page to confirm connectivity once installed."
+          },
+          {
+           "type": "sub",
+           "text": "Step 4 — Remote Desktop / Work From Home"
+          },
+          {
+           "type": "p",
+           "text": "Enable RDP on the new device (see Network/RDP.docx) and verify the user's account has remote access permissions."
+          },
+          {
+           "type": "p",
+           "text": "Royal Glenora uses FortiClient VPN with Duo MFA (see Network/VPN.docx) — NOT the Windows built-in client or SonicWall or Unifi. Test the VPN by connecting the laptop to a hotspot, starting the VPN, and logging in with the user's credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Step 5 — User Account Configuration"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Clean up the taskbar (Settings → Personalization → Taskbar) and remove unnecessary icons (e.g. Copilot); pin the ones the user actually needs (browser, Office apps, Jonas shortcut).",
+            "Set default applications (Word, Excel, Outlook, browser).",
+            "Install any non-standard applications requested. Adobe Creative Cloud should be installed under the CSupport account for licensed users (see Applications/RGC Applications.docx).",
+            "Have the user sign in to Microsoft services and complete MFA setup if required.",
+            "Restore Downloads contents and re-import browser bookmarks/passwords.",
+            "Install SentinelOne and TeamViewer per standard Club Support procedure. (SentinelOne Should auto join on domain)",
+            "Disable UAC as the admin account and remove leftover manufacturer bloatware."
+           ]
+          }
+         ]
+        },
+        {
+         "tab": "Proper Server Shutdown and Startup Procedure",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Consult with the assigned server administrator and RGC management before doing any server shutdown or startup — servers are not rebooted without prior consent. If a shutdown is required:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Notify users and departments of the downtime, with an accurate timeframe for when services will be back up."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Schedule the downtime after hours (typically 11:00 PM – 4:00 AM MST/MDT) to minimize impact."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Shut down and/or restart the servers in the correct order, and log everything that occurs."
+          },
+          {
+           "type": "sub",
+           "text": "Servers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Server",
+             "Role",
+             "IP Address"
+            ],
+            [
+             "RGC-EDM-DC1",
+             "Domain Controller",
+             "10.11.12.8 / 10.11.12.34"
+            ],
+            [
+             "RGC-VHOST2019L",
+             "Virtualization Host (VMware)",
+             "10.11.12.181"
+            ],
+            [
+             "RGC-EDM-FILE1",
+             "File Server / ADSync Server",
+             "10.11.12.35"
+            ],
+            [
+             "RGC-EDM-APP1",
+             "Application / Jonas Server",
+             "10.11.12.36"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Start-up / Shutdown Order"
+          },
+          {
+           "type": "p",
+           "text": "RGC-VHOST2019L is the Vhost and VM controller. This needs to be turned on through ILO and then the VMs can be started."
+          }
+         ]
+        },
+        {
+         "tab": "Backup and Recovery",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Overview"
+          },
+          {
+           "type": "p",
+           "text": "Royal Glenora's servers are backed up with Cove Data Protection (N-able), Club Support's managed backup platform. Cove is cloud-first: the Backup Manager agent on each protected device sends deduplicated, encrypted backups directly to N-able's cloud storage, so a copy of the data is always kept off-site. All devices are managed centrally from the Cove management console rather than from a local backup server."
+          },
+          {
+           "type": "p",
+           "text": "Optionally, a LocalSpeedVault (a local copy of backups on a NAS or network share) can be enabled for faster on-site restores of large data sets."
+          },
+          {
+           "type": "p",
+           "text": "Accessing Cove"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Cove management console: https://backup.management — sign in with your Club Support Cove account and select the Royal Glenora customer.",
+            "Backup Manager (on the protected device itself): open the Backup Manager app, or browse to http://localhost:5000 on that server."
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Protected Devices"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Device",
+             "Role",
+             "Data Sources",
+             "Schedule",
+             "Retention"
+            ],
+            [
+             "RGC-EDM-DC1",
+             "Domain Controller",
+             "TBD (expected: Files & Folders, System State)",
+             "TBD",
+             "TBD"
+            ],
+            [
+             "RGC-EDM-FILE1",
+             "File Server / ADSync",
+             "TBD (expected: Files & Folders incl. User$ share, System State)",
+             "TBD",
+             "TBD"
+            ],
+            [
+             "RGC-EDM-APP1",
+             "Application / Jonas Server",
+             "TBD (expected: Files & Folders incl. Jonas\\GJCWIN, MS SQL for SQLEXPRESS, System State)",
+             "TBD",
+             "TBD"
+            ],
+            [
+             "RGC-VHOST2019L",
+             "VMware Host",
+             "TBD (confirm whether VMs are backed up at host level or individually)",
+             "TBD",
+             "TBD"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Daily / Routine Checks"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "In the Cove console, filter to Royal Glenora and review each device's last session status."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Investigate anything showing Failed, Completed with errors, or a last successful backup older than expected."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "For errors, open the device's session details (or Backup Manager on the server) to see which files or data source failed."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If a device hasn't reported in, check that the server is online and the Backup Service Controller service is running on it."
+          },
+          {
+           "type": "p",
+           "text": "Restore Procedures"
+          },
+          {
+           "type": "p",
+           "text": "Before any server-level restore, consult the server team and RGC management — the same consent rules as the Proper Server Shutdown and Startup Procedure apply."
+          },
+          {
+           "type": "p",
+           "text": "Restoring Files or Folders"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Open Backup Manager on the device the data came from (or use remote access from the Cove console)."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Go to the Restore tab and select the Files and Folders data source."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Choose the backup session (date/time) to restore from."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Browse to and select the files or folders needed."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Choose to restore to the original location or to an alternate folder. Restoring to an alternate location is safer when the user still has a current copy."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "Start the restore and confirm with the user that the data is correct."
+          },
+          {
+           "type": "p",
+           "text": "User redirected folders live on RGC-EDM-FILE1 (\\\\RGC-EDM-FILE1\\User$\\username), so most user-file restores are done from that server."
+          },
+          {
+           "type": "p",
+           "text": "Full Server / Disaster Recovery"
+          },
+          {
+           "type": "p",
+           "text": "If a server is lost entirely, Cove supports bare-metal recovery to new hardware or a VM, and (where configured) a continuously updated standby image using Recovery Console. This is an escalation-level task. Contact the server team before starting."
+          }
+         ]
+        },
+        {
+         "tab": "Device Inventory",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Full inventory transcribed from RGC — Current Devices List.xlsx and RGC — Current Router and Switches.xlsx. Split into two linked tables per workstation group (Identity/Hardware, then Displays/Access) so columns stay readable — match rows by Computer Name."
+          },
+          {
+           "type": "sub",
+           "text": "Servers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Server",
+             "Role",
+             "IP Address"
+            ],
+            [
+             "RGC-EDM-DC1",
+             "Domain Controller",
+             "10.11.12.8 / 10.11.12.34"
+            ],
+            [
+             "RGC-VHOST2019L",
+             "Virtualization Host (VMware)",
+             "10.11.12.181"
+            ],
+            [
+             "RGC-EDM-FILE1",
+             "File Server / ADSync Server",
+             "10.11.12.35"
+            ],
+            [
+             "RGC-EDM-APP1",
+             "Application / Jonas Server",
+             "10.11.12.36"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "See Network/Overview.docx for server credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Network Equipment"
+          },
+          {
+           "type": "p",
+           "text": "Firewall/Router: RGC-EDM-FW — Fortinet FortiGate 100E (P18827-04) — 10.11.12.1:8443"
+          },
+          {
+           "type": "p",
+           "text": "Wi-Fi Controller: FortiWLC (virtual appliance, runs on VMware) — 10.11.12.3"
+          },
+          {
+           "type": "p",
+           "text": "Switches: 10 FortiSwitches in the Upstairs Server Room, 10 in the Downstairs Switch Room (full list in Network/Overview.docx)."
+          },
+          {
+           "type": "sub",
+           "text": "Clubhouse Workstations & Laptops — Identity / Hardware"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location / User Area",
+             "Computer Name",
+             "Primary User",
+             "Serial Number",
+             "Make",
+             "Jonas ID"
+            ],
+            [
+             "Admin Office - Reception",
+             "RGC-EDM-W-081",
+             "cecile",
+             "81MBYJ2",
+             "Lenovo",
+             "—"
+            ],
+            [
+             "Admin Office - CEO",
+             "RGC-WKS-085*",
+             "scott.hippe",
+             "MJ06YAB8",
+             "Lenovo",
+             "M1"
+            ],
+            [
+             "Admin Office - Finance",
+             "RGC-WKS-096",
+             "finance",
+             "MJ0EALBL",
+             "Lenovo",
+             "C3"
+            ],
+            [
+             "Admin Office - Finance (laptop)",
+             "RGC-LAP-008",
+             "finance",
+             "MJ0FEJL3",
+             "Lenovo",
+             "C3"
+            ],
+            [
+             "Admin Office - Marketing / Graphic Design",
+             "RGC-WKS-113",
+             "graphicdesign",
+             "MJ0K4ZCM",
+             "Lenovo",
+             "n/a"
+            ],
+            [
+             "Admin Office - Marketing Manager",
+             "RGC-WKS-084",
+             "marketingmanager",
+             "MJ06QTRP",
+             "Lenovo",
+             "A2"
+            ],
+            [
+             "Admin Office - Marketing Manager (laptop)",
+             "RGC-LAP-012",
+             "marketingmanager",
+             "PF4BZ3H8",
+             "Lenovo",
+             "A2"
+            ],
+            [
+             "Admin Office - HR Manager",
+             "RGC-WKS-109",
+             "hrmanager",
+             "MJ0HPKYT",
+             "Lenovo",
+             "TR"
+            ],
+            [
+             "Admin Office - HR Assistant",
+             "RGC-LAP-001",
+             "hr",
+             "R90QCX2H",
+             "Lenovo",
+             "ZZ"
+            ],
+            [
+             "Admin Office - Member Services Manager",
+             "RGC-WKS-104",
+             "membership",
+             "—",
+             "Lenovo",
+             "C9"
+            ],
+            [
+             "Admin Office - Athletics Director",
+             "RGC-WKS-110",
+             "athleticsdirector",
+             "MJ0HLNP8",
+             "Lenovo",
+             "TS"
+            ],
+            [
+             "Admin Office - Athletics Director (laptop)",
+             "RGC-LAP-014",
+             "athleticsdirector",
+             "PW06QA3C",
+             "Lenovo",
+             "TS"
+            ],
+            [
+             "Admin Office - EA",
+             "RGC-WKS-098",
+             "ea",
+             "MJ0H4YLF",
+             "Lenovo",
+             "E3"
+            ],
+            [
+             "Admin Office - EA (laptop)",
+             "RGC-EDM-LAP002",
+             "ea",
+             "R90S63WX",
+             "Lenovo",
+             "E3"
+            ],
+            [
+             "Admin Office - EA (laptop)",
+             "RGC-LAP-015",
+             "ea",
+             "PW02DSAK",
+             "Lenovo",
+             "E3"
+            ],
+            [
+             "Admin Office - Assistant Catering Manager",
+             "RGC-WKS-112",
+             "catering",
+             "MJ0K1V1X",
+             "Lenovo",
+             "W2"
+            ],
+            [
+             "Admin Office - Catering Manager",
+             "RGC-WKS-111",
+             "cateringcoordinator",
+             "MJ0JN35R",
+             "Lenovo",
+             "A1"
+            ],
+            [
+             "Admin Office (user TBD)",
+             "RGC-WKS-106",
+             "BalaChaufhury",
+             "MJ0HY4TR",
+             "Lenovo",
+             "TM"
+            ],
+            [
+             "Admin Office (user TBD)",
+             "RGC-WKS-114",
+             "TBD",
+             "MJ0LKLT7",
+             "Lenovo",
+             "T7"
+            ],
+            [
+             "Admin Office - Tennis Director",
+             "RGC-LAP-002",
+             "TBD",
+             "MJ0AJN65",
+             "Lenovo",
+             "S1"
+            ],
+            [
+             "Admin Office - Sales",
+             "RGC-EDM-W-082",
+             "sales",
+             "815CYJ2",
+             "Dell",
+             "C4"
+            ],
+            [
+             "Admin Office - Facilities Director",
+             "RGC-LAP-004",
+             "facilities",
+             "MJ0AJN5X",
+             "Lenovo",
+             "R1"
+            ],
+            [
+             "Admin Office - Operations Manager",
+             "RGC-WKS-088",
+             "dorrant.ricketts",
+             "MJ09TWTR",
+             "Lenovo",
+             "T8"
+            ],
+            [
+             "Admin Office - Accounting",
+             "RGC-WKS-099",
+             "rgcaccounting",
+             "MJ0H50RK",
+             "Lenovo",
+             "TH"
+            ],
+            [
+             "Admin Office - Financial Controller (laptop)",
+             "RGC-CTROLT-0628",
+             "controller",
+             "PW0BMSG1",
+             "Lenovo",
+             "T9"
+            ],
+            [
+             "Admin Office - Financial Controller",
+             "RGC-WKS-105",
+             "controller",
+             "MJ0HY4TQ",
+             "Lenovo",
+             "T9"
+            ],
+            [
+             "Admin Office - F&B Manager",
+             "RGC-WKS-108",
+             "buzaks",
+             "MJ0HPKYB",
+             "Lenovo",
+             "TT"
+            ],
+            [
+             "Admin Office - F&B Manager (laptop)",
+             "RGC-LAP-006",
+             "buzaks",
+             "MJ0AJN66",
+             "Lenovo",
+             "L6"
+            ],
+            [
+             "Admin Office - HR (laptop)",
+             "RGC-HRESO-0425",
+             "HR",
+             "PW0CRW61",
+             "Lenovo",
+             "—"
+            ],
+            [
+             "Member Services - Reception 1",
+             "RGC-SWS-01",
+             "memberservices2",
+             "MJ07HLXB",
+             "Lenovo",
+             "Z9"
+            ],
+            [
+             "Member Services - Reception 2",
+             "RGC-SWS-02",
+             "memberservices1",
+             "MJ0AYG8T",
+             "Lenovo",
+             "Z8"
+            ],
+            [
+             "Kitchen Office",
+             "RGC-WKS-018",
+             "kitchen",
+             "DTSE6AA003220037C53000",
+             "Acer",
+             "—"
+            ],
+            [
+             "F&B Manager (laptop, Amber)",
+             "RGC-LAP-011",
+             "fbopsmanager",
+             "PF43ACDS",
+             "Lenovo",
+             "A8"
+            ],
+            [
+             "Assistant F&B Manager",
+             "RGC-WKS-100",
+             "kelly/raj",
+             "MJ0H4YS9",
+             "Lenovo",
+             "M4"
+            ],
+            [
+             "Penguin Club Daycare - Reception",
+             "RGC-WKS-086",
+             "playroom",
+             "MJ07GBGU",
+             "Lenovo",
+             "A6"
+            ],
+            [
+             "Penguin Club Daycare - Admin Office",
+             "RGC-WKS-101",
+             "karen.cholin",
+             "MJ0H50RB",
+             "Lenovo",
+             "AA"
+            ],
+            [
+             "Arena Office",
+             "RGC-WKS-089",
+             "arena/reccoordinator",
+             "MJ0AYG8F",
+             "Lenovo",
+             "C1"
+            ],
+            [
+             "Arena Office (laptop)",
+             "RGC-LAP-005",
+             "reccoordinator",
+             "MJ0AJN7R",
+             "Lenovo",
+             "FC"
+            ],
+            [
+             "Maintenance Shop - Assistant Manager",
+             "RGC-WKS-090",
+             "maintenance",
+             "MJ0AYGAC",
+             "Lenovo",
+             "B2"
+            ],
+            [
+             "Maintenance Shop - Facilities Manager",
+             "RGC-WKS-107",
+             "facilitiesmanager",
+             "MJ0HY4SB",
+             "Lenovo",
+             "TN"
+            ],
+            [
+             "Squash Office - Assistant Supervisor",
+             "RGC-WKS-081*",
+             "squash",
+             "—",
+             "Lenovo",
+             "SQ"
+            ],
+            [
+             "Squash Office - Supervisor",
+             "RGC-WKS-085*",
+             "pete.goodings",
+             "MJ095CRC",
+             "Lenovo",
+             "B9"
+            ],
+            [
+             "Housekeeping Office",
+             "RGC-WKS-059",
+             "TBD",
+             "MJ095CRP",
+             "Lenovo",
+             "B7"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Clubhouse Workstations & Laptops — Warranty / Login / Peripherals"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "Warranty",
+             "Password",
+             "Monitor 1",
+             "Monitor 2",
+             "Local Printer (USB)"
+            ],
+            [
+             "RGC-EDM-W-081",
+             "—",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "—"
+            ],
+            [
+             "RGC-WKS-085*",
+             "Out of Warranty",
+             "—",
+             "ThinkVision T23d-10",
+             "ThinkVision T23d-10",
+             "—"
+            ],
+            [
+             "RGC-WKS-096",
+             "Out of Warranty",
+             "Grelly2024$$",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "—"
+            ],
+            [
+             "RGC-LAP-008",
+             "Out of Warranty",
+             "Grelly2024$$",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-113",
+             "Apr 2026 – Apr 2028",
+             "—",
+             "P24q-10",
+             "ThinkVision T24v-20",
+             "—"
+            ],
+            [
+             "RGC-WKS-084",
+             "—",
+             "—",
+             "ThinkVision P24Q-10",
+             "ThinkVision P24Q-10",
+             "—"
+            ],
+            [
+             "RGC-LAP-012",
+             "—",
+             "—",
+             "n/a",
+             "n/a",
+             "—"
+            ],
+            [
+             "RGC-WKS-109",
+             "Oct 2022 – Oct 2025",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "EPSON ET-3850"
+            ],
+            [
+             "RGC-LAP-001",
+             "Out of Warranty",
+             "—",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-104",
+             "—",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-110",
+             "Out of Warranty",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-LAP-014",
+             "Jul 2023 – Jul 2024",
+             "—",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-098",
+             "Apr 2022 – Apr 2025",
+             "Plant@004",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-EDM-LAP002",
+             "Out of Warranty",
+             "Plant@004",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-LAP-015",
+             "Sept 2023 – Aug 2024",
+             "Plant@004",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-112",
+             "Apr 2023 – Apr 2026",
+             "—",
+             "Lenovo C27-30",
+             "LG IPS FullHD",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-111",
+             "Dec 2022 – Dec 2025",
+             "—",
+             "Dell P2713H",
+             "ThinkCentre Tio 4 Gen3",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-106",
+             "Sept 2022 – Sept 2025",
+             "—",
+             "Dell SE2422HX",
+             "Dell SE2422HX",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-114",
+             "Feb 2024 – Feb 2027",
+             "—",
+             "SANSUI ES-24F2",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-LAP-002",
+             "Out of Warranty",
+             "—",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-EDM-W-082",
+             "Out of Warranty",
+             "—",
+             "LG",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-LAP-004",
+             "Out of Warranty",
+             "—",
+             "HP Pavilion 22xw",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-088",
+             "Out of Warranty",
+             "—",
+             "ThinkVision E24-10",
+             "ThinkVision E24-10",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-099",
+             "Out of Warranty",
+             "—",
+             "Lenovo C27-30",
+             "ThinkVision E24-10",
+             "n/a"
+            ],
+            [
+             "RGC-CTROLT-0628",
+             "May 2024 – Jul 2025",
+             "LilBil6644*",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-105",
+             "Sept 2022 – Sept 2025",
+             "LilBil6644*",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-108",
+             "Oct 2022 – Oct 2025",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-LAP-006",
+             "Out of Warranty",
+             "—",
+             "n/a",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-HRESO-0425",
+             "Jul 2024 – Sep 2027",
+             "Saturn-02",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "RGC-SWS-01",
+             "Out of Warranty",
+             "Mscomputer1961*",
+             "Lenovo C27-30",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-SWS-02",
+             "Out of Warranty",
+             "Mscomputer1961*",
+             "SANSUI ES-24F2",
+             "SANSUI ES-24F2",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-018",
+             "n/a",
+             "—",
+             "Acer S220HQL",
+             "—",
+             "HP LaserJet P160cdn"
+            ],
+            [
+             "RGC-LAP-011",
+             "Mar 2023 – Mar 2026",
+             "$Nickolas#1015",
+             "Dell P2317H",
+             "Dell P2317H",
+             "HP LaserJet Professional 1102w"
+            ],
+            [
+             "RGC-WKS-100",
+             "Apr 2022 – Apr 2025",
+             "—",
+             "ThinkVision S27e-20",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-086",
+             "Out of Warranty",
+             "Pkids2020@",
+             "ThinkVision E24-10",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-101",
+             "Apr 2022 – Apr 2025",
+             "—",
+             "ThinkVision E24-10",
+             "LG IPS FullHD",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-089",
+             "Apr 2022 – Apr 2025",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-LAP-005",
+             "Out of Warranty",
+             "—",
+             "Lenovo C27-30",
+             "Lenovo C27-30",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-090",
+             "Out of Warranty",
+             "—",
+             "Acer G245HQ",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-107",
+             "Sept 2022 – Sept 2025",
+             "—",
+             "ThinkVision S27e-20",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-081*",
+             "—",
+             "—",
+             "ThinkVision E24-10",
+             "n/a",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-085*",
+             "Out of Warranty",
+             "—",
+             "Acer S230HL",
+             "ViewSonic VA2456",
+             "n/a"
+            ],
+            [
+             "RGC-WKS-059",
+             "Out of Warranty",
+             "—",
+             "LG Full HD",
+             "n/a",
+             "n/a"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "POS Terminals"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location",
+             "Computer Name",
+             "Login",
+             "Password",
+             "Serial Number",
+             "Make",
+             "Warranty",
+             "Jonas ID",
+             "Monitor"
+            ],
+            [
+             "Fitness POS",
+             "RGC-WKS-094",
+             "fitadmin / fitness",
+             "Pila9-M8-La5",
+             "MJ067XZ0",
+             "Lenovo",
+             "Out of Warranty",
+             "S3",
+             "Dell U2417H"
+            ],
+            [
+             "Royal Cafe POS",
+             "RGC-RCAFE-0322",
+             "patio1",
+             "RGC@SUMMER2026",
+             "MJ0H3Q87",
+             "Lenovo",
+             "May 2022 – May 2025",
+             "TK",
+             "ThinkCentre AiO"
+            ],
+            [
+             "Hot Shots Cafe POS",
+             "RGC-WKS-103",
+             "patio1",
+             "RGC@SUMMER2026",
+             "MJ0H3Q94",
+             "Lenovo",
+             "—",
+             "TL",
+             "ThinkCentre AiO"
+            ],
+            [
+             "Restaurant POS - Main Entrance",
+             "RGC-WKS-087",
+             "patio1",
+             "RGC@SUMMER2026",
+             "MJ07UH08",
+             "Lenovo",
+             "Out of Warranty",
+             "TE",
+             "ThinkCentre AiO"
+            ],
+            [
+             "Restaurant POS - Dining 1",
+             "RGC-WKS-092",
+             "patio1",
+             "RGC@SUMMER2026",
+             "MJ0AYGBY",
+             "Lenovo",
+             "Out of Warranty",
+             "TJ",
+             "Dell P2314H"
+            ],
+            [
+             "Restaurant POS - Dining 2",
+             "RGC-WKS-097",
+             "patio1",
+             "RGC@SUMMER2026",
+             "MJ0H3Q8A",
+             "Lenovo",
+             "Apr 2022 – Apr 2025",
+             "TF",
+             "ThinkCentre AiO"
+            ],
+            [
+             "Restaurant POS - Bar",
+             "RGC-WKS-077",
+             "patio1",
+             "RGC@SUMMER2026",
+             "BJDFXD2",
+             "Dell",
+             "—",
+             "TG",
+             "ELO ET1717L-7CWB"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "POS Receipt Printers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location",
+             "Model",
+             "Serial Number"
+            ],
+            [
+             "Restaurant POS - Main Entrance",
+             "BIXOLON SRP-350plusIII",
+             "USA8DKA21040023"
+            ],
+            [
+             "Restaurant POS - Dining 1",
+             "EPSON TM-T88V (M244A)",
+             "MXHF000029"
+            ],
+            [
+             "Restaurant POS - Dining 2",
+             "BIXOLON SRP-350plusIII",
+             "USA8DKA21070265"
+            ],
+            [
+             "Restaurant POS - Bar",
+             "EPSON TM-T88V (M244A)",
+             "MXDF206673"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Check-in Kiosks (non-domain)"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location",
+             "Computer Name",
+             "Serial Number",
+             "Make"
+            ],
+            [
+             "Recreation Check-in",
+             "DESKTOP-FD4JUOF",
+             "8CC1433SGB",
+             "HP"
+            ],
+            [
+             "Member Services Check-in 1",
+             "DESKTOP-RDOTII7",
+             "8CC2110W14",
+             "HP"
+            ],
+            [
+             "Member Services Check-in 2",
+             "DESKTOP-PLNULQU",
+             "8CC1420N20",
+             "HP"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Check-in kiosks are not domain-joined."
+          },
+          {
+           "type": "sub",
+           "text": "Printers / Copiers"
+          },
+          {
+           "type": "p",
+           "text": "Full detail (IP, MAC, login, model) is in General/Printers.docx."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "name": "Printers",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Order Printers (Kitchen / Bar)"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Share Name",
+         "Network Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login"
+        ],
+        [
+         "Kitchen Order Hot",
+         "EP7F85BCENSN4",
+         "Epson TM-U220B (M188B)",
+         "On line in kitchen",
+         "10.11.222.4",
+         "F8:25:51:7F:85:BC",
+         "Epson / X82H205006"
+        ],
+        [
+         "Bar Order Printer",
+         "EPF686F5ENSN4",
+         "Epson TM-T88VI (M338A)",
+         "On line in Bar",
+         "10.11.222.10",
+         "50:57:9C:F6:86:F3",
+         "Epson / X6WY132788"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Network Chit Printers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Printer",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login"
+        ],
+        [
+         "RGC-WKS-102 POS Chit",
+         "Bixolon SRP-350plusIII",
+         "Royal Cafe",
+         "10.11.13.10",
+         "00:15:94:CC:28:9F",
+         "no login required"
+        ],
+        [
+         "RGC-WKS-103 POS Chit",
+         "Bixolon SRP-350plusIII",
+         "Hot Shots Cafe",
+         "10.11.13.37",
+         "00:15:94:CC:28:F8",
+         "no login required"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Shared Office Printers / Copiers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Printer",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login",
+         "Remote Panel"
+        ],
+        [
+         "Konica BizHub",
+         "Konica Minolta C3350i",
+         "Member Quiet Room / Business Center",
+         "10.11.12.174",
+         "00:20:6B:4B:CF:BD",
+         "administrator / 12345678",
+         "—"
+        ],
+        [
+         "Konica Admin",
+         "Konica Minolta C750i",
+         "Admin Office",
+         "10.11.12.115",
+         "00:20:6B:F9:1D:76",
+         "administrator / 12345678",
+         "https://10.11.12.115:50443/panel/remote_panel.cgi"
+        ],
+        [
+         "FIERY Admin",
+         "Konica Minolta C750i (Fiery controller)",
+         "Admin Office",
+         "10.11.12.176",
+         "00:20:6B:F9:1D:76",
+         "—",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Local (USB) Printers by Workstation"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Location",
+         "Computer Name",
+         "Local Printer (USB)"
+        ],
+        [
+         "Admin Office - HR Manager",
+         "RGC-WKS-109",
+         "EPSON ET-3850"
+        ],
+        [
+         "Kitchen Office",
+         "RGC-WKS-018",
+         "HP LaserJet P160cdn"
+        ],
+        [
+         "F&B Manager (laptop)",
+         "RGC-LAP-011",
+         "HP LaserJet Professional 1102w"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "POS Receipt Printers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Location",
+         "Model",
+         "Serial Number"
+        ],
+        [
+         "Restaurant POS - Main Entrance",
+         "BIXOLON SRP-350plusIII",
+         "USA8DKA21040023"
+        ],
+        [
+         "Restaurant POS - Dining 1",
+         "EPSON TM-T88V (M244A)",
+         "MXHF000029"
+        ],
+        [
+         "Restaurant POS - Dining 2",
+         "BIXOLON SRP-350plusIII",
+         "USA8DKA21070265"
+        ],
+        [
+         "Restaurant POS - Bar",
+         "EPSON TM-T88V (M244A)",
+         "MXDF206673"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Installing a Network Printer on a Workstation"
+      },
+      {
+       "type": "step",
+       "num": 1,
+       "text": "Confirm the printer's IP address and model from the tables above."
+      },
+      {
+       "type": "step",
+       "num": 2,
+       "text": "Make sure the user has the relevant group membership for the printer to be used, if access is restricted by department."
+      },
+      {
+       "type": "step",
+       "num": 3,
+       "text": "In Windows, add the printer via Settings → Printers & scanners → Add device, using the printer's share from RGC-EDM-FILE1, or RGC-EDM-APP1."
+      },
+      {
+       "type": "step",
+       "num": 4,
+       "text": "Install manufacturer drivers if Windows doesn't detect the correct model automatically (Konica, Epson, and Bixolon printers typically need vendor drivers)."
+      },
+      {
+       "type": "step",
+       "num": 5,
+       "text": "Send a test print to verify connectivity."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "Network",
+   "children": [
+    {
+     "type": "files",
+     "tabs": [
+      {
+       "tab": "Overview",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "Domain Controller & Core Servers"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server",
+           "Role",
+           "IP Address",
+           "Username",
+           "Password"
+          ],
+          [
+           "RGC-EDM-DC1",
+           "Domain Controller",
+           "10.11.12.8 / 10.11.12.34",
+           "csupport",
+           "CSInc2017!"
+          ],
+          [
+           "RGC-VHOST2019L",
+           "Virtualization Host (VMware)",
+           "10.11.12.181",
+           "csupport",
+           "Confirm with Manager"
+          ],
+          [
+           "RGC-EDM-FILE1",
+           "File Server / ADSync Server",
+           "10.11.12.35",
+           "csupport",
+           "CSInc2017!"
+          ],
+          [
+           "RGC-EDM-APP1",
+           "Application / Jonas Server",
+           "10.11.12.36",
+           "csupport",
+           "CSInc2017!"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Active Directory domain: RoyalGlenora.local"
+        },
+        {
+         "type": "sub",
+         "text": "Active Directory Synchronization"
+        },
+        {
+         "type": "p",
+         "text": "AD sync runs on RGC-EDM-FILE1. To force a delta sync, run:"
+        },
+        {
+         "type": "sub",
+         "text": "Start-ADSyncSyncCycle -PolicyType Delta"
+        },
+        {
+         "type": "sub",
+         "text": "Redirected / User Folders"
+        },
+        {
+         "type": "p",
+         "text": "This club uses a combination of OneDrive / SharePoint / redirected folders to store user files."
+        },
+        {
+         "type": "sub",
+         "text": "\\\\RGC-EDM-FILE1\\User$\\username"
+        },
+        {
+         "type": "sub",
+         "text": "Jonas / Application Server"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server",
+           "Jonas UNC",
+           "JAM UNC",
+           "Jonas Username",
+           "Jonas Password"
+          ],
+          [
+           "RGC-EDM-APP1",
+           "\\\\RGC-EDM-APP1\\Jonas\\GJCWIN",
+           "RGC-EDM-APP1\\SQLEXPRESS",
+           "CSUPPORT",
+           "SUPCSI"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Router / Firewall"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Device",
+           "Model",
+           "Mgmt Address",
+           "MAC",
+           "Serial",
+           "Location",
+           "Username",
+           "Password"
+          ],
+          [
+           "RGC-EDM-FW",
+           "Fortinet FortiGate 100E (P18827-04)",
+           "10.11.12.1:8443",
+           "70:4C:A5:79:FE:4F",
+           "FG100E4Q17027798",
+           "Upstairs Server Room",
+           "admin",
+           "r&c28-ich3Qim?h1tro&"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Wi-Fi Controller"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Device",
+           "IP",
+           "MAC",
+           "Location",
+           "Username",
+           "Password"
+          ],
+          [
+           "FortiWLC (virtual appliance, runs on VMware)",
+           "10.11.12.3",
+           "00:50:56:98:46:3D",
+           "Upstairs Server Room",
+           "admin",
+           "Yst@2023!"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Wi-Fi Networks"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "SSID",
+           "Passphrase",
+           "Domain Access"
+          ],
+          [
+           "RGC Staff Wifi",
+           "RGCStaff123!",
+           "Yes"
+          ],
+          [
+           "RGC Member Wifi",
+           "royalglenora",
+           "No"
+          ],
+          [
+           "RGC Guest Wifi",
+           "n/a",
+           "No"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "TBD — Confirm whether any additional SSIDs exist (e.g. a dedicated POS or irrigation network) beyond the three listed above."
+        },
+        {
+         "type": "sub",
+         "text": "Switches"
+        },
+        {
+         "type": "p",
+         "text": "All FortiSwitches are managed centrally from the FortiGate (RGC-EDM-FW) — there is no separate per-switch login."
+        },
+        {
+         "type": "sub",
+         "text": "Upstairs Server Room"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Host Name",
+           "IP",
+           "Model",
+           "Serial"
+          ],
+          [
+           "RGC-EDM-SW01",
+           "169.254.1.36",
+           "FortiSwitch 448D-FPOE",
+           "S448DFTF20000938"
+          ],
+          [
+           "RGC-EDM-SW02",
+           "169.254.1.22",
+           "FortiSwitch 248E-POE",
+           "S248EPTF18005046"
+          ],
+          [
+           "RGC-EDM-SW03",
+           "169.254.1.30",
+           "FortiSwitch 248E-POE",
+           "S248EPTF18001695"
+          ],
+          [
+           "RGC-EDM-SW04",
+           "169.254.1.28",
+           "FortiSwitch 248E-FPOE",
+           "S248EFTF19012246"
+          ],
+          [
+           "RGC-EDM-SW06",
+           "169.254.1.24",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001873"
+          ],
+          [
+           "RGC-EDM-SW07",
+           "169.254.1.35",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22002129"
+          ],
+          [
+           "RGC-EDM-SW08",
+           "169.254.1.33",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22002098"
+          ],
+          [
+           "RGC-EDM-SW09",
+           "169.254.1.27",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001971"
+          ],
+          [
+           "RGC-EDM-SW10",
+           "169.254.1.31",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001900"
+          ],
+          [
+           "RGC-EDM-SW20",
+           "169.254.1.32",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22002083"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Downstairs Switch Room"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Host Name",
+           "IP",
+           "Model",
+           "Serial"
+          ],
+          [
+           "RGC-EDM-SW05",
+           "169.254.1.12",
+           "FortiSwitch 248E-FPOE",
+           "S248EFTF19012258"
+          ],
+          [
+           "RGC-EDM-SW11",
+           "169.254.1.26",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001954"
+          ],
+          [
+           "RGC-EDM-SW12",
+           "169.254.1.34",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22002032"
+          ],
+          [
+           "RGC-EDM-SW13",
+           "169.254.1.18",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22002125"
+          ],
+          [
+           "RGC-EDM-SW14",
+           "169.254.1.25",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22002048"
+          ],
+          [
+           "RGC-EDM-SW15",
+           "169.254.1.38",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001855"
+          ],
+          [
+           "RGC-EDM-SW16",
+           "169.254.1.29",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001967"
+          ],
+          [
+           "RGC-EDM-SW17",
+           "169.254.1.23",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22000715"
+          ],
+          [
+           "RGC-EDM-SW18",
+           "169.254.1.15",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22000423"
+          ],
+          [
+           "RGC-EDM-SW19",
+           "169.254.1.37",
+           "FortiSwitch 248E-POE",
+           "S248EPTF22001740"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "VLANs"
+        },
+        {
+         "type": "p",
+         "text": "Found in fortinet VLAN settings."
+        },
+        {
+         "type": "sub",
+         "text": "ISP / Internet"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Provider",
+           "Account #",
+           "Contact #",
+           "Type",
+           "Static IP"
+          ],
+          [
+           "Shaw",
+           "TBD",
+           "TBD",
+           "TBD",
+           "TBD"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Public Website / DNS Domain"
+        },
+        {
+         "type": "p",
+         "text": "(Distinct from the internal Active Directory domain above — this is the club's public-facing website/DNS domain, if managed by Club Support.)"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Domain",
+           "DNS Provider",
+           "User",
+           "Password"
+          ],
+          [
+           "TBD (royalglenora.com — confirm registrar)",
+           "TBD",
+           "TBD",
+           "TBD"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Phone System"
+        },
+        {
+         "type": "p",
+         "text": "Sunco"
+        },
+        {
+         "type": "sub",
+         "text": "Cameras"
+        },
+        {
+         "type": "p",
+         "text": "Paladin"
+        },
+        {
+         "type": "sub",
+         "text": "Cable / TV"
+        },
+        {
+         "type": "p",
+         "text": "Rogers"
+        },
+        {
+         "type": "sub",
+         "text": "Server Room Locations"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Upstairs Server Room — houses RGC-EDM-SW01/02/03/04/06/07/08/09/10/20, the FortiGate firewall, and the FortiWLC Wi-Fi controller.",
+          "Downstairs Switch Room — houses RGC-EDM-SW05/11/12/13/14/15/16/17/18/19."
+         ]
+        }
+       ]
+      },
+      {
+       "tab": "VPN",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "Server Info"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server Name",
+           "Type",
+           "IP Range",
+           "Pre-Shared Key"
+          ],
+          [
+           "rgc-edm-fw03.fortiddns.com (https://96.53.115.6:4434)",
+           "SSL (FortiClient SSL-VPN)",
+           "10.212.134.200 – 10.212.134.210",
+           "n/a"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Custom port: 4434 (the FortiGate's admin GUI uses port 8443 — the SSL-VPN portal above uses 4434)."
+        },
+        {
+         "type": "p",
+         "text": "This VPN is required when setting up an RDP connection to an office PC from off-site."
+        },
+        {
+         "type": "sub",
+         "text": "Royal Glenora FortiClient VPN Setup (client-based, not the Windows built-in client)"
+        },
+        {
+         "type": "sub",
+         "text": "DUO MFA (one-time setup per user)"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Ensure the user is a member of the \"DUO Users\" and \"SSLVPN\" security groups in Active Directory. Adding new users to Duo has an additional cost to the club — confirm this is authorized before proceeding."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Log in to the Duo Admin Dashboard (ask Kostya or Dan for credentials if you don't have them)."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Under the Users tab, click \"Directory Sync\" to import or update the user."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Select the user, scroll down, and add their cell number so they can receive the Duo Mobile activation text."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Back on the Users page, click the link to send the Duo authorization link to the user's cell."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "Have the user install Duo Mobile from Google Play or the App Store."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once installed, the user clicks the link in the text message to open the app and complete setup."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "The user follows the guided steps (they must know their domain account credentials). Once done, they can receive MFA notifications from the FortiClient desktop app."
+        },
+        {
+         "type": "sub",
+         "text": "On the PC"
+        },
+        {
+         "type": "step",
+         "num": 9,
+         "text": "Download the FortiClient VPN client from https://www.fortinet.com/support/product-downloads#vpn — choose the \"FortiClient VPN only\" build."
+        },
+        {
+         "type": "step",
+         "num": 10,
+         "text": "Alternatively, browse to the FortiGate SSL-VPN web portal (https://96.53.115.6:4434) and log in with the user's credentials (Duo must already be set up) to download the client from within the portal."
+        },
+        {
+         "type": "step",
+         "num": 11,
+         "text": "Once the client is installed, create a new VPN connection profile:"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Field",
+           "Value"
+          ],
+          [
+           "VPN type",
+           "SSL-VPN"
+          ],
+          [
+           "Connection Name",
+           "Royal Glenora VPN"
+          ],
+          [
+           "Remote Gateway",
+           "rgc-edm-fw03.fortiddns.com"
+          ],
+          [
+           "Customize port",
+           "4434"
+          ],
+          [
+           "Enable SSO for VPN Tunnel",
+           "Unchecked"
+          ],
+          [
+           "Authentication",
+           "Save login (or Prompt on login)"
+          ],
+          [
+           "Username",
+           "the user's domain / VPN username"
+          ],
+          [
+           "Client Certificate",
+           "None"
+          ]
+         ]
+        },
+        {
+         "type": "step",
+         "num": 12,
+         "text": "While the client connects, it sends an MFA push to Duo — accept the security prompt on the phone. This confirmation window can sometimes open behind the FortiClient window; if the login stalls at a percentage and won't move, check for a hidden window behind the client and click Yes."
+        },
+        {
+         "type": "sub",
+         "text": "Troubleshooting"
+        },
+        {
+         "type": "list",
+         "items": [
+          "VPN connects but stalls partway: check for a hidden Duo confirmation prompt behind the FortiClient window.",
+          "User cannot connect at all: confirm they are in both the \"DUO Users\" and \"SSLVPN\" AD security groups, and that Duo Mobile is activated on their phone."
+         ]
+        }
+       ]
+      },
+      {
+       "tab": "RDP",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "RDP (Remote Desktop)"
+        },
+        {
+         "type": "sub",
+         "text": "Before You Start — Enable RDP on the Office PC"
+        },
+        {
+         "type": "p",
+         "text": "While logged into the CSupport account on the office device, open Remote Desktop settings and enable RDP access. Add the user's account to the list of users allowed to remotely access the PC (check the relevant security group as well)."
+        },
+        {
+         "type": "p",
+         "text": "To create a saved shortcut, open Remote Desktop Connection, enter the device's IP address (from cmd → ipconfig), and save the .rdp shortcut to the desktop."
+        },
+        {
+         "type": "sub",
+         "text": "RDP Setup Checklist"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The user's office computer name / terminal server name or IP address.",
+          "VPN access — required for remote (off-site) connections. See VPN.docx for Royal Glenora's FortiClient/Duo setup.",
+          "Remote Desktop access is enabled on the office computer, and the user has been added to the list of who can remotely access the PC (check security groups).",
+          "Sleep/hibernate is disabled on the office computer so it stays reachable.",
+          "The user's domain username and password."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Making the Connection"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Confirm the user is connected to the Royal Glenora VPN (for off-site connections)."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Verify the office computer is online by pinging its computer name or IP address."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Open Remote Desktop Connection on the user's home computer (Windows key + R, type mstsc, press Enter)."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Enter the office computer name or terminal server name."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Enter the user's domain username and password when prompted."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "Accept the security warning to continue connecting."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once connected, verify the user can reach their network drives, Jonas / applications, and any other required resources."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "To save a shortcut for next time: open RDC, enter the server name and username, click Show Options, choose Save As, and save the .rdp file to the desktop — double-click it later to reconnect automatically."
+        },
+        {
+         "type": "note",
+         "text": "NOTE: RGC DOES NOT HAVE A TERMINAL SERVER"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

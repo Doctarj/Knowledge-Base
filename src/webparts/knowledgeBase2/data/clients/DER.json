@@ -1,0 +1,1021 @@
+{
+ "name": "Derrick Golf and Winter Club",
+ "children": [
+  {
+   "type": "folder",
+   "name": "Applications",
+   "children": [
+    {
+     "type": "file",
+     "name": "DER Applications",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Jonas"
+      },
+      {
+       "type": "p",
+       "text": "Derrick Golf and Winter Club uses Jonas throughout the club, including the office, kitchen, restaurant, and other operational areas."
+      },
+      {
+       "type": "sub",
+       "text": "Common Issues"
+      },
+      {
+       "type": "p",
+       "text": "Jonas does not launch: Check that the J: drive is connected and accessible."
+      },
+      {
+       "type": "sub",
+       "text": "TELUS"
+      },
+      {
+       "type": "p",
+       "text": "The phones at Derrick Golf and Winter Club use TELUS. Club Support does not administer the phone system. Any phone-related issues should be directed to TELUS."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "General",
+   "children": [
+    {
+     "type": "folder",
+     "name": "Guides",
+     "children": [
+      {
+       "type": "files",
+       "tabs": [
+        {
+         "tab": "Information",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "The Derrick Golf and Winter Club is located at"
+          },
+          {
+           "type": "p",
+           "text": "3500 119 ST NW\nEdmonton, AB\nT6J 5P5"
+          },
+          {
+           "type": "sub",
+           "text": "Hours of Operation"
+          },
+          {
+           "type": "p",
+           "text": "Reception\nMonday – Sunday: 5:30 a.m. – 10:30 p.m."
+          },
+          {
+           "type": "p",
+           "text": "Administration\nMonday – Friday: 8:00 a.m. – 4:00 p.m."
+          },
+          {
+           "type": "sub",
+           "text": "Reception"
+          },
+          {
+           "type": "p",
+           "text": "Phone: 780-437-1833\nFax: 780-434-3100\nfrontdesk@derrickclub.com"
+          },
+          {
+           "type": "sub",
+           "text": "Contacts"
+          },
+          {
+           "type": "p",
+           "text": "Michelle Quast (Club Controller/Main Contact)"
+          },
+          {
+           "type": "p",
+           "text": "mquast@derrickclub.com"
+          },
+          {
+           "type": "p",
+           "text": "For any on-site visits or if Michelle needs to be contacted by phone, call Reception at 780-437-1833 and ask to be transferred to Michelle."
+          },
+          {
+           "type": "sub",
+           "text": "Escalation Contacts"
+          },
+          {
+           "type": "p",
+           "text": "General ticket escalation: Dan LeClerc/Kanstantin Famin\nHardware procurement (cameras, equipment, switches, etc.): Yuri Chervinsky\nAdvanced network functions: Konstantin Kopylov (K2)\nPhone systems: TELUS – Club Support does not administer the phone system\nServers: Stanislav Alekseichyk"
+          }
+         ]
+        },
+        {
+         "tab": "Network Drives",
+         "blocks": [
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Network Drive",
+             "Group",
+             "Path"
+            ],
+            [
+             "Shared Data (S:)",
+             "All Users",
+             "\\\\derrick.local\\data\\shared"
+            ],
+            [
+             "Users Private Data (U:)",
+             "All Users",
+             "\\\\derrick.local\\data\\private\\%username%"
+            ],
+            [
+             "Jonas Data (J:)",
+             "All Users",
+             "\\\\fs-01.derrick.local\\jonas"
+            ],
+            [
+             "Management Data (M:)",
+             "Management Folder Users",
+             "\\\\derrick.local\\data\\management"
+            ],
+            [
+             "Pro Shop Data (P:)",
+             "Pro Shop Folder Users",
+             "\\\\derrick.local\\data\\proshop"
+            ],
+            [
+             "AdminOffice Data (X:)",
+             "Admin office Folder Users",
+             "\\\\fs-01.derrick.local\\Adminoffice"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "How to Map Drives to a User’s PC"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "For M:, P:, or X:, add the user to the relevant AD group based on the request."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "S:, U:, and J: are mapped automatically through Group Policy for users."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If the drive does not automatically appear, run gpupdate /force or sign out and sign back in."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If necessary, the drive can be mapped manually using the path listed in the table above."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Make sure “Reconnect at sign-in” is enabled."
+          }
+         ]
+        },
+        {
+         "tab": "New User setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Onboarding Process - Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Have the hiring manager/original ticket creator fill in the New User Request Form."
+          },
+          {
+           "type": "p",
+           "text": "Make sure that the user provides as much detail as possible. This includes any other third-party applications, distribution lists, security groups, shared folders, etc."
+          },
+          {
+           "type": "p",
+           "text": "Derrick users are created in Active Directory. Always perform account changes in Active Directory even if the same options exist in Microsoft 365 (example: resetting passwords)."
+          },
+          {
+           "type": "p",
+           "text": "Create the new user in:"
+          },
+          {
+           "type": "p",
+           "text": "Edmonton → Users → Office365 Users"
+          },
+          {
+           "type": "p",
+           "text": "For Derrick, the username format is:"
+          },
+          {
+           "type": "p",
+           "text": "First initial + Last name @derrickclub.com"
+          },
+          {
+           "type": "p",
+           "text": "Kim Melnychuk → kmelnychuk@derrickclub.com"
+          },
+          {
+           "type": "p",
+           "text": "If applicable, you can use a departing user as a template for the new user (ask the ticket creator beforehand). Add the user’s job title in “Description” if other users in the company have their job title listed as well."
+          },
+          {
+           "type": "p",
+           "text": "Add the new user into the relevant shared folders and security groups based on the New User Request Form."
+          },
+          {
+           "type": "p",
+           "text": "Drive access groups include:"
+          },
+          {
+           "type": "p",
+           "text": "Management Data (M:) – Management Folder Users\nPro Shop Data (P:) – Pro Shop Folder Users\nAdminOffice Data (X:) – Admin office Folder Users"
+          },
+          {
+           "type": "p",
+           "text": "Shared Data (S:), Users Private Data (U:), and Jonas Data (J:) are mapped through Group Policy."
+          },
+          {
+           "type": "p",
+           "text": "After creating the user, run ADsyncDC01.ps1 located on the desktop to push/sync the newly created user."
+          },
+          {
+           "type": "p",
+           "text": "Make sure to use the Secret Sharing system from Club Support when sending passwords:"
+          },
+          {
+           "type": "p",
+           "text": "https://csms.clubsupportinc.com/secrets"
+          },
+          {
+           "type": "sub",
+           "text": "Onboarding Process - Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "Log in to Microsoft 365 with the Club Support admin account."
+          },
+          {
+           "type": "p",
+           "text": "Find the newly created user and under Licenses, grant the license (if any) requested by the ticket creator, which should be outlined in the New User Request Form."
+          },
+          {
+           "type": "p",
+           "text": "If a license is required, send an email to Licenses@clubsupportinc.com using the following format:"
+          },
+          {
+           "type": "p",
+           "text": "Subject: Add (1/2/etc.) license to Derrick Golf and Winter Club"
+          },
+          {
+           "type": "p",
+           "text": "Body:"
+          },
+          {
+           "type": "p",
+           "text": "License is for:"
+          },
+          {
+           "type": "p",
+           "text": "User Requesting License (username@derrickclub.com)"
+          },
+          {
+           "type": "p",
+           "text": "Exchange Online/Business Standard Monthly/Yearly Commit"
+          },
+          {
+           "type": "p",
+           "text": "Requested by:"
+          },
+          {
+           "type": "p",
+           "text": "Manager/Controller Ticket No."
+          },
+          {
+           "type": "p",
+           "text": "Depending on the request, mailbox delegation, distribution lists, and other Microsoft 365-exclusive groups should also be assigned in Exchange."
+          },
+          {
+           "type": "p",
+           "text": "To assign mailbox delegation, go to Exchange, select the appropriate mailbox, and add the new user under the required permissions. For example, if the user requires access to a shared mailbox, add the user under the “Read and Manage” permissions."
+          },
+          {
+           "type": "p",
+           "text": "Outlook usually adds the shared mailbox to the user’s mailbox automatically, but if this doesn’t occur, you can add the mailbox manually in Outlook. To do this, right-click the account name in the left folder pane, select Add shared folder or mailbox, and enter the mailbox address."
+          }
+         ]
+        },
+        {
+         "tab": "User disable",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Offboarding Process - Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Club Support Policy dictates that we rarely, if ever delete accounts in systems once created. Permissions and security group memberships in AD are generally left intact."
+          },
+          {
+           "type": "p",
+           "text": "Reset the password to ensure that the user cannot sign-in with their previous credentials. Afterwards, right click the user to be offboarded, and press “Disable” if requested. If any changes are done, make sure to run the DeltaSync script on the desktop."
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process - Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "The offboarding process differs from club to club, so double check the ticket as the creator will usually include what needs to be taken off and what needs to be retained"
+          },
+          {
+           "type": "p",
+           "text": "Log in to the 365 portal with csupport@ @derrickclub.comand find the user to be offboarded. To disallow the user from signing back in, press both “Block Sign-in” and “Sign Out Of All Sessions” to remove the user."
+          },
+          {
+           "type": "p",
+           "text": "To unlicense a user, go to “Licenses” and remove their Microsoft 365 Basic/Standard license to remove their Outlook and Word license. If the license isn’t immediately being transferred to another user, you can remove the license by emailing Licenses@clubsupportinc.com"
+          },
+          {
+           "type": "indent",
+           "text": "Subject: Remove (1/2/etc.) license in Derrick Golf and Winter Club\nBody:\n\nLicense is for:\n\nDeparting User (username@derrickclub.com)\nExchange Online/Business Standard Monthly/Yearly Commit\nRequested by:\nManager/Controller\t\tTicket No."
+          },
+          {
+           "type": "p",
+           "text": "In Exchange, go to the user to be offboarded, and convert their mailbox into a shared mailbox. If Read Access, Send, or Send As access is requested by the ticket creator, this is also done in Exchange. Email forwarding is also done in Exchange if requested by the ticket creator."
+          }
+         ]
+        },
+        {
+         "tab": "Workstation setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "New PC / Laptop Setup Guide"
+          },
+          {
+           "type": "sub",
+           "text": "STEP 1 – GATHER IMPORTANT INFORMATION"
+          },
+          {
+           "type": "p",
+           "text": "Before replacing the old PC/laptop, collect the following information:"
+          },
+          {
+           "type": "sub",
+           "text": "Required Information"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Check if the user uses:"
+           ]
+          },
+          {
+           "type": "list",
+           "items": [
+            "VPN (if user works remotely)",
+            "Remote Desktop (if user works remotely)",
+            "OneDrive (might require re-login/MFA reset)",
+            "Any non-standard applications"
+           ],
+           "level": 1
+          },
+          {
+           "type": "list",
+           "items": [
+            "Printer information (what printers they have access to)",
+            "Existing PC name",
+            "CMD for: Hostname (existing PC name) and whoami (User login details)",
+            "Ask the user for their password"
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Backup Important User Data"
+          },
+          {
+           "type": "p",
+           "text": "Export bookmarks and saved passwords and save them temporarily to desktop, documents, or OneDrive. Check if files are in Downloads as well and copy them to desktop/documents/OneDrive as necessary. Desktop/Documents usually do not need manual backup but always verify before assuming data is server-synced."
+          },
+          {
+           "type": "sub",
+           "text": "Check Folder Redirection / Offline Files"
+          },
+          {
+           "type": "p",
+           "text": "Determine whether folders are available offline. If necessary, contact the office to configure offline files properly."
+          },
+          {
+           "type": "sub",
+           "text": "AFTER INFORMATION IS COLLECTED"
+          },
+          {
+           "type": "p",
+           "text": "Once all information and backups are complete, either remove PC from DOMAIN. This way AD stays clean or rename it if PC gets repurposed. Power off the old PC and install/power on the new PC. If replacing a laptop, it may be easier to leave the old one running temporarily for reference."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 2 – ADD PC TO THE DOMAIN"
+          },
+          {
+           "type": "sub",
+           "text": "Login"
+          },
+          {
+           "type": "p",
+           "text": "Login to the domain controller (DC-01) under your CSI-NAME account. If you require the Csupport credentials, feel free to ask your immediate supervisor/manager."
+          },
+          {
+           "type": "sub",
+           "text": "Renaming the PC and Joining the Domain."
+          },
+          {
+           "type": "p",
+           "text": "Go to This PC -> Properties -> Domain or Workgroup -> Change and enter the domain name. In this case, it is CHGOLF. This will require a restart and the server administrator credentials."
+          },
+          {
+           "type": "p",
+           "text": "The naming convention for DER has been mixed until Club Support has taken over from the previous IT provider. Our own naming convention is as follows:"
+          },
+          {
+           "type": "p",
+           "text": "DER-[FirstInitial][First3LettersOfLastName]-[MonthYearOfSetUp]"
+          },
+          {
+           "type": "p",
+           "text": "For example, if you set up a workstation for John Doe on July 2026, the device name will be:"
+          },
+          {
+           "type": "indent",
+           "text": "DER-JDoe-0726"
+          },
+          {
+           "type": "sub",
+           "text": "STEP 3 – ADD PRINTERS"
+          },
+          {
+           "type": "sub",
+           "text": "Method 1 – From Server"
+          },
+          {
+           "type": "p",
+           "text": "Install printers directly from \\\\DC-01"
+          },
+          {
+           "type": "sub",
+           "text": "Method 2 – Windows Printer Settings"
+          },
+          {
+           "type": "p",
+           "text": "Navigate to Settings -> Printers and dd printers manually if necessary."
+          },
+          {
+           "type": "p",
+           "text": "Some printers require manufacturer drivers, make sure to print test pages if unsure which printer is correct and to test connections."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 4 – REMOTE DESKTOP / WORK FROM HOME"
+          },
+          {
+           "type": "p",
+           "text": "Enable RDP"
+          },
+          {
+           "type": "p",
+           "text": "While logged into the CSupport account on the new device, navigate to Remote Desktop settings and enable RDP access. Allow the user's account to remote into the PC and verify that RDP permissions are enabled for their account."
+          },
+          {
+           "type": "p",
+           "text": "To create the shortcut, enter Remote Desktop Connection, input the device IP address (from CMD -> ipconfig) and save the RDP shortcut to the desktop."
+          },
+          {
+           "type": "p",
+           "text": "VPN Setup"
+          },
+          {
+           "type": "p",
+           "text": "Currently Derrick uses Ubiquiti Firewall L2TP Windows Built-in VPN, so refer to the separate Derrick Club VPN Setup guide for the complete setup. Once that’s finished, test the VPN by:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Connecting laptop to a hotspot"
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Starting the VPN"
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Login with user credentials"
+          },
+          {
+           "type": "p",
+           "text": "If VPN setup fails, uninstall WAN Miniports in Device Manager, reboot the device, and retry."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 5 – USER ACCOUNT CONFIGURATION"
+          },
+          {
+           "type": "sub",
+           "text": "Taskbar Cleanup"
+          },
+          {
+           "type": "p",
+           "text": "Change the taskbar settings in Settings -> Personalization -> Taskbar Settings and adjust taskbar preferences, including changing the search icon, removing the weather/current news popup on the left, and aligning the icons to the left or center."
+          },
+          {
+           "type": "p",
+           "text": "Make sure to remove the unnecessary icons such as 365 Copilot and pin the necessary ones, such as Chrome, Adobe, Word, etc."
+          },
+          {
+           "type": "sub",
+           "text": "Set Default Applications"
+          },
+          {
+           "type": "p",
+           "text": "Configure defaults such as Word, Excel, Outlook, etc."
+          },
+          {
+           "type": "sub",
+           "text": "Install Additional Applications"
+          },
+          {
+           "type": "p",
+           "text": "Install any non-standard applications required by the user. Some applications require admin rights. Adobe Creative Cloud should be installed under the CSupport account. Install Jonas (if required)."
+          },
+          {
+           "type": "p",
+           "text": "(Add camera installation)"
+          },
+          {
+           "type": "sub",
+           "text": "Microsoft Account Sign-In"
+          },
+          {
+           "type": "p",
+           "text": "Have the user sign into Microsoft services and complete MFA setup if required ."
+          },
+          {
+           "type": "sub",
+           "text": "Final Data Restore"
+          },
+          {
+           "type": "p",
+           "text": "Re-add printers if needed, restore Downloads folder contents, and import browser bookmarks/passwords into the preferred browser."
+          },
+          {
+           "type": "sub",
+           "text": "Install SentinelOne and TeamViewer"
+          },
+          {
+           "type": "p",
+           "text": "SentinelOne requires an installation package from K2, while Teamviewer can be installed thorugh the Club Support website. Go to the website, then Client Support, then scroll down to install TeamViewer. Make sure to set the password to the standard Club Support password!"
+          },
+          {
+           "type": "sub",
+           "text": "Remove Bloat"
+          },
+          {
+           "type": "p",
+           "text": "Depending on the original model of the new workstation/laptop, there will be most likely be some bloatware left on the device. As the admin account, disable UAC and uninstall unnecessary programs that were left over during the installation."
+          }
+         ]
+        },
+        {
+         "tab": "Proper Server Shutdown and Startup Procedure",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Consult with Yurii/Stan and any managers before doing any server shutdowns and startups. They are in charge of the regularly scheduled server reboots for most of the clubs. If they are unavailable, contact Kosta as we do not reboot servers without prior consent. If a shutdown is required, here is a general guideline to maintain connectivity:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Notify users and departments of the downtime and provide an accurate timeframe on when services can be fully up and running again."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Schedule the downtime after hours (Usually 10:00 PM to 4:00 AM local time) to prevent any issues in the future."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Shutdown and/or restart the servers as required and log everything that occurs."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "name": "Printers",
+     "blocks": [
+      {
+       "type": "table",
+       "rows": [
+        [
+         "IP",
+         "Username",
+         "Password",
+         "Location",
+         "Type",
+         "Printer Name"
+        ],
+        [
+         "10.0.0.22",
+         "—",
+         "—",
+         "Henk's Office",
+         "Network",
+         "Xerox Henk's Office"
+        ],
+        [
+         "10.0.0.196",
+         "—",
+         "—",
+         "Reception",
+         "Network",
+         "Xerox C620 Reception"
+        ],
+        [
+         "10.0.0.201",
+         "admin",
+         "1111",
+         "Admin Office",
+         "Network",
+         "XEROX AltaLink C8170"
+        ],
+        [
+         "10.0.0.229",
+         "—",
+         "—",
+         "Snack Shack",
+         "Network",
+         "Snack Shack"
+        ],
+        [
+         "10.0.0.223",
+         "epson",
+         "serial",
+         "Kitchen / Salad",
+         "Network",
+         "Salad"
+        ],
+        [
+         "10.0.0.199",
+         "—",
+         "—",
+         "Michelle's Office",
+         "Network",
+         "Michelle Office Printer"
+        ],
+        [
+         "10.0.0.199",
+         "—",
+         "—",
+         "Michelle's Office",
+         "Network",
+         "Michelles Office Payroll"
+        ],
+        [
+         "10.0.0.212",
+         "epson",
+         "epson",
+         "Kitchen",
+         "Network",
+         "Kitchen2"
+        ],
+        [
+         "10.0.0.211",
+         "epson",
+         "epson",
+         "Kitchen",
+         "Network",
+         "Kitchen1"
+        ],
+        [
+         "10.0.0.198",
+         "—",
+         "—",
+         "Chef's Office",
+         "Network",
+         "Chef's Office Color"
+        ],
+        [
+         "10.0.0.198",
+         "—",
+         "—",
+         "Chef's Office",
+         "Network",
+         "Chef's Office BW"
+        ],
+        [
+         "10.0.0.228",
+         "—",
+         "—",
+         "Catering Office",
+         "Network",
+         "Catering Office Printer"
+        ],
+        [
+         "10.0.0.210",
+         "No credentials",
+         "No credentials",
+         "Behind Bar",
+         "Network",
+         "Bar"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Regular Printers (\\\\dc-01):"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "Network",
+   "children": [
+    {
+     "type": "files",
+     "tabs": [
+      {
+       "tab": "Overview",
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Derrick appears in Unifi under “DER-UDMPro”. Here, network information can be seen, such as APs, network switches, cameras, phones, etc. To access Unifi, ask your manager for the credentials."
+        },
+        {
+         "type": "p",
+         "text": "[Derrick UniFi – DER-UDMPro](https://unifi.ui.com/consoles/D8B3701FD4D600000000076D70D30000000007C88523000000006430FE72:1452384691/network/default/dashboard?utm_source=chatgpt.com)"
+        },
+        {
+         "type": "p",
+         "text": "Artem – Manages most phone systems; however, Derrick’s phone system is managed by TELUS and is not administered by Club Support\nYuri – Responsible for tech/equipment acquisition and camera installations\nKonstantin (K2) – Responsible for most higher-level network functions"
+        },
+        {
+         "type": "p",
+         "text": "Gateway IP: 10.0.0.1\nProvider: TELUS Communications (173.183.208.14) – UDMPro\nSecondary Provider: Shaw Communications – WAN2\nDomain Name: derrickclub.com/derrick.local"
+        },
+        {
+         "type": "sub",
+         "text": "Domain Servers"
+        },
+        {
+         "type": "p",
+         "text": "• DC-01 (10.0.0.10) – Windows Server 2016 Standard\n• DC-02 (10.0.0.12) – Windows Server 2022 Standard"
+        },
+        {
+         "type": "sub",
+         "text": "Other Servers"
+        },
+        {
+         "type": "p",
+         "text": "• File Server: FS-01 (10.0.0.13) – Windows Server 2022 Standard\n• SQL-01 (10.0.0.11) – Windows Server 2016 Standard\n• Hyper-V Server: HV-04751 (10.0.0.6)\n• RD-01 (10.0.0.14) – Windows Server 2022 Standard"
+        },
+        {
+         "type": "sub",
+         "text": "VPN Server"
+        },
+        {
+         "type": "p",
+         "text": "Name: DER-VPN\nType: L2TP\nSubnet: 192.168.10.0/28\nServer Address: 173.183.208.14\nRADIUS: DC-01 NPS\nDNS: 10.0.0.10"
+        },
+        {
+         "type": "sub",
+         "text": "Phones"
+        },
+        {
+         "type": "p",
+         "text": "Derrick Golf and Winter Club phones use TELUS. The phone system is managed by TELUS and is not administered by Club Support. Any phone-related inquiries and issues should be directed to TELUS."
+        },
+        {
+         "type": "sub",
+         "text": "Cameras"
+        },
+        {
+         "type": "p",
+         "text": "Cameras can be viewed and managed through Unifi."
+        },
+        {
+         "type": "sub",
+         "text": "Wi-Fi Networks"
+        },
+        {
+         "type": "p",
+         "text": "• DerrickClubOpen WiFi: Open network for members and guests\n• Unpain Clinic: Network used by Unpain Clinic\n• Derrick Club Internal: Internal club network\n• CCIVisage: Network used for Visage"
+        },
+        {
+         "type": "sub",
+         "text": "VLANs"
+        },
+        {
+         "type": "p",
+         "text": "VLAN 1 - Main - Subnet: 10.0.0.0/21\nVLAN 5 - Security - Subnet: 10.5.0.0/24\nVLAN 20 - Phones - Subnet: 10.0.20.0/24\nVLAN 30 - Members WiFi - Subnet: 10.0.24.0/21\nVLAN 50 - Unpain Clinic - Subnet: 192.168.1.0/24\nVLAN 100 - Management - Subnet: 10.0.100.0/24\nVLAN 150 - Visage - Subnet: 192.168.150.0/24"
+        },
+        {
+         "type": "sub",
+         "text": "Server Room Locations"
+        },
+        {
+         "type": "p",
+         "text": "The server room is located downstairs, near the washrooms, past the HR office."
+        }
+       ]
+      },
+      {
+       "tab": "VPN",
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Derrick Club VPN Setup 2025"
+        },
+        {
+         "type": "p",
+         "text": "Ubiquiti Firewall L2TP Windows Build-in"
+        },
+        {
+         "type": "p",
+         "text": "Connection"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "IP",
+           "173.183.208.14"
+          ],
+          [
+           "PSK",
+           "Club2323!"
+          ],
+          [
+           "RADIUS",
+           "DC-01 NPS"
+          ],
+          [
+           "IP RANGE",
+           "192.168.10.2-192.168.10.14 (13 usable hosts)"
+          ],
+          [
+           "DNS",
+           "10.0.0.10"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Security"
+        },
+        {
+         "type": "image",
+         "b64": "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Y8hrLsOSaWDNwBxotoFxaBbT3lxGK2hjZH06mJNSKnFFsO0yO67fvVIx70dna9/vaWEmtFtd20yN3dLRfT7oT5b3tkMUf3vFbTIZntkj0NDv6cVtT97I0xsDgA7jRD+aKp/TkVI+C3VMf/E8EPp0jog+QI9H1H5q14a5vcU+GOyMOFMAqMZG2udBSq6jGN+ARaxkbQcwBmsm9yqyOJp8GhWi0DuRsZG27OgzQNG4YBODY4xdnQZqOrm7tmNtOK3sljxbbRwqhc1hplUZIXsjdTKoyVerXJGPqhtKUTGzBklvEhDeMY6mVRVA9WowWAYEGOZGWjIEKxzWFn7pGCb1WdXThkhvWRvp+8KqhtIVJGseP5hVDBvVy8FaA23uXVDQsmZ1V5ZHf+9TFUdQjuKsayMN7gEcG44HxVrWRhudAEJXubRo6oUssgjeXGoqMsFc5rCe8hB7mRlwyJCNQ3rZ+KfJUVOHwCzWazWazWazWazWazWazWazWaz4jpHRD8oR6MVpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRyWkclpHJaRy6R0Q/KEf4AHRDx6gR6c0Xscd1BS8d6cyh6se8qpbGubHu2PB44lSb1jo3MpgeNclKZI3Ncxl9tcwpbIXMkDL23UxCkLmSbyrW2V4kcFcdnlvrSz/9T93CWzMc0FpI4lOoyR0hktDK8US6J94eGFnGqkDmGN7DRzSswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswswsx0joh+UI+w87THFLM8kl5am2zNru90SRw4KgkbTdtYcO41U95FJGtGXcp227PG6Rlg3cdE7rgVi3ae4yNEpc14oMKgUVskjC+6tKdWncpw3csMhaQGNoBQq9r274SF4wwRdI9u9dIHuoMMFtEla7xwPpT8RHRD8oR/gAdEPyhH2HtDi2Jhph94qsL3sd81U+Qt6zK1HwR2i3Jl9Ey97GucMAXKj3tB8SnyhtxbwrRDewQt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VGvXsOm5YTX9umqNf7eqNevYdNywmv7dKRZNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBNwJuBCRtMPLr2HTcsJr+3/Adh03LCa/t/wHYdNywhA3TKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqZUyplTKmVMqWdNyw/iDERMCjjOanNTmpzU5qc1OanNTmpzU5qc1OahFotQnAxcQwlL9wAAAAAAAAWUVSF03LD+Vk067bJjASkAo1AgVHnEWGyApk8fxNhnf6k7D+CcUmk8UAmI/F5NpcQUfwt91em5Yfysj8UAAEEsPzEajIJQgHmgEjbX2jnn+JsM7/UnYfwtDoQHRGFXQCfG4xJUwBuAxs1YlR2NSDYF5Qwe2g24G4ISCtQOYg2E3LF+Fvur03LD+IQBDQT4JOCTgk4JOCRCA4FTAxdSlJRr4cEnBJwScEhQdJO/wBSdh/AhhGManaiiAFpgIlXFRSyAyJO0BWAKPVkBYAeH4W+6vTcsP4lYAtB+61rWta1rWtawaGLIBEIM5w04acNOGnDThpw04acNOGnDThpw0WkAYDoO2u/4P8A/9oADAMBAAIAAwAAABCAIgwwwQQwwwwwwwwwwwwwwwwwwwwwwwQQxQq5bPwLFB6djfzzzzzzzzzzzzzzzzzyBTxTzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzTjyDzjjjzD3TjjTDizzTRTzzzzzzzzzzzh+43rwV2uzw0zVyxwhP8Aft288888888848880979+88888888888888888888888888884cM9Ms+8888888888888888888888888888KqQ2W3W1sIkb7hSomYbRS9888888o0888sMsMMMMMMMMMMMMMcMMMMMsMMMMMMMw88e888888888888888888888Uf024d808o88877w408008888888888888QgAQwCwDDk888v8Mffod8888888888888888888888808888vux93+xQa4zi36H54+7/u88888884088f8ttc8sMc88cccs8McsM8c888888888c880485xy100888888888888888888888888888vftud+8888888888888888888888888888s4Kq8Ck4Hg/u0Ekjdcj5X88888888888c88c088888888888888888c88888888888X88oU888888888888888888888888Yc888888s88888888888888888884888888Y88888888888888888888888888o8SUAgc888888888888888888888888888sMMcMMM8888888yv03+x6w43888888888888888888888888csMcsNN8c8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888sM9z511x4z4+1lQ88888888888888888884QE88tctP+8+Msc88888888888888888888UEWy875yd5v9ZmU+8YU8lo+U888888888ss8888888888888888888s88c8888888888INyWe0HqnWz2BEBSv7/wDPPPPPPPPPPPPPPLGNPPPMPPPPPGONPPLPPPPPPPPPPPPPPPPPLMoYB+DGB0k0qDaN6h+KjsPPPPPPPPPPPPPOC0DIaEcHqXSxNPPPPPPPPPPPPPPPOMMMMMMMMMMMMMMMMMMMMMMMMMMMMMPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPLDDDDDDDDDDDDDDDDDBDzzzzyyDDDDDDHPPPPPPPPPPPPPPPPPPPP/PCf/KF/PdN5vKPPPPPPPPPPPPPPPPPPPCAw84w03PLHPHPKPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP/8QALBEAAQIEBAYCAwEBAQAAAAAAAQARITHR8EFRYaFxgZGxweEQQCAw8VBgcP/aAAgBAwEBPxBASW/wj+B018+kcW5dK2yMwRcSji1uQSgcFtO47Yc0Y9N4t3RxbI9q3goYXL2hME5Du52UW1u/H+yYfgYB/wADAOpJkYFjdssHTfGvzp9B2L3BQQQN9a/BPndPlcRRExe5umRiGRiSU5RiXu/aBRiXvGqMb1dGKCXd1meKeLol70ZFE9zWZ/cYO9wfsiGLIXAZomA51aiMnRgSPumIOqJck5vuXQMDYIBgAMEC0vvNFCuyHjyaITXjRMJKBzeN80AZ7kabqT8CiMbwqSjpf9RxRgTxPR6K29AtNwHlQPeaON3moOY+WRaJvBYXkfSZCJF5V2UQ/WP04v8AZP1wJE43wqsHvCqMJ3bpp8UA98aK+1QjD8QHLBAvFGCb41+hJCEkIS+G+Xu+Cb8ScCshYNeFES5e8KJ4k5+qIx36Fh2DIkkvcWp91nLDTe9kIhxcqoINfVUIlkGC5VQiAc/VUA5a5OhG+FUYXqAsWvA+UQyCaLXhVC+johgTcwPKIa+NEMNfhsE0YadgUYB7wqP2CXwCQXCAYMPxmX/dP92DoO23aoQBKwe8KoB1d9PuunaVs1AgSCDl4aiEA14DwnV31Rj91jh0BzR8e00iDclGz6KJnuVdkBHp3FUJA3h2cp3djO7wQAFrmaIwLcUDPpVvaAOBw8KMB9PFdlMM/wCIwLXjTfqYPfPmsDeI7oiLC4sgRPA3fFREDdz5/wCcJf8AP4of5YDpp6UNEyZwCEYPomiEwe8KhGF3JGF3kgYt9kFlg3wIM3wIF0Awa7gEyMUYz/8AAW7P3ogifD3Qohr40RDEg4eHoUxZ0A5AGKwyJi7asrvqjAcn2fyEQ16OsW0vuFjeFj6xjBGM7tyjGaJffeanBAsQUAwZEutbz8q/Cxf7DRF431RDIFjzpVGAfR1BwyB80QMH0qiHNeNEQwN4GiBiQoQFA5teXJN47VIWPw3aqBNRp2dN2OwfyjCN4VUF8aQRg+nuiOLa7IAOBm/iqF8bfojA8X2/v78G+/Bxc6KQ5bx9LO+CDR5dx7RhySHeOyxVy980ZAIzPXrhyirb+kZltfPllIQMz/US0sKD+9UEYIzLqSFtVFjpc90IsJL77BOYP92f1xqgYuuL1HRCYJ0vwgRfL31RlelE4viD4KxN3HYIly/HcoTC8WRLARcYbeFB7kJXmpn1r66IGDXh7WSMSWuFlOHe5nwngRcqxRIiwRjK5e04d7mKHqjTs3f95Zzefq54ckdLt25aoEAgi57yQCAOQ8ugZXl7Uge7ihKM/LHaSZhr5bwgQBOHs+GQjPTsjix/ns8liWvPf/pXJR4E9guN0oXG6ULjdKFxulC43ShcbpQhiUft7Ty+Wk4bi+nyVtnb4CMASgYteNEYda0+swUxab4Onybk+Tcnybk+TcnyblwbkcpgAP8AL//EACwRAAEDAgQFBAMBAQEAAAAAAAEAESEx8EFhodFRcZGxwRBAgeEgMFDxYHD/2gAIAQIBAT8QRJH8IGUhGTPEdx4dB4fN+u1uggg3Au5Z2f56gO7/ACimc+x77ZoBj8jpD9k9H4juNGRds23+kcRxHwGqDPld+a/2RP4CSyrHqJLIS2aE3fFXfVCSyvr+ImnsGhuetuiXvnujITw10A8IQemiBIY8G0Qi+WyeGQguhAAGF+EIpdNghAa4i/hXqD4QLUy0bZYNdGV9X3RJv53ROYQENdCPKeSeP3una+e6OX7uGfoTOpCOD9nTS14d3WAPvcQeCp6GSScUaicUS9fevAa5KME80RCwXgpMTl43PRSZ7pvohQfHhAOAc/A3Txef+LC8/rquF2yqW5X1TDp2VDm5KAcgcUJAzv6QkhCg+e6kburrAqAJy3v56gxD9Z/TQN7ke2MIvK7kJhIkC147FCaXXZbPo6aWKg5RIP8AiSwdENBQn1MIxVN+4h4KrKM1RLybt/R8fQh6okSTx/Ehwy4i7jV901nPdEvJz1fdYNy8ufkl0ZDG67ou94Dic7vimrfHZYPeOyMETddkYvnsiGvnsjvo+yMPl97IhiRfFX32RDXz2QEsncPeOya+uyAovFCQDeG6E3y3TPROGe4qiGDlAUvB/H7D6mZ/HBv2CKewxAWLXcFGExlYtc/6r7bhN7wh05d7x3Po5d7q/dUpdsgWL3hsFgB71wBZMCzB41+kcSi7Zpgci67aogA/KN692CIYhhS9OqHG6OmlkGIvOOdEJk3XZGHvjtqjzGPhUZdRvp0EtfDfTpLpfRAs4z/gKYs2IB6xvoixkcTfj4/nGv8A0J/lEtJQFHu39AHJF4boINihIdNfXYoSHuyhLC5QDh+Wo9zVPLq76BPLoQyyV31PoIbJUj/wEeW7boByBdyhM3huEJpdNwhN8t1gTy1fZNLXH+JscnRDX8IByBdwpXmR4QkPePdihI6a2fbvL3cIRfLYIbaUQiiwZPL3cp1lfDwECxdCA13JQiiEe2JYE8+zoZIGej7JgfJ/OyMmurIB3cUJYIByBy8boB2z3G6iBOP1upkKlUW47apgpddkzFrx2Rwuymi8t0zgHMaoUvPwOqE3fyhLZtq26qznAa3qsHPEIB4tmLdtUJHTtfX9+L+/zcX6N38FBiZy8fd1YSHu7zgQTfH6WJs1UW4vfyoAjPvGiDtPLpj8wo7qCbuiGLKwmchx3L7D4Rqbx2VQ15sfPhYHtye0KR8B28ow5q7m+pTHLf1C7QqRhe2pXC+CBxF1+kSHyc93sKk6FBeXaeawbkod+X2qkDfHWiB45d37IQoBeGx6o1e7Jb4TCBinC+flMzPl4fseqBkE3I8IGABumx6oHigGZj9H6Tic9z+5wBZEQ4f59pkPdPtCk3ba5IYPcj7VS447IHDInMM+xQZ1xHLx9qUK35R+AboYA3Dns3yhRyvT/pWJRzA7lcrqN1yuo3XK6jdcrqN1yuo3XK6jdHFYe71nh6ybPdk0D0C1x7+ruiGQGN4e2cKcPRsW2TcWhNxaE3FoTcWhNxaFzaEMJiSf5f8A/8QAKxABAAIBAgUEAgMBAQEBAAAAAQARITHwQVFhcfEQkcHRgaEgULEwQGDh/9oACAEBAAE/EEU4PKRatTfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TfvxN+/E378TbeSJGNQYEE5EV69Ki/crIC8q9OoLm7lV6/wcDSpICamI7saC09kUBVAMqzFNbqErvNM7vDHMtiCzz0b7TjFkILE5TtBb6oEV/M0gxET8n8vaaGHOta/p6WxcJZAv8pBSCsDYkINUsri6Xn67byT9dgkdWXM5wVb/AHRwmp2ha46TnglHqMGKnNssiapqaKszrVgcAUoSkt01zgj1M1I4uGirVaMU3rhBsNRQC1ZbxIvNSFDSi9Twhjim2XVlxaoBmuFrWcFZTiJ2jyfj4oS6ss5y1rrDLDHAbc9s4JekYLbBeGfqIkCQr9LhwpfaIbEyt5EQ2VjRwXcFePl+05QoVV6aZw56kWLjTxg41nlCVzFt2VUbHIt8pj6K2FZgg3VnYzgBsksUGa7FpqjGOsf9C9AbRaCrS3MJENlTZtiNC61X0mXDu3jqrjpQHU/pU4AHsDqJLrEsldkvNoL1WMQwIDUsnVcS8/XbeSfrsE+mxoHHlCoN0cd845Ick8cFIL6c6xXnDqmijJkBcmYlOmMlIGyjN3bCa1XpWLd/mCBOR4pZyCiWayri/AIVqKrnbFV7wHCOzhoNGKjKahYSjN6jxpYaj4YC13GOwfS5l8I3DEzeKbXhrpEKoA2xBV8NIAFolWsDs+kr0GR1I0AtzfFjfCNqCygYq+F/mCUwSxWlqmc3esxvcIzFZSwdDjK0WCFBhbZMaXAsrFEHUZa7S791PpUNrDsaSsk4HU5Fbr/SjiUFY2XRzqweF3L1CQG19W2qyyEVS3iG2Tly9dt5PRZz7SXWc1or/wCAERKOH0TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TqHtOoe06h7TY+SEwpV5TcJuE3CbhNwm4TcI01PNaTcJuE3CbhNwm4TcINclVjGk81+55r9zzX7nmv3PNfuea/c81+55r9zpzW73WbhNwm4TcJuE3CbhNwm4TcJQsc7TcJuE3CbhNwm4SgqYdP/AD7HyT9Z+I0BSgCDQGizILkxHypMRkEuxkYT8zV0WJ3A4jUGspLnQ6S35Nuo1su53fvFknFjI68o6C8HbWlL0yrpHY5p+5b2teQQeNcCNSqBxpRcOrVLphilu8nvOQXZZo5bOVZULzc0oBY7VrYGRwEBchS3c/Tt6iTbN30YVBhdCT+RqGh8AEHQKtnDIa14wlsT8NpF4DhpSrJkZmYuE0jg4SKD0wbcdyycyuMCDDhkRssa3jTgaiLMILqoIbgcquHXOSA0nLJY5n+L/WGxvgpBMYdFm7vgy9pxHADZarXSKSPhKGpQou3kQ1aWA01vLP4iYwNQGkFdRxUIxdfKnic6mnMg4G41SdNLwLpMKlwqbqxZH4n6OgUitMIL6gew1yTR7v8AszZcogWglhzYFCTVPFauOec/XD7EVzAYBZQ7l51NOcPqmmmSi7VzL5LUqDDYG9KTUozhK5vlZ/59j5J+s/Es1ORM6jNGiAudI9kwMgDVC3LiGRwCLVmGZOOJM0uXIRRhjPOAVQFuLtWwu9S8iAU6Q3+ajIHcgeMIBBa5KC195vHOWDit58I+ejnbFXK7MWdZWLsN4eAaFu1FZns4k2JLClt0L4QwO8dNSh1ApBCpmlC9wy3ekf1wOwtMIGRDY4zLYVOo/KGC8m1GAcacxSUpdgBSS1Zy14zSXZOYONOFED3VsqSoQuqaNypPdF2xCKS13riuMOYX1oojjWn7krwVnFA7grC4gfh2P/sbZ/i/1iIixwCIjxWVXWC3NS6GCI4DRenGqnP+Q4dejd4XwGPdetFmjxqo4IwJGQOseaFHIrGsFgG6m6RoPAPLpDVyTcEriKKaYs4XBx4o9nS2a1wmFubEXdAiyi0xBdUA1Iwn4mj3f9isx6dWog3iqTF5FZQwumHCFu7hN4y7rVrD6pJ24Wq6JkHhpLzGilmQsrJdXrwhc5TnhiUUF01caMgvg4K4dv8Az7HyQv6FxyGoTrPZOs9k6z2TrPZOs9k6z2TrPZBANAdHOdZ7J1nshqoGQ3RhywJ1nsnWeydZ7J1nsmsyC05P82k4rSXTzPTTtJqHFnWeydZ7J1nsnWeydZ7J1nsnWeydZ7I8iQ3papNSV4S0qqrarxVVXmw2ubg5zrPZOs9k6z2TrPZOs9kzCfh4dSzgzVRaoIapxXnOs9k6z2TrPZOs9k6z2TrPZOs9k6z2TrPZOs9k6z2TrPZOs9k6z2TrPZOs9k6z2TrPZOs9k672SjNEv02Pkm32f37oz9R6bHyTb7PRfyu7qSmgiPUblp3kMWbFAXg2RDL21G7KZ1pVaNGLpQBybigs5kxTdA1CHFoh1NZf6s14Au6CFRDY4lJr1Lw/MS5za0eMrHPThEy9MCwVOAJrqRyOo9KZtTLQ5VLqw8DWJo1Uc0YgqaU4VoEbNCrK/snRn6j02Pkm32evadbx1reb7SrxaDn2yroGTF8YN1CGDSp0Fh194sTAqILONIagxFwERwmUtMA1Lj5764bst50fiGBEzjUqoktCOoIS2wBrltxc9h4QKuralZoUoAyvOmuJeGQa4UBgjWab5H9k6M/Uemx8k2+z0FeQE0ZBr+f7u5cuXLly5cuXLly5cuXLly5cuXLly5cuXLly5cuXLly5cuXLly5cuXLly5cuXLly5cuXEXastXKH+vR0Z+o9Nj5Jt9nrUDjLLZEBVfmLJugSulx6xCBR9w6xY/GUDrbn0jdQoI9LhunAv4jpIAyUrpcHQ7zPJikIadas7xlXKKsUObKCGnKKWqXJae5B+FpqnALu8k4hrkAamV3KKzAUd6Y1liZdCtafoOkDuYo46acXeESNSpEcVQCrvKhD2ZQEO2C8Idsllkay0Rs4xMpTYzSDeUcRu1UKKwcbbtrun7/48IOJcCS3d3USz698o52slmb6iA1V50e8OUVQtLpcjDnpLzYqLqjPjdGOSPKiFC51rUYd2jF22VwxA6YXQiywGMOkttzYKNbtfGJkA0g8N9UI9tguxqjjsmqK4vwRayUq2AvdyiOUGaghGKb6Z0iXTgBCU82Eo11cbLFNIjEceRrB5WOYIw9S1K4XbLHeoKwm6JV9ZcYPAnltNIvOKIHdUz+5OwajWjD0FFxRY/8AYfH2ugOrHZwLJwHOCoFBsRofR0Z+o9B1EJ7Jt9nrUpyqEXCg1piKeumjbAvM/MV5ZH4bTBduiU9lGb4CRyC9S5qF5eAiABdY5xcDYTiKfojNobS823ZVbVdYVds9cijbnSe8vsRCoTbmL45RV5VGbaHkB+0KMATEJnyC8yjDGW3RUKDGuJoPdI7CIiS4ZrKhC/Rv9InNxyOvTjpitYaQXRqBuEziWghwRwsrXS5UNxUKkpoIC+kdbWNQgLgAJfCNRd1+b7zA/iPRsHsDl6tqxzltUVgS6i1TVXxCOxTYzNzDHFX6SpxBS5chOVpmIXA30ivuWUe/Rrc0edQEZEDVZQwupCdq/ALVslTF6LDNGN1QGzkZLt0mKx4W6yOB5IYtnJyCveWYECCZwUiR3bTo9OAUceA0asbBDZkMC82n2lIUR0ZaV11nP7KZoTxW2XVhTIOYl2DQz1jIduJAq54gL/2Vxub8QBWBRY3co4vHK0ACxi/2BYHqI56Q9m0LmLr8f9iTApEsSUjnvmb53ieB8BAEAAAaGPo6M/UehQEpP8M2+z05oQwQK/onhH3PCPuJuMoHURT8hqeEfc8I+54R9zwj7nhH3PCPueEfc8I+54R9zwj7nhH3EorkPInW9Y8I+54R9zwj7nhH3PCPueEfc8I+54R9zwj7nhH3PCPueEfc8I+54R9zwj7nhH3HJG1FINERueEfc8I+54R9zwj7n+HgOV3pPCPueEfc8I+54R9ykKF0oe9MBKPYfc8I+54R9zwj7nhH3PCPueEfc8I+54R9zwj7nhH3PCPueEfc8I+54R9zwj7lDllsKAC8fR0Z+o9Nj5Jt9n9W7q9ASn8E2X8TZfxNl/E2X8TZfxNl/E2X8TZfxNl/E2X8TZfxNl/E2X8TZfxNl/E2X8TZfxExUg36QiS0WMdGfqPRjllU5YTb7P6vaefopmYouaLqDrCtqoUA1V4ELGlosTmP8tYSV1DUa0enqVtVKgGqvAhY0tFicx/hunKbdyjoz9R6Gny/zTb7P6vaecR2lJ6EeewioNawp9eODT5EG8yrkUArrCQRNrbbHP5cVFPfaLsA1eEBGBEK94L4Ygq0b2YoOmXJzhkjdKoVQOoz1mfl7RlRVlo50LlQNJoXFXCI30Eii6Eodbj0LCrhQOlMcc3HclU84d5209KrjHGT2F2gDxcIUDa0sUzp1EXquEt9QRaM3CG642Bs6TdOU27lHRn6j02Pkm32f1e084BaQaJHqSvXUnQVR+KI7QIWUUUGmHFuCYE6WwUd/wA8aYB7hkJoMD8oWNK5KGmrrrrHQWwV54HoOJYPdHuVi9DiDXECAdQYy45zBZIb8YbYhaK/mqCGsUVLctn0NVmzXQ4y1a5AIA4C8KhrSy4F64GgiBrjCzKiK9FRwR/BAlxxpGSwu14YJYuhAUE3TlNu5R0Z+o9Nj5Jt9npdk3WyQNcMTiHMEoCChmqL5wC5hgB0WjX5gerJV0caVoDdwWdNCXMAWdSA+lFirm0NHeZlNBSW1SjjMJ8Iw4F2ALXWDTAAsLrAcZe0SqKZxBDoCe8o1uQWC1LM45XNGAfBDbRTt+Yyug6A1Sws6lzB0byK3ZjP4lBAEqrHT/13OpYVF7xuENwhuENwhuENwhuENwhuENwhuENwhuENwhuENwhuECcQUlaYMO0AFx0Z+o9Nj5Jt9nouAz0FADPVgAOkgDKdVdFHcgr5aFhEsrN1TSoSZQ0UAKLawqyzhBpwOb2cUW1XThxKIeFQcFMr1V40Y7gpaINqWavICKPm+ErwLLppezKNGjWsijADNBCDFu2KEn4i5HYEBRi1bStNHGdU6loixpM6ExLqGUK4u/H8EZqnNixqpVIRQyVGTg0pfZ/r3Rn6j02Pkm32eiwKAoLq0YOr/wAFChQoUKFDeM0NQfxCJUShLZYtu2A4QHQDQ0/sVChQoUKFChQoUKFChQoUKFChQoUKFChQoUKFChQoUKFChQoUKFChQoUKF0NQLMtaMp6OjP1HpsfJNvs9amS5muRWldolCsYXypJ+YWoqhQBqsLKxIt5XBXGhzOfqjtGp6EcwagRUWYf5U13rNBzDVmnMgBCF0yO46eil0FryIhqG1CznTw/kpEggGlg41Z7n8QQEyGSuQZXpA4JgrbS9VesDX/G10rySUUZqxz0eUGwfRPbdhSqs/T/4d25fR0Z+o9Mqt4m32etQ+7WaS3rwUslFTq9ZCk4gko/PU0Dla1FFGJm5tUzG1pPZRygz0LAFyra3A8OkWG9AyNQBrgFQFEUTWREv4FRFr0mugL7XK5WHNAOZ12/HKET4E0tCw1cGsSgwYc0N1eBRCdXrX6hLWruqOULYt5muQjw9qgPIwpwVDSpnrQ8IoVMA42hMaMNmY3jHKZBWEYlQ/ithb3id+/icVCUGRjME1CeToVDA5DklgxVRhZQjWfMQCtnlBKG5b6Ea0VePBdQKYNHhlqbpyjlIVYLdMYqa1I3rRd1HozlUtdnTRjrB1lyXW6mLULHOGSilzBsvKHVBDKlEQxarQ1TjfOMORa5SnVZRmZhvpgWtNcMcoLFWNAiV6SniY4RhAZjAtfQG0dZqktXUbrrAXAbbXSnh5pKoXnzmppXZUglWelSyGXSBEE4I6XFrCDPgovD3SyWmCo5CHUmxs15xQAwCVSlq09rc2Iy0EMBuGrMZGOjKPjCw0i6jiIuYeNKOn4/71Mmq51AkqWC0XQIf54a8ScUQxa1kXn6OjP1HptnLNvs9EDrQRNcmDLuOIO6QLj6KIrJAO+1rQz+YGhVefFpoyZfdlqqy7zWgU68ZyLG5D4uk1UdkOcOQ4wAGCQDkDSoelKAf4DOrrG1HAC1WHgYMdICo0Ii60D9ojDLgPWCgcq/M0c8SAzL9OEMkiEqxTlpjGJpHPj/IY/E6YCaOQ8ukZqQGAcgNICC1KqwIWpoLSJe6w59LMQEN9p2FWHgYMdIwtdrwyhWh0n6fJpaKJS0YAlaUioAECsO1dIaAVefOZRqKdsHQjIhwThHzlQkedWmucKAo1ZyGDTlMZiSHEWaN23HrGGKI0McDlFmJQGpvdu7N6zGeVX2KWTD2aoA5I6wcfE2oiKCrsPaWYQqn+gZcMHE5wtNlAq7zcBQdTRMgt9KCHermGTFfXitZXD4KFjQpdWD3J+4mS2Fn4nO/kMFVzFc4KvQ0AGB/v5nj08enj08enj08enj08enj08enj08enj08enj08ehmlcQnL6OjP1HoRygYfhNvs9E7XqFjPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VPCp4VFBGmRBj0dGfqPTS4ZdaXSbfZ/fujP1HorUq/SMzb7PR0IOLOkFBlEPEmC3ONh+ZVchIWU0dc/eK5fP5SmG2hVdHmRqZlsPIScCuF5iAXtW2VJL4VBOCULWit4risxlcxVZ6mhTnhds4DiMq1eDh81XjWOwX2BQlrWXg4W5RijkeUS0C3LQEI75XmKGkpGx4ywGoI0LYiIOJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hPEJ4hBUBF9Doz9R6bHyTb7PTQ34R0xrGQh4FZBJYWA7QwHuAuJDwVbw1E3nppDUNU2M9IDPXciFDhTVnK4wZREClW6u11G+ojbas/BnSOIU7pWi2jZ/Mw70wAlTNi9TqEScijXba0aDnHyRumNBXaUphixByAKgbmqDWESsJSaZ55v+f67V2Yejoz9R6bHyTb7PTQ34f3ersw9HRn6j02Pkm32emhvw9M+ilAmjkDhrNjmP8AOpF/JLjtUGsH4xUqDmhKTozWz1Dt0HSrqORqWF8AUX2msI2zsFzCsAaA0ANGteTBpZhTrsRPsiYljdLbmlsStyK0R5Zz+IkDSCFiLQ5ec3ZVRc/iVAHhRZa6BYjbeTFXHpOc4SxLq6rSVhSTGTQuriBJKF3LDgv4tJKKwqzinjD4KC7guwb1KcdGCmvl2KLTPV/s/Qh6wVphl4pAa2K0kL9BggTW2BvCDo8pSKpV6GauLlEg/wDDi3MXqPww4ZU53bGYoLhnT3VcFuYIhRUNXjT7RdMWKTbA0arphNOFtXU08mS4OBqqsppa6PzFQnvgq7uqOKRBgFaWDmWuZXP9mFNs/RrtDTbO8jXrtKxXeXpL7a3tKhY0ckyek9LRYa63FpxNJjmmK5reeUUuQlgFohxxHHdHJTVOZl/H/i1dmHo6M/Uemx8k2+z00N+Hpke+eKvzUoe0CIFlQEfLj9oIHvV7MKHGnsLuAN3wdYyAIskAGB1KOcEuW5sIKZZZocbl0KZ7K9rag3SxdLQA5gvXazU1EAJwM2WXyrVmm5IOoUqXfEB1h0+ti5YUeBwLDg7omLwZGuaMJyi1gK8qKhkGoZhDQYqKiUrIKzrmOaY3AplWr4tHWA8fJ94LKBXFtOspxBhQlpG0QdOKxrJbpm2ShpotaNQnhUW1Miy1Jf6i8MkEanIYump1YWYmi6rArrCcIyKJJBnESIunT3jfT3aqIbcCOYqMSmiopzz0WVNekqEqIWslAqrn2lOKlOoTQiot07zIT6FVqOjo0zpzmUbJ7i5qrEBdMVFFhuITRQCmlPzBCoDZEAMKGqXGkp+09gA4JC4HpELFH5evQUtDjSX6ZdIAK6AhYvjHapkymmAdWbH5gq4Q0FRp0aYLoZRaUVFhxCA1SJXAsdVQxIVUsOvqi4rNJY3qEuamzeRphHmRwsm/8/8AFq7MPR0Z+o9DR3f1pt9npob8PQTjVFpeY8IXK0YnMGAAAUGh/QmhgXUQoa50H8Cyk4qbLLoOH/i1dmHo6M/Uemx8k2+z00N+H8GSIEE4Yiw/2zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318zfXzN9fM318wMc44vTV2Yejoz9R6KvaS/jNvs9NDfh/DcOU0O39kkSFtYOc1Sx05r5RqIUtWcvTV2Yejoz9R6Zqujf4Tb7PTQ34fw3DlNDt/Z34HXOJ3PTV2Yejoz9R6bHyTb7PTQ34fwuhq63KyACr7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvO7t3nd27zu7d53du87u3ed3bvA2K2m9r9NXZh6OjP1HpsfJNvs9NDfh/WUOMm1VVfc8inkU8inkU8inkU8inkU8inkU8inkUaPlRUSk6crLmrsw9HRn6j02Pkm32emhvw/r4swVyi2mnEElRAdcwZQCnAYO0I8riDSL5XDtALecyyAariFfqCFgrncAtCdH0dGbXyJq7MPR0Z+o9Nj5Jt9npob8P6+LVDCAEtxS/3AAWBUu16OsYDKdI1TduOajUsDRWGrPKrnIMKDwtdEREzhtwaR4ouIumnhjEtaABkBHUFb6ygghSm/mPR0ZtfImrsw9HRn6j02Pkm32emhvw/rEFzWJdJ7zpPedJ7zpPedB7wdYFuWdJ7zpPedJ7zpPedJ7zpPeNDh7za+RNXZh6OjP1HpsfJNvs9NDfh/WVeM0sueCTwSeCTwSeCTwSeCTwSeCTwSeCTwSeCQAACgmrsw9HRn6j02Pkm32emhvw9BMDtZTm8jq4jWv+kdUWtOrAvqIWI6JLFQSzhKXqfwEdH/AJiOj/TauzD0dGfqPTY+SbfZ6aG/D0aUCKJiPAQJex4CqUg4xK4vHS2/Al+IILUxs6r3kFVkWfWXDcpukcWBAEoTGj8dHVciHi6IQCojdo26LHIMo5jszoBDm7gjaV3fkcHSyKC1lXALS0q6yakTWA2ImugYBnjLO+fQuka5Qa6OU4xb1eDJ1itRHK2AUWbJxqW1SQl4pTSYsu5jkpKQq1psOAVKJTCJIqTdiwqrmDnswBBN4WMVdQQ2ynhaUNOn5lpphbWau2S+Tk/pdXZh6OjP1HpsfJNvs9NDfh6CC4j68VZz6cWAid/1YEdYo/GwBy3beunbEdo+1AgpWohhZOS9FkONKYStY2bYoDrgIEEFBxF8GGBbPXmRzVr7LFFiYRqMo8moWG0BSm8cWC9BxhBUmeMgwqLHG4rpcCIzyBKAC3lQLSoIgnOaVWtuqAtvKB4nlB9B5ZlFxrM9ZYFxIYGGyp5cxAHVdVrioyH9ormA6tDA4RgHlSIzYtMrZWbqO4kXSWluCBppZpLkNrDqbMy4jUugVcXiigLVXAHT+l1dmHo6M/Uemx8k2+z00N+H93q7MPR0Z+o9Nj5Jt9npob8P7vV2Yejoz9R6bHyTb7PTQ34f3ersw9HRn6j02Pkm32emhvw/u9XZh6OjP1HpsfJNvs9NDfh/d6uzD0dGfqPTY+SbfZ6aG/D+71dmHo6M/Uemx8k2+z00N+H93q7MPR0Z+o9Nj5Jt9npob8P4OhI9QAtV5TdPzN2/MIgAsqLEeIxQ1a/5CJY2f8FCrdYoatQZoZ5DFCrQvSftQagCwJ0f/Zq7MPR0Z+o9Nj5Jt9npob8P4rAaB/8AmgNA0ZtfIjxOBHOIFopMWC61SIqruF6eiyc94BbStBhPjXdQCc0VeSoQesNdDbwscVc45KzzxuuhXFjKRhgEip4IfhidTqseBoZKS8ixlLIzpwwdLgqYqLWQtFYTLcXkOxsUpTvFIX4hZHT2mNYzsvO5kaQaMcWKr8PLlqoq/CPw5+UoL7qRicWK5AXQ6vLKaWtHgUNAA1u4gqtwDqxQ2MpzgDpHz6BqjjlUYQIEeNI/gCOrQQDZTSyiX3uGV703eJjjeQQxfFjUNKyXHl7Zq4pwUaQgVDR6l/8Ar1dmHo6M/Uemx8k2+z00N+H8VgCIJHHh1nR07bgxXwSEaQ0SM0QM0JQstcbRpJeW2RHHM64MytwhmXejBedHpA4mgbAJGOI79ZZeNM+VPFcosvSa/b+JnbFI9XBrFceP0WEesOukTzv2U6gJEXWHO44EjilKyzxkPyytQKMoNYtDA8sESjIvBdFwsr7GuVgZoyjgZmV4l6Ucxw8quNYc4JxwIoFqUtInnZKEppFKxbUYAKIWGtrJABy5Ep51oCK1GDDexrEsu8MYAccivMqvRLKtBcHVL1mhcodZcnViv3kFAVbQFwfbyBQBWAwABLF9mHQGLocM8WIJVq1WAnYuBTQByD/16uzD0dGfqPTY+SbfZ6aG/D+AlBICxOTN8/E3z8QXlgdANADT+01dmHo6M/Uemx8k2+z00N+H8GFWY2shq/xC3yA3Al5kYuhLQeOLQkILVtGJlDLqPdhhMYQ50lfP6aCXmotCxF0GKFgNOt/xqmTBSFZzpRwlVKkMC289fXhQQl2A5TAhekVh5lwongzKUlOlnoH7yVrJCnShr6E4oFrD+F4wQlhS4QToy009a6AtYFF4lFjS83nqcT1rIpoG9MUah1YlCikyPD0os+uKmLAgBUG8aXUNPSlbjkSmSDDqxTKZTUCwI4FvPpYB+0akiwxgdf4N2S1cANlOmYhxwRZVRvTq0cbqAsckgaETLh6HKvUA1a4yqsAASwZXBSxeRANA0VhVFwaQPuPuusIlzFP+Grsw9HRn6j02Pkm32emhvw/isZNKagChczlrB2Rk5BVfLkR18sgBoGsKngUXoXguWuICUVoCrLkoHhcqCUch0hdD3IW6PEZ5LrcKhivU04KBvXNxLf2kpPWpUJZgZAVccOHJfDSXPrC9SBJV7l6ArKNq03lAZJikC1KhxaMqDAUo2cC7M3xIYWoUq737g1ziMeoQ4hZqczSADLKfQNaBOeKuAkJ7NiFHRnD6g4FbBgZoPERi+aQC6vasc2+E47NWYLgdXAgZm7hApF4gCv4j+hrqDOUGUodprW3OiOmE0cwQuLmJuHCPxbD3JKlTWGdONYTBSvVjSob7w4Ni6g0aeLhKYbahCzamV1KjrLgxgKC0Lv8AIwy1QtDmHF4XMYAzi3J6ui6gYR2tUeQxOLIAv17YZkxmsMpgVcnSVw/dLLG4usL41BjuGilQt4Lh+I5FXllC9PU5b4RtXrBdS0meZ0jdKwhdoeGvX0hNF4Vz+6ZvrWifbYXLwiq6aip0mqa40lrkZVw1YSJ97kIL1q/0GYeCBJ7Tmw3Ds22aIQwVwCcR8d1wz/PV2Yejoz9R6bHyTb7PTQ34fwAMR9aLAfth06VgBlC+iOOJVHC/UI0FqsADTxlelHL0qGigEtUnZ4QT6GEcSwBQULOsr1o5elEr0o5eletEqV6V6UcpX/GvQd2AVUskOkr+FV5C0ssXTp/w1dmHo6M/Uemx8k2+z00N+H93q7MPR0Z+o9Nj5Jt9npob8P4OEUIpG+SPjCmVQrNHxqqAF21idWWRREKgu8ruVEAoJWR42H5QCjkGQHjFK5HHMWTRZg1W8VLIiAlY68UPhcbAmktu3xKJeEckrb0BCWYjojQcMTnXHeqtSMUpyvEeEZShYEayQygt5qOoNBJEoFdxfeUcgUAY5wHdxBlZQNzQ70u38EdxxvZhQNMUJ7Z3gmAlFGQ4wqbt2KK0caxiVDmfi5TAo4ZvEKxtQEDUCzTrozLAqnjYug6BjtLnIgwaJYR35RtvdRSpIBxWtdeMH2UAJlWkwnBZb3NExVIAooCyw0Jpg0ac8rfaHNQoDVKDFavygK/BsGhUA437iF374QFZQFxjXkaTIS3yUEBoFAaOcyhPTBbuJDZeKtekquYpUispodEGRyMBuw55CxKOgqCXL7A42zLwCSQvClAueUFeUDNDDq3AVWlsaozt1LpAODoWNaxZ7G3RP/Fq7MPR0Z+o9Nj5Jt9npob8P4rKTF744Rxs5JhKGyKEVB5spEoUaxNcJjEp4aul4VKfAByaW9WWageEIoymIdAKstoTkDB3ZJdCxK1+QCpdCaPERiGEiggULBhTMytfoZq0Ghs0vjMs9o55GBsC6xd1C/AI4qkt9AgbsC+jjLRdQFL3GC8DyV6qGjCaoQpKuhrpUKmGhB7EziWtZgFFWoDfBYif7B2UALedKlj5IQkWu7pG1q9eMCsRpsEHUmRUV/KAYjzj0EiPA5zL8VQIWjoLxqNQlDhAwvFl1cbUd0P8ADQLwQvD8eFVH8F/DMlMhZYeNA/PUHkuqFbCE3wqoFHt+YBgM4taMxrEjERescAhprLw51AopVUuZ6QZkXNldFDp+RUT/MulChbgWNHGJkj4gQVLsEmqojpZrAXEtmABEjXWtUxOIga5vvhc6PCXy2qvY/8AFq7MPR0Z+o9Nj5Jt9npob8P4BwomNKFP6YRqQKgNCLlMIjgoVoFFvHT/AMyiKCmjWn/NDVg1kv8A8ersw9HRn6j02Pkm32emhvw/4LYaEoUvuPzN1fMNVzQAvYHuiQd2n3KuXosAlAcnf+FsTktDnABLEsfSsJigdQ92CDZZp/MMbW6gdY7m0yFC+7GYWleDKVF7ukMlkIV9rQObCcWFicT1UCrQZYVPDdg6J/1RLyD2KNP/AB1dmHo6M/Uemx8k2+z00N+H/LuSAAyvDEupMbA3Gyq601loE7JpazNq63BNrVtmGhkKF2YLFtcvxOgGw0YUMdkOpGS6cFOwEMyAT7ZYHD2YihxFRZdCNXbrxlYbG2NmMHFwEywYrUOSO74zCcYEgGNFrNQ8Sz7x54qsFLrWVZ3VMRTKWZ5QCRKNsCABnF6Zh9Ag05hpeLXkhh98RqgaMnBCrGpCBNfp5oOw3xGhBTjNUdJb4WjYukZqy3Ny/ZrULA5zSwMautFmg/mUHbjjXxAHCJ1uauVYVZpiXgGdICB9ebSNZgtojqWCzY0rIXLbSmdINHXXGqsIVgOClQPcwS4cEOKUdIkAgQZKYAq3F9Y9JsaNFJs15HjUPAzqq5oCsJkq3SKGjoqaQ0L0DWHA8CHcoJRwxCF2K6ob0AMInW5i3NCBbpFm0pZgrEobDokKNsC6UjzWCUe40qAhay+WVlAow+uFB00zafmG9gDcRhVbu9OGFc13QJLqKgnsnGsRfiomAHXQOGYQJFcernH/AB1dmHo6M/Uemx8k2+z00N+H/AKGZ5hAUao/HoWu8e9IkFB4mTnOcwUvDUCEsgqEqAGgBltiMIvERSq6EALM41loVQtBSiqQ4w/MXVwCWzyWnOPZQhMRoAD8rmCbFE7Nyd7hOaAMOAIU6GaApBSqwCxi0hpE4wAA14gZlgyBWzaFcFF44wh91jTognvKw2OgW1QcraXU1O+TTmMC7znMeCi0VVdVVVeqxkfCFmiKZ5LrKGThtAE2leIIBAw2gBQQCdQvEJe4BADgEqIfGvAGKZn1QANetg8p/uAZlAT1q4MkhAwaAQU7pWjHmalBpTT2hLW1U12iA1ePGBwV4qy6qqq9VhLFjPyAFOlzl4JI5kV54buNVUU1YCkmWhyykKsEZFKqQcsD6oJbIo9iKJ3k7NSWvW1eU09lrdrw5LL0l2ySOKGeHC5ReBTZzqJ0tjfy0/jlbUOkfEAJCFFAMOYw8DwtLxuLoW65ghXNP5pQpjRslmg7iheeP/HV2Yejoz9R6bHyTb7PTQ34f8loWE5TsZw4ZJxvpHinC7Sq9jeoIehB8LKyBCKS64rEqYEuOsChArrFsOJRyXWgEGnNzNvJIg0DQ2vAGVn7cUlZg2WNYlq7sJIxTAmQ40gTgHaTNHWp+YmUeCKZc19BCsfJ4O9QA2Dmh1heX0lawitpNaOsEtVLWoALerMrgTixRcDpZnWASwkmFCgLTRZaSlFajfCqcLekXI+kkpsWFMVbnUvXlRlSHQAKQzfKNJ34OHoLC43fCswd6SIBXIyXVXGcZTYDoQM8bZijwu0qvYjqCHoQsWbVghLJzJFgKzwdtrGD3ZxRH6mQB5CHv/6NXZh6OjP1HpsfJNvs9NDfh/y1O0N8AE6gACDTEpktMuKWi+EbD1tN0wuBoaOvOKlAtKuqCagMHXnBAQGGBPyR/CI3WjkhMOcwqI0C/iy22Ikq7Aiw8g2a0zAJ+3doVdk/iKE3oXaGukYjRAlBhhubxmGzhKoIuqgLJdcEMLCu6wYHb11wLrVxzxmESpBqsplCBfOC72iNRR5aw8ekgkQ8JmhZVqG9S0DAUXErbeHMHTL2lW3VoBSw6DHRLwACg/mLTNyZcUtF3iAZlwMjA53T3hBD7vMiTzGmkJq+ppyaOr+n/o1dmHo6M/Uemx8k2+z00N+H93q7MPR0Z+o9Nj5Jt9noDJchs4U3PB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6Twf0ng/pPB/SeD+k8H9J4P6QALwNJ9PR0Z+o9Nj5Jt9n9+6M/Uemx8k2+z+/dGfqPTY+SLKhWdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQzoZ0M6GdDOhnQwAAFB6bHyf0lbfQQrav8ngH1PAPqeAfU8A+p4B9TwD6ngH1PAPqeAfU8A+p4B9TwD6iBb7D6iInBcSw1/EZYDNq18TdM3TN0zdM3TN0zdM3TN0zdM3TN0zdMyhuwm6Rr49Nj5P6Tdeb/ACCwKCYa0UALNXjHJgbBtLOY4wODt8u0T/j+P63pM3bk/wAKVGyhavIOLB7UgGWtC3/HJDDWm3+Cx/htnP6bHyf0m683+TbZLssqwKJnWuk4olZsAGKFneGfQ649XoOH+P63pM3bk/wAW5Iisy0azR01Ko0bZOB0zEKMo8VkvWHDqVL1py8SWNYRmrj4rspdW6SBwaO7C2ooI3wj76Ob/FDtnP6bHyf0jIgMq0BbNv8AzNv/ADNv/M2/8zb/AMzMPbonssAAOpMZWTFxdDhQrA6Nzb/zNv8AzNv/ADNv/M6Wt+fSZu3J/gCAI6jxnamTbvUzdLAm+d11gAhDoBlzOU06gCLu6xAE9QBfnWBIKqoKy6v8Ns5/TY+T+kwl9lCzjPEZ4jPEZ4jPEZ4jPEZ4jPEZ4jPEZ4jPEYicFBQW24mW43QvP/YQhCEIQhCEIRIL0DHoAQYP8EolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolEolE//Z",
+         "w": 532,
+         "h": 643
+        }
+       ]
+      },
+      {
+       "tab": "RDP",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "ADAPTED FROM WORKSTATION SETUP, DOUBLE CHECK IF THIS WORKSTATION"
+        },
+        {
+         "type": "sub",
+         "text": "Enable RDP"
+        },
+        {
+         "type": "p",
+         "text": "While logged into the CSupport account on the new device, navigate to Remote Desktop settings and enable RDP access. Allow the user's account to remote into the PC and verify that RDP permissions are enabled for their account."
+        },
+        {
+         "type": "p",
+         "text": "To create the shortcut, enter Remote Desktop Connection, input the device IP address (from CMD -> ipconfig) and save the RDP shortcut to the desktop."
+        },
+        {
+         "type": "sub",
+         "text": "VPN Setup"
+        },
+        {
+         "type": "p",
+         "text": "Currently Derrick uses Ubiquiti L2TP as their VPN, so refer to the separate Derrick Club VPN Setup guide for the complete setup. Once that’s finished, test the VPN by:"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Connecting laptop to a hotspot"
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Starting the VPN"
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Login with user credentials"
+        },
+        {
+         "type": "p",
+         "text": "If VPN setup fails, uninstall WAN Miniports in Device Manager, reboot the device, and retry."
+        },
+        {
+         "type": "sub",
+         "text": "RDP Setup"
+        },
+        {
+         "type": "p",
+         "text": "Make sure you have/check:"
+        },
+        {
+         "type": "p",
+         "text": "• The user's office computer name/terminal server name or IP address (can be found in Atera)\n• VPN access (for remote connection only)\n• Remote Desktop access enabled on the office computer and user has been added to the list of who can remotely access the PC (Check security groups!)\n• Sleep is disabled on the office computer\n• The user's username and password."
+        },
+        {
+         "type": "sub",
+         "text": "RDP Connection"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Confirm the user is connected to the VPN"
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Verify the office or remote computer is online by pinging its computer name or IP address."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Open Remote Desktop Connection on the user’s home computer by pressing Windows Key + R, typing mstsc, and pressing Enter."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Enter the office computer name or terminal server name into Remote Desktop Connection."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Enter the user’s domain username and password when prompted."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "Accept the security warning to continue connecting."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once connected, verify the user can access their network drives, applications, cameras, and any other required resources."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "Create a saved RDP shortcut by opening RDC, entering the server name and your username, clicking Show Options, choosing Save As, saving the .rdp file to your desktop, and later opening that file to launch the connection automatically."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "Photos",
+   "children": [
+    {
+     "type": "photos",
+     "name": "General photos",
+     "count": 1,
+     "chunk": "DER/p02"
+    },
+    {
+     "type": "photos",
+     "name": "Server room",
+     "count": 14,
+     "chunk": "DER/p01"
+    }
+   ]
+  }
+ ]
+}

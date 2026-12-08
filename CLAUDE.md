@@ -72,6 +72,8 @@ The converter maps them to:
 - **Network** → tabs: Overview, VPN, RDP, spreadsheets
 - **Photos** → nested galleries
 
+Source layouts vary: the Edmonton batch came as one zip with a folder per club, extracted by hand into `source-docs/_extracted/AB/<club>/`. The converter accepts a misspelled `Aplications/` folder and an `<CODE> Applications.docx` loose at the club's top level.
+
 To add or update clients:
 1. Drop the zip into `source-docs/<REGION>/`.
 2. Add a `SOURCES` entry in `tools/build_kb_data.py` (`'<REGION>/<zip name without .zip>': ('<CODE>', '<Display name>')`), using the code from `CLIENTS`.
@@ -89,8 +91,8 @@ The 7 older clients (CHG, CMG, CWC, EGR, GLC, PRG, SSG) have no source zips here
 3. The harness renders the compiled component with React 17 from cdnjs. Its output in `temp/` is wiped by `gulp clean`, so just rebuild it.
 
 ## Status
-- **Documented: 21 of 88 clients.**
-  - AB: CHG, CMG, CWC, EGR, GLC, PRG, SSG
+- **Documented: 27 of 88 clients.**
+  - AB: CHG, CMG, CWC, EGR, GLC, PRG, SSG; Edmonton batch (Dec 2026): DER, ECC, EPG, GLN, HLN, RGL
   - BC: BGR, MDG, PIT, PGR, RIC, SHA, ARB, RVYC, VGC, VLT, VRC
   - US: INV, LCC, TRC
 - **Codes fixed:**
@@ -102,9 +104,10 @@ The 7 older clients (CHG, CMG, CWC, EGR, GLC, PRG, SSG) have no source zips here
 ## Known issues and open tasks
 1. **Credentials in content:** source docs include passwords and pre-shared keys (VPN PSKs, Wi-Fi, app logins). They're bundled into the JS and readable by anyone who can load the web part. Consider moving secrets to the CSMS secret system and replacing them with references.
 2. **Gaps in the source docs:**
+   - EPG's VPN doc has only a title line (Ubiquiti VPN – EPG-UDMPro); EPG and the Glendale/Highlands/Royal Glenora docs have no photos.
    - Several clubs have an empty Applications folder: MDG, PGR, ARB, RVYC.
    - TRC's "Router + Switches + P2P" spreadsheet is an empty template.
    - Some photo folders are named as to-dos ("update room name", "(I think)").
-3. Add documentation for the remaining 67 clients.
+3. Add documentation for the remaining 61 clients.
 4. Build out the planned sections: Technical Library, Process Playbooks and Internal Operations.
 5. Fill in the placeholder content in `README.md` and in the `package-solution.json` metadata.

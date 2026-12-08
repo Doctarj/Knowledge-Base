@@ -34,6 +34,15 @@ CLIENTS_DIR = os.path.join(DATA_DIR, 'clients')
 
 # <REGION>/<extracted folder name>  ->  (client code, display name)
 SOURCES = {
+    # Edmonton batch (Documentation_Edmonton.zip, extracted per club into AB/).
+    # Derrick ships two copies; the nested "DER - Derrick" one is correct and has the photos
+    # (the outer Workstation setup doc was copied from Edmonton Country Club).
+    'AB/Derrick Golf and Winter Club/DER - Derrick': ('DER', 'Derrick Golf and Winter Club'),
+    'AB/Edmonton Country Club': ('ECC', 'Edmonton Country Club'),
+    'AB/Edmonton Petroleum Golf & Country Club': ('EPG', 'Edmonton Petroleum G&CC'),
+    'AB/Glendale Golf': ('GLN', 'Glendale G&CC'),
+    'AB/Highlands Golf': ('HLN', 'Highlands Golf Club'),
+    'AB/Royal Glenora': ('RGL', 'Royal Glenora Club'),
     'BC/Beach Grove Golf Club': ('BGR', 'Beach Grove Golf Club'),
     'BC/Marine Drive Golf Club': ('MDG', 'Marine Drive GC'),
     'BC/Pitt Meadows Golf Club': ('PIT', 'Pitt Meadows Golf Club'),
@@ -60,7 +69,7 @@ PHOTO_MAX_SIDE, PHOTO_QUALITY = 1280, 62
 
 # Tab order inside General > Guides (anything else follows alphabetically).
 GUIDE_ORDER = ['Information', 'Network Drives', 'New User setup', 'User disable', 'Workstation setup',
-               'Proper Server Shutdown and Startup Procedure']
+               'Proper Server Shutdown and Startup Procedure', 'Backup and Recovery', 'Device Inventory']
 NETWORK_ORDER = ['Overview', 'VPN', 'RDP']
 
 
@@ -205,15 +214,38 @@ class Blocks:
 
     def finish(self, title=''):
         out = self.out
+        # Some docs are bold from top to bottom (ECC Network Overview), which made every line a heading
+        # and then lost them all as "trailing empty headings". When most blocks are headings, bold
+        # carries no meaning: keep short labels as headings, turn content lines back into text/bullets.
+        subs = [blk for blk in out if blk['type'] == 'sub']
+        if len(subs) >= 3 and len(subs) > 0.6 * len(out):
+            fixed = []
+            for blk in out:
+                t = blk.get('text', '')
+                if blk['type'] == 'sub' and re.match(r'^[•\-–]\s*', t):
+                    item = re.sub(r'^[•\-–]\s*', '', t)
+                    if fixed and fixed[-1]['type'] == 'list':
+                        fixed[-1]['items'].append(item)
+                    else:
+                        fixed.append({'type': 'list', 'items': [item]})
+                elif blk['type'] == 'sub' and (re.search(r':\s*\S', t) or ' – ' in t or t.endswith('.') or len(t) > 45):
+                    fixed.append({'type': 'p', 'text': t})
+                else:
+                    fixed.append(blk)
+            out = fixed
         # Drop a leading title that only repeats the tab/file name.
         if out and out[0]['type'] in ('sub', 'p') and title:
             t, n = norm(out[0]['text']), norm(title)
             if t == n or t in (n + 'guide', 'network' + n) or (len(t) > 3 and t in n):
                 out = out[1:]
-        # Drop a trailing empty heading.
-        while out and out[-1]['type'] == 'sub':
-            out = out[:-1]
-        return out
+        # Drop a trailing empty heading, but never empty the document: a doc that is only a title line
+        # or two (EPG VPN) keeps them as text.
+        trimmed = out
+        while trimmed and trimmed[-1]['type'] == 'sub':
+            trimmed = trimmed[:-1]
+        if not trimmed and out:
+            return [{'type': 'p', 'text': blk['text']} for blk in out]
+        return trimmed
 
 
 # ── DOCX ─────────────────────────────────────────────────────
@@ -535,6 +567,8 @@ def doc_title(filename, code):
     t = re.sub(r'\s*\+\s*form\s*$', '', t, flags=re.I)
     t = re.sub(r'^(%s|RES|IGC|LCCC)\s*-\s*' % re.escape(code), '', t)
     t = re.sub(r'^Current\s+', 'Current ', t)
+    # "<XYZ> Applications" sometimes keeps another club's code from a copied template (Derrick: "CHG").
+    t = re.sub(r'^[A-Z]{2,5}\s+Applications$', f'{code} Applications', t.strip())
     return t.strip()
 
 
@@ -641,7 +675,7 @@ def build_client(src_dir, code, display):
         p = os.path.join(base, entry)
         if os.path.isdir(p):
             key = entry.strip().lower()
-            key = 'applications' if key in ('application', 'apps') else key
+            key = 'applications' if key in ('application', 'apps', 'aplications') else key
             sections[key] = p
 
     def list_files(path, exts):
@@ -650,9 +684,11 @@ def build_client(src_dir, code, display):
 
     children = []
 
-    # Applications
+    # Applications (a folder, or an "<CODE> Applications.docx" left loose at the club's top level)
     apps = sections.pop('applications', None)
-    app_node = files_node(list_files(apps, DOC_EXT), code, []) if apps else None
+    app_docs = list_files(apps, DOC_EXT) if apps else []
+    app_docs += [f for f in list_files(base, DOC_EXT) if 'applications' in os.path.basename(f).lower()]
+    app_node = files_node(app_docs, code, []) if app_docs else None
     children.append({'type': 'folder', 'name': 'Applications', 'children': [app_node] if app_node else []})
 
     # General: Guides (tabs), Printers, spreadsheets, loose photos

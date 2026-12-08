@@ -1,0 +1,2447 @@
+{
+ "name": "Highlands Golf Club",
+ "children": [
+  {
+   "type": "folder",
+   "name": "Applications",
+   "children": [
+    {
+     "type": "file",
+     "name": "HLN Applications",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Applications & Software"
+      },
+      {
+       "type": "sub",
+       "text": "Jonas (Club Management Software)"
+      },
+      {
+       "type": "p",
+       "text": "Highlands uses Jonas for club management, membership, F&B point-of-sale, and accounting. Jonas runs from HGC-PDC2022; workstations and the terminal server connect via the Jonas UNC path."
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Server",
+         "Jonas UNC",
+         "Jonas Username",
+         "Jonas Password"
+        ],
+        [
+         "HGC-PDC2022",
+         "\\\\HGC-PDC2022\\Jonas\\GJCWIN",
+         "CSUPPORT",
+         "SUPCSI"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Item",
+         "Details"
+        ],
+        [
+         "Jonas Support",
+         "1-800-352-6647 (option 1, 1, 4)"
+        ],
+        [
+         "Jonas Support Portal",
+         "https://jonassupport.com"
+        ],
+        [
+         "Install Files",
+         "\\\\HGC-PDC2022\\Jonas\\GJCWIN\\TOOLS"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Common Issues"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Jonas won't open or is slow: confirm the workstation can reach HGC-PDC2022 and the Jonas share before escalating to Jonas support."
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "911 CreditLine (Payment Processing)"
+      },
+      {
+       "type": "p",
+       "text": "Payment processing for the restaurant/lounge, integrated with Jonas and installed on the Jonas server (HGC-PDC2022)."
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Item",
+         "Details"
+        ],
+        [
+         "Master Login",
+         "Ask Manager"
+        ],
+        [
+         "Support",
+         "https://www.911software.com/support/"
+        ],
+        [
+         "Escalation (critical outage)",
+         "Jonas → 911 Software"
+        ],
+        [
+         "Club Support scope",
+         "Underlying server OS and network connectivity only. The application itself, upgrades, and online banking are supported by the vendor."
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Impact Tournament Scoring"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Item",
+         "Details"
+        ],
+        [
+         "Website / Login",
+         "https://impactts.ca — highlands / Highlands"
+        ],
+        [
+         "Support",
+         "1-855-224-5600 ext. 1 / support@impactts.ca"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Visage GPS (Golf Cart GPS)"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Item",
+         "Details"
+        ],
+        [
+         "Vendor",
+         "GPS Industries, LLC"
+        ],
+        [
+         "Support",
+         "888-575-2901 / http://www.visagehelp.com/"
+        ],
+        [
+         "Workstation",
+         "Visage workstation in the Proshop (Taylor's office), managed by the vendor"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "FileMaker Pro 11.2"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Item",
+         "Details"
+        ],
+        [
+         "Installed On",
+         "Workstations"
+        ],
+        [
+         "License Number",
+         "3N4X3-V79JX-9TV6J-M3V7N-X192M-23TJ9-TV8J6"
+        ],
+        [
+         "Install Files",
+         "Originally stored on the retired HGC-SRV-001 (D:\\Data\\User\\F&B\\F & B Backup\\Filemaker 11 for PC)"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Microsoft 365 / Office 365"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Username",
+         "Password"
+        ],
+        [
+         "csupport@highlandsgolfclub.com",
+         "CSInc2017!"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Tenant admin account for Highlands' Microsoft 365 users, licenses, and mailboxes. Highlands uses Microsoft nonprofit (charity) licensing, obtained through TechSoup."
+      },
+      {
+       "type": "sub",
+       "text": "Duo Security (MFA)"
+      },
+      {
+       "type": "p",
+       "text": "Duo provides MFA for the VPN. The Duo admin dashboard is at https://admin-1eb72afd.duosecurity.com/login — use the Club Support tech account or contact your manager. See Network/VPN.docx for user setup."
+      },
+      {
+       "type": "sub",
+       "text": "Phone System"
+      },
+      {
+       "type": "p",
+       "text": "Telus Business Connect."
+      },
+      {
+       "type": "sub",
+       "text": "Camera System"
+      },
+      {
+       "type": "p",
+       "text": "Eagle Eye Security — viewed with Guarding Vision 3.8.1.51."
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Address",
+         "Username",
+         "Password"
+        ],
+        [
+         "192.168.0.89:19050",
+         "admin",
+         "Eagle#2010#"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "TV / Cable"
+      },
+      {
+       "type": "p",
+       "text": "Shaw."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "General",
+   "children": [
+    {
+     "type": "folder",
+     "name": "Guides",
+     "children": [
+      {
+       "type": "files",
+       "tabs": [
+        {
+         "tab": "Information",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Highlands Golf Club — General Information"
+          },
+          {
+           "type": "sub",
+           "text": "Address"
+          },
+          {
+           "type": "p",
+           "text": "6603 Ada Boulevard"
+          },
+          {
+           "type": "p",
+           "text": "Edmonton, Alberta"
+          },
+          {
+           "type": "p",
+           "text": "T5W 4N5"
+          },
+          {
+           "type": "sub",
+           "text": "Main Phone"
+          },
+          {
+           "type": "p",
+           "text": "Main Desk: 780-474-4211"
+          },
+          {
+           "type": "p",
+           "text": "Fax: 780-477-7353"
+          },
+          {
+           "type": "p",
+           "text": "Website: www.highlandsgolfclub.com"
+          },
+          {
+           "type": "sub",
+           "text": "Hours"
+          },
+          {
+           "type": "p",
+           "text": "Monday to Friday: 8:30 a.m. – 10:00 p.m."
+          },
+          {
+           "type": "p",
+           "text": "Actual operating hours may vary — call ahead to confirm."
+          },
+          {
+           "type": "sub",
+           "text": "Main Contacts"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Name",
+             "Title",
+             "Main",
+             "Cell"
+            ],
+            [
+             "Landon Hargreaves",
+             "General Manager / CEO",
+             "587-855-8309",
+             "587-477-7353"
+            ],
+            [
+             "Adam Risling",
+             "F&B Manager",
+             "587-855-8295",
+             "—"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Staff Directory"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Name",
+             "Title",
+             "Phone",
+             "Email"
+            ],
+            [
+             "Landon Hargreaves",
+             "Chief Executive Officer",
+             "587-855-8309",
+             "landon@highlandsgolfclub.com"
+            ],
+            [
+             "Shauna Larkin",
+             "Sales and Marketing",
+             "587-402-6633",
+             "shauna@highlandsgolfclub.com"
+            ],
+            [
+             "Taylor Van Tighem",
+             "Head Golf Professional",
+             "587-855-8279",
+             "taylor@highlandsgolfclub.com"
+            ],
+            [
+             "Gary Hartford",
+             "Associate Golf Professional",
+             "780-479-4713",
+             "gary@highlandsgolfclub.com"
+            ],
+            [
+             "Gina Nelson",
+             "Associate Golf Professional",
+             "780-479-4713",
+             "gina@highlandsgolfclub.com"
+            ],
+            [
+             "Evan Van Amsterdam",
+             "Assistant Golf Professional",
+             "780-479-4713",
+             "evan@highlandsgolfclub.com"
+            ],
+            [
+             "Adam Risling",
+             "Food & Beverage Manager",
+             "587-855-8295",
+             "—"
+            ],
+            [
+             "Vikram Redgaonkar",
+             "Executive Chef",
+             "587-855-8289",
+             "kitchen@highlandsgolfclub.com"
+            ],
+            [
+             "Jamie Gansauge",
+             "Golf Course Superintendent",
+             "780-777-6555",
+             "superintendent@highlandsgolfclub.com"
+            ],
+            [
+             "Jared Davies",
+             "Assistant Superintendent",
+             "—",
+             "jared@highlandsgolfclub.com"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Vendor & Support Contacts"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Vendor",
+             "Service",
+             "Contact"
+            ],
+            [
+             "Shaw Business",
+             "ISP (Clubhouse) and TV/Cable",
+             "1-877-742-9249 / technicalsupport@shawbusiness.ca — Acct 030-0162-4109, PIN 624109"
+            ],
+            [
+             "Telus",
+             "ISP (Maintenance Building)",
+             "Account details — Confirm with Manager"
+            ],
+            [
+             "Telus Business Connect",
+             "Phone system",
+             "Telus Business"
+            ],
+            [
+             "Ubiquiti UniFi",
+             "UDM Pro, switches, access points",
+             "Club Support — managed in the UniFi console"
+            ],
+            [
+             "Jonas",
+             "Club management software",
+             "1-800-352-6647 (option 1, 1, 4)"
+            ],
+            [
+             "911 Software",
+             "CreditLine payment processing",
+             "https://www.911software.com/support/"
+            ],
+            [
+             "Impact",
+             "Tournament scoring",
+             "1-855-224-5600 ext. 1 / support@impactts.ca"
+            ],
+            [
+             "GPS Industries",
+             "Visage cart GPS",
+             "888-575-2901"
+            ],
+            [
+             "Eagle Eye Security",
+             "Camera system",
+             "—"
+            ],
+            [
+             "Webnames",
+             "Domain registrar / DNS",
+             "See Network/Overview.docx"
+            ],
+            [
+             "Duo (Cisco)",
+             "MFA for VPN",
+             "Club Support – Use tech account or contact your manager."
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "tab": "Network Drives",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Shared Folders"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Path"
+            ],
+            [
+             "\\\\HGC-PDC2022\\DATA"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "How to Map a Drive to a User's PC"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Add the user to the relevant security group based on the request."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "If the drive doesn't show up automatically, open File Explorer."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Right-click \"This PC\", then choose \"Map Network Drive\"."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Choose the drive letter and enter the UNC path for the share."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Make sure \"Reconnect at sign-in\" is checked."
+          }
+         ]
+        },
+        {
+         "tab": "New User Setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Onboarding Process — Active Directory"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Have the hiring manager / original ticket creator fill in a New User Request Form, with as much detail as possible (department, third-party applications, distribution lists, security groups, Jonas access, etc.)."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Create the new user on the domain controller (HGC-PDC2022, domain hgc.local (NetBIOS: HGC)), in the proper OU/folder for their department."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If applicable, use a departing user in the same role as a template for group memberships (confirm with the ticket creator first)."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Add the user's job title to the AD \"Description\" field if that's the existing convention for other users."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "If the user needs VPN access, add them to the \"DUO Security\" and \"DuoSSLVPN\" security groups (see Network/VPN.docx) and set up their Duo Mobile enrollment. Adding Duo users costs the club — confirm with Landon first."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "If the user needs the terminal server, confirm they can sign in to HLN-APP2019 (see Network/RDP.docx)."
+          },
+          {
+           "type": "step",
+           "num": 7,
+           "text": "Use the Club Support Secret Sharing system to send any generated passwords — never send them in plain email."
+          },
+          {
+           "type": "sub",
+           "text": "Onboarding Process — Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "Highlands does not use AD sync — Microsoft 365 accounts are created and managed directly in the cloud. Email addresses follow the format firstname@highlandsgolfclub.com."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to Microsoft 365 with the csupport@highlandsgolfclub.com account."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Create the user and assign the license requested on the New User Request Form. Highlands uses nonprofit licensing; if a license is not available, request it through our standard process."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If mailbox delegation, distribution lists, or shared-mailbox access is requested, configure it in Exchange (e.g. grant \"Read and Manage\" on a shared mailbox)."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If Outlook doesn't auto-add a shared mailbox, add it manually: right-click the account name in the folder pane → Add shared folder or mailbox → enter the mailbox address."
+          },
+          {
+           "type": "sub",
+           "text": "Jonas Account"
+          },
+          {
+           "type": "p",
+           "text": "Jonas accounts should be handled internally by the club controller. Please speak to your point of contact regarding this setup."
+          }
+         ]
+        },
+        {
+         "tab": "User Disable",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "User Disable / Offboarding"
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process — Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Club Support policy: rarely, if ever, delete accounts once created. Permissions and security group memberships are generally left intact."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Reset the password so the user cannot sign in with their previous credentials."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Right-click the user and select \"Disable\", if requested by the ticket."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Remove the user from the \"DUO Security\" and \"DuoSSLVPN\" security groups if they had VPN access."
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process — Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "Highlands does not use AD sync, so the Microsoft 365 account must be handled separately. The process differs by ticket — double check what the creator wants removed vs. retained."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to the Microsoft 365 portal with csupport@highlandsgolfclub.com and find the user to be offboarded."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Press both \"Block Sign-in\" and \"Sign Out Of All Sessions\" to prevent further access."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If the license isn't being immediately transferred to another user, remove it under Licenses."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "In Exchange, convert the mailbox to a shared mailbox. If Read Access, Send, or Send As access is requested, grant it here. Set up email forwarding if requested."
+          },
+          {
+           "type": "sub",
+           "text": "Jonas Account"
+          },
+          {
+           "type": "p",
+           "text": "Handled by Club"
+          }
+         ]
+        },
+        {
+         "tab": "Workstation Setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "New PC / Laptop Setup Guide"
+          },
+          {
+           "type": "sub",
+           "text": "Step 1 — Gather Important Information"
+          },
+          {
+           "type": "p",
+           "text": "Before replacing the old PC/laptop, collect:"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Whether the user uses VPN, Remote Desktop, or the terminal server (works remotely).",
+            "Whether the user uses OneDrive (may require re-login/MFA reset).",
+            "Any non-standard applications (FileMaker, Impact, etc.), and which Jonas access/modules the user needs.",
+            "Printer information (which printers they need access to — see General/Printers.docx).",
+            "Existing PC name (cmd → hostname) and login details (cmd → whoami).",
+            "The user's current password."
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Back up bookmarks, saved passwords, and anything in Downloads to the desktop/documents/OneDrive before wiping the old machine — always verify rather than assuming data is server-synced."
+          },
+          {
+           "type": "sub",
+           "text": "Step 2 — Add PC to the Domain"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to the domain controller (HGC-PDC2022) under your CSI-NAME account, or ask your supervisor for the csupport credentials."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Go to This PC → Properties → Domain or Workgroup → Change, and join the domain (hgc.local). This requires a restart and domain admin credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Step 3 — Add Printers"
+          },
+          {
+           "type": "p",
+           "text": "Install printers from the HGC-PDC2022 print shares (see General/Printers.docx). Print a test page to confirm connectivity once installed."
+          },
+          {
+           "type": "sub",
+           "text": "Step 4 — Remote Desktop / Work From Home"
+          },
+          {
+           "type": "p",
+           "text": "Enable RDP on the new device (see Network/RDP.docx) and verify the user's account has remote access permissions."
+          },
+          {
+           "type": "p",
+           "text": "Highlands uses a UniFi L2TP VPN with Duo MFA through the Windows built-in VPN client (see Network/VPN.docx) — NOT FortiClient or SonicWall. Test the VPN by connecting the laptop to a hotspot, starting the VPN, and logging in with the user's credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Step 5 — User Account Configuration"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Clean up the taskbar (Settings → Personalization → Taskbar) and remove unnecessary icons (e.g. Copilot); pin the ones the user actually needs (browser, Office apps, Jonas shortcut).",
+            "Set default applications (Word, Excel, Outlook, browser).",
+            "Install any non-standard applications requested (see HLN Applications.docx).",
+            "Have the user sign in to Microsoft services and complete MFA setup if required.",
+            "Restore Downloads contents and re-import browser bookmarks/passwords.",
+            "Install SentinelOne and TeamViewer per standard Club Support procedure, and confirm the device appears in Atera.",
+            "Disable UAC as the admin account and remove leftover manufacturer bloatware."
+           ]
+          }
+         ]
+        },
+        {
+         "tab": "Proper Server Shutdown and Startup Procedure",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Consult with the assigned server administrator and Highlands management before doing any server shutdown or startup — servers are not rebooted without prior consent. If a shutdown is required:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Notify users and departments of the downtime, with an accurate timeframe for when services will be back up."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Schedule the downtime after hours (typically 11:00 PM – 4:00 AM MST/MDT) to minimize impact."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Shut down and/or restart the servers in the correct order, and log everything that occurs."
+          },
+          {
+           "type": "sub",
+           "text": "Servers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Server",
+             "Role",
+             "IP Address"
+            ],
+            [
+             "HGC-PDC2022",
+             "Domain Controller / Jonas / Print Server / Duo RADIUS",
+             "192.168.0.3"
+            ],
+            [
+             "HGC-VHOST2022",
+             "Hyper-V Host — HPE ProLiant DL380 Gen11 (S/N 2M240300W7)",
+             "192.168.0.2 / 192.168.0.8"
+            ],
+            [
+             "HLN-APP2019",
+             "Terminal Server",
+             "192.168.0.61"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Start-up / Shutdown Order"
+          },
+          {
+           "type": "p",
+           "text": "HGC-VHOST2022 is the Hyper-V host for HGC-PDC2022 and HLN-APP2019. Shut down HLN-APP2019, then HGC-PDC2022, before the host. On start-up, power on HGC-VHOST2022 first (through iLO if needed), then start HGC-PDC2022, then HLN-APP2019."
+          },
+          {
+           "type": "p",
+           "text": "iLO details for HGC-VHOST2022: Confirm with Manager."
+          }
+         ]
+        },
+        {
+         "tab": "Backup and Recovery",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Overview"
+          },
+          {
+           "type": "p",
+           "text": "Highlands' servers are backed up with Cove Data Protection (N-able), Club Support's managed backup platform. Cove is cloud-first: the Backup Manager agent on each protected device sends deduplicated, encrypted backups directly to N-able's cloud storage, so a copy of the data is always kept off-site. All devices are managed centrally from the Cove management console."
+          },
+          {
+           "type": "p",
+           "text": "A local copy of backups is also kept on the Synology DS218 NAS (HGC-EDM-NAS1, 192.168.0.210) in the Blue Room Storage Room for faster on-site restores. See Network/Overview.docx for NAS credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Accessing Cove"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Cove management console: https://backup.management — sign in with your Club Support Cove account and select the Highlands customer.",
+            "Backup Manager (on the protected device itself): open the Backup Manager app, or browse to http://localhost:5000 on that server."
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Protected Devices"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Device",
+             "Role"
+            ],
+            [
+             "HGC-VHOST2022",
+             "Hyper-V Host"
+            ],
+            [
+             "HGC-PDC2022",
+             "Domain Controller / Jonas / Print Server"
+            ],
+            [
+             "HLN-APP2019",
+             "Terminal Server"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Daily / Routine Checks"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "In the Cove console, filter to Highlands and review each device's last session status."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Investigate anything showing Failed, Completed with errors, or a last successful backup older than expected."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "For errors, open the device's session details (or Backup Manager on the server) to see which files or data source failed."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If a device hasn't reported in, check that the server is online and the Backup Service Controller service is running on it."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Check that the Synology NAS is online and healthy."
+          },
+          {
+           "type": "sub",
+           "text": "Restore Procedures"
+          },
+          {
+           "type": "p",
+           "text": "Before any server-level restore, consult the server team and Highlands management — the same consent rules as the Proper Server Shutdown and Startup Procedure apply."
+          },
+          {
+           "type": "sub",
+           "text": "Restoring Files or Folders"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Open Backup Manager on the device the data came from (or use remote access from the Cove console)."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Go to the Restore tab and select the Files and Folders data source."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Choose the backup session (date/time) to restore from."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Browse to and select the files or folders needed."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Choose to restore to the original location or to an alternate folder. Restoring to an alternate location is safer when the user still has a current copy."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "Start the restore and confirm with the user that the data is correct."
+          },
+          {
+           "type": "p",
+           "text": "Shared network folders (\\\\HGC-PDC2022\\DATA) and Jonas data live on HGC-PDC2022, so most restores are done from that server."
+          },
+          {
+           "type": "sub",
+           "text": "Full Server / Disaster Recovery"
+          },
+          {
+           "type": "p",
+           "text": "If a server is lost entirely, Cove supports bare-metal recovery to new hardware or a VM, and (where configured) a continuously updated standby image using Recovery Console. This is an escalation-level task. Contact the server team before starting."
+          }
+         ]
+        },
+        {
+         "tab": "Device Inventory",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Built from the Atera export (November 2026), with locations, Jonas IDs, monitors and passwords carried over from the club's previous device sheets. Devices are split into linked tables — match rows by Computer Name."
+          },
+          {
+           "type": "sub",
+           "text": "Servers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Server",
+             "Role",
+             "IP Address",
+             "OS"
+            ],
+            [
+             "HGC-PDC2022",
+             "Domain Controller / Jonas / Print Server / Duo RADIUS",
+             "192.168.0.3",
+             "Windows Server 2022 Std (Hyper-V VM)"
+            ],
+            [
+             "HGC-VHOST2022",
+             "Hyper-V Host — HPE ProLiant DL380 Gen11 (S/N 2M240300W7)",
+             "192.168.0.2 / 192.168.0.8",
+             "Windows Server 2022 Std"
+            ],
+            [
+             "HLN-APP2019",
+             "Terminal Server",
+             "192.168.0.61",
+             "Windows Server 2019 Std (Hyper-V VM)"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "See Network/Overview.docx for server credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Network Equipment"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Gateway/Firewall: HGC-UDMPro (UniFi Dream Machine Pro) — Server Room (Blue Room Storage Room)",
+            "Switches (UniFi): SW01-ServerRoom — USW 48 PoE (core); SW02-ChefOffice — USW 48 PoE; SW03-HeadProOffice — USW Pro Max 24 PoE; SW04-GolfStorage — USW Ultra 60W; SW05-SnackShack — USW Lite 8 PoE",
+            "Point-to-point bridge: PTP-Golfshop-CartBarn (UniFi, pair)",
+            "Wi-Fi: UniFi access points, managed from the UDM Pro",
+            "NAS: Synology DS218 (HGC-EDM-NAS1) — 192.168.0.210",
+            "UPS: APC Smart-UPS 1500 (HGC-EDM-UPS1) — 192.168.0.230"
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Full detail in Network/Overview.docx."
+          },
+          {
+           "type": "sub",
+           "text": "Workstations & Laptops — Identity / Hardware"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location / User Area",
+             "Computer Name",
+             "Last Logged-In User",
+             "Serial Number",
+             "Make / Model",
+             "Jonas ID"
+            ],
+            [
+             "Admin Office (Shanda)",
+             "HGC-SSER-0226",
+             "Shanda",
+             "MZ0389MM",
+             "Lenovo 13B9CTO1WW",
+             "—"
+            ],
+            [
+             "Admin Office (Shanthi)",
+             "HGC-WKS-011",
+             "office",
+             "MJ0HGLZR",
+             "Lenovo 11MY001SUS",
+             "A1"
+            ],
+            [
+             "Admin Office (F&B Manager desk)",
+             "HLN-FBEV-1021",
+             "golfshop",
+             "MJ0FPCSZ",
+             "Lenovo 11DC0037US",
+             "A3"
+            ],
+            [
+             "Admin Office (Front of House – Shelley)",
+             "HGC-SFRAN-0225",
+             "frontofhouse",
+             "PW0CRW71",
+             "Lenovo 21MW",
+             "—"
+            ],
+            [
+             "Sales & Marketing Laptop (Shauna)",
+             "HGC-LAP-003",
+             "shauna",
+             "MP2ECTQK",
+             "Lenovo 21DJ",
+             "A6"
+            ],
+            [
+             "GM / CEO Laptop (Landon)",
+             "HGC-LHARG-0923",
+             "Landon",
+             "PF4FMVT9",
+             "Lenovo 21JT001QUS",
+             "A4"
+            ],
+            [
+             "F&B Manager Laptop (Adam)",
+             "HGC-ADAM-0226",
+             "adam",
+             "SA00633M",
+             "Lenovo 21SH",
+             "—"
+            ],
+            [
+             "Kitchen Laptop",
+             "HGC-LAP-004",
+             "kitchen",
+             "PF57NA9X",
+             "Lenovo 21MA0035US",
+             "—"
+            ],
+            [
+             "Kitchen Laptop (former GM laptop)",
+             "HGC-LAP-002",
+             "kitchen",
+             "MP1Y7Z46",
+             "Lenovo 20VE",
+             "A4"
+            ],
+            [
+             "F&B Laptop",
+             "MININT-C3LT225",
+             "foodandbev",
+             "PFOYAELN",
+             "Lenovo 20H500A9US",
+             "—"
+            ],
+            [
+             "Proshop – Head Golf Pro (Taylor)",
+             "HGC-TVAN-0226",
+             "taylor",
+             "SA00632Y",
+             "Lenovo 21SH",
+             "—"
+            ],
+            [
+             "Proshop – Head Golf Pro (old laptop)",
+             "HGC-LAP-001",
+             "taylor",
+             "MP1YC36J",
+             "Lenovo 20VE",
+             "P5"
+            ],
+            [
+             "Proshop – Associate Golf Pro (Gary)",
+             "HGC-GHART-0226",
+             "Generic",
+             "SA00631R",
+             "Lenovo 21SH",
+             "—"
+            ],
+            [
+             "Proshop – Associate Golf Pro desktop (Gina)",
+             "HLN-MMOR-1021",
+             "ginanelson",
+             "MJ0FPCSA",
+             "Lenovo 11DC0037US",
+             "P3"
+            ],
+            [
+             "Proshop – Assistant Golf Pro laptop",
+             "HGC-MMOR-0125",
+             "Nathan",
+             "PF5EZ9KL",
+             "Lenovo 21M5000JUS",
+             "—"
+            ],
+            [
+             "Maintenance Building – Office Laptop (Jamie, non-domain)",
+             "CONNOR",
+             "jamie",
+             "5CD212KRW0",
+             "HP Laptop 15-dy5xxx",
+             "N/A"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Workstations & Laptops — Warranty / Login / Peripherals"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "Warranty",
+             "Password",
+             "Monitor 1",
+             "Monitor 2",
+             "Local Printer (USB)"
+            ],
+            [
+             "HGC-SSER-0226",
+             "—",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-WKS-011",
+             "Oct 2022 – Oct 2025",
+             "—",
+             "LG E2210",
+             "LG E2210",
+             "—"
+            ],
+            [
+             "HLN-FBEV-1021",
+             "Oct 2021 – Oct 2024",
+             "Sammy&ScarScar2024",
+             "LG L1752TX",
+             "LG 24MP58VQ",
+             "—"
+            ],
+            [
+             "HGC-SFRAN-0225",
+             "Jul 2024 – Sep 2027",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-LAP-003",
+             "Mar 2023 – Mar 2027",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-LHARG-0923",
+             "Sep 2023 – Sep 2026",
+             "—",
+             "Lenovo",
+             "Lenovo",
+             "—"
+            ],
+            [
+             "HGC-ADAM-0226",
+             "—",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-LAP-004",
+             "—",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-LAP-002",
+             "Mar 2021 – Mar 2024",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "MININT-C3LT225",
+             "—",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-TVAN-0226",
+             "—",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-LAP-001",
+             "Mar 2021 – Mar 2024",
+             "—",
+             "HP 24f",
+             "HP 24f",
+             "—"
+            ],
+            [
+             "HGC-GHART-0226",
+             "—",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "HLN-MMOR-1021",
+             "Oct 2021 – Oct 2024",
+             "—",
+             "ViewSonic VX2370",
+             "—",
+             "—"
+            ],
+            [
+             "HGC-MMOR-0125",
+             "Jan 2025 – Jan 2028",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "CONNOR",
+             "—",
+             "—",
+             "—",
+             "—",
+             "Brother HL-2270DW (USB)"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Workstations & Laptops — OS / Atera Status"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "OS",
+             "Last Seen (Atera)",
+             "Internal IP"
+            ],
+            [
+             "HGC-SSER-0226",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "192.168.0.64"
+            ],
+            [
+             "HGC-WKS-011",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "192.168.0.82"
+            ],
+            [
+             "HLN-FBEV-1021",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "192.168.0.54"
+            ],
+            [
+             "HGC-SFRAN-0225",
+             "Win 11 Pro 25H2",
+             "Nov 26, 2026",
+             "192.168.101.89"
+            ],
+            [
+             "HGC-LAP-003",
+             "Win 11 Pro 25H2",
+             "Nov 27, 2026",
+             "192.168.0.90"
+            ],
+            [
+             "HGC-LHARG-0923",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "Remote"
+            ],
+            [
+             "HGC-ADAM-0226",
+             "Win 11 Pro 26H2",
+             "Nov 26, 2026",
+             "192.168.0.119"
+            ],
+            [
+             "HGC-LAP-004",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "192.168.0.59"
+            ],
+            [
+             "HGC-LAP-002",
+             "Win 11 Pro 25H2",
+             "Nov 16, 2026",
+             "Remote"
+            ],
+            [
+             "MININT-C3LT225",
+             "Win 10 Pro 22H2",
+             "Jul 19, 2026",
+             "192.168.0.115"
+            ],
+            [
+             "HGC-TVAN-0226",
+             "Win 11 Pro 26H2",
+             "Nov 26, 2026",
+             "Remote"
+            ],
+            [
+             "HGC-LAP-001",
+             "Win 11 Pro 24H2",
+             "Sep 19, 2026",
+             "192.168.0.91"
+            ],
+            [
+             "HGC-GHART-0226",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "192.168.0.110"
+            ],
+            [
+             "HLN-MMOR-1021",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "192.168.0.134"
+            ],
+            [
+             "HGC-MMOR-0125",
+             "Win 11 Pro 25H2",
+             "Nov 27, 2026",
+             "192.168.0.103"
+            ],
+            [
+             "CONNOR",
+             "Win 11 Home 24H2",
+             "Aug 25, 2025",
+             "Telus"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "POS Terminals"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location",
+             "Computer Name",
+             "Login",
+             "Password",
+             "Serial Number",
+             "Jonas ID"
+            ],
+            [
+             "Main Bar POS",
+             "HLN-POSD5-1021",
+             "Bar",
+             "Clubhouse2025!",
+             "MJ0FPCSQ",
+             "D5"
+            ],
+            [
+             "Blue Room POS",
+             "HLN-POSD4-0525",
+             "Bar",
+             "Clubhouse2025!",
+             "MZ01G5G6",
+             "D4"
+            ],
+            [
+             "Fireside / Kitchen POS",
+             "HLN-POSD1-1021",
+             "Bar",
+             "Clubhouse2025!",
+             "MJ0FPCS2",
+             "D1"
+            ],
+            [
+             "Patio POS",
+             "HGC-POS-0825",
+             "Bar",
+             "—",
+             "A80A24800920",
+             "D3"
+            ],
+            [
+             "Golfshop POS 1",
+             "HLN-GSHO-0922",
+             "GolfShop",
+             "—",
+             "MJ0HGLVB",
+             "P1"
+            ],
+            [
+             "Golfshop POS 2",
+             "HLN-GSHO-1022",
+             "GolfShop",
+             "—",
+             "MJ0HGLVD",
+             "P2"
+            ],
+            [
+             "SnackShack POS (seasonal)",
+             "HGC-WKS-003",
+             "Kiosk",
+             "—",
+             "MJ0FPCSV",
+             "K1"
+            ]
+           ]
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "Make / Model",
+             "Warranty",
+             "Monitor",
+             "Receipt Printer",
+             "Last Seen"
+            ],
+            [
+             "HLN-POSD5-1021",
+             "Lenovo 11DC0037US",
+             "—",
+             "ELO ET1529L-0NWA",
+             "Epson TM-U220 (M188B) USB",
+             "Nov 27, 2026"
+            ],
+            [
+             "HLN-POSD4-0525",
+             "Lenovo 12LN000BUS (AIO)",
+             "To May 2028",
+             "Lenovo AIO",
+             "Epson TM-T88VI",
+             "Nov 27, 2026"
+            ],
+            [
+             "HLN-POSD1-1021",
+             "Lenovo 11DC0037US",
+             "Oct 2021 – Oct 2024",
+             "ELO ET1717L",
+             "Epson TM-T88VI (M338A) USB",
+             "Nov 27, 2026"
+            ],
+            [
+             "HGC-POS-0825",
+             "Partner Tech ELKHARTLAKE-2",
+             "—",
+             "—",
+             "Epson TM-T88VII",
+             "Nov 20, 2026"
+            ],
+            [
+             "HLN-GSHO-0922",
+             "Lenovo 11MY001SUS",
+             "Oct 2022 – Oct 2025",
+             "ELO ET1529L-0NWA",
+             "Star TSP650II (TSP640II) USB",
+             "Nov 27, 2026"
+            ],
+            [
+             "HLN-GSHO-1022",
+             "Lenovo 11MY001SUS",
+             "Oct 2022 – Oct 2025",
+             "Planar PLL2410W",
+             "Epson TM-U220B (Generic / Text Only, COM1)",
+             "Nov 27, 2026"
+            ],
+            [
+             "HGC-WKS-003",
+             "Lenovo 11DC0037US",
+             "Oct 2021 – Oct 2024",
+             "ELO ET1529L-0NWA",
+             "Epson TM-T88VI (M338A) USB",
+             "Oct 14, 2026"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Printers / Copiers"
+          },
+          {
+           "type": "p",
+           "text": "Full detail (IP, MAC, login, model) is in General/Printers.docx."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "name": "Printers",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Order Printers (Kitchen / Bar)"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Printer",
+         "Network Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login"
+        ],
+        [
+         "Kitchen Order Printer",
+         "Kitchen Prep",
+         "Epson TM-U220B",
+         "On line in kitchen",
+         "192.168.0.10",
+         "50:57:9C:5B:35:72",
+         "epson / epson"
+        ],
+        [
+         "Bar Order Printer",
+         "Bar",
+         "Epson (S/N X6WY406727)",
+         "Behind bar",
+         "192.168.0.11",
+         "64:C6:D2:6B:94:34",
+         "epson / serial #"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Network Chit Printers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Printer",
+         "Network Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login"
+        ],
+        [
+         "MobilePOS Printer",
+         "ChitD1",
+         "Epson TM-T88VI (S/N X6WY255372)",
+         "Restaurant POS / entrance to kitchen",
+         "192.168.0.12",
+         "50:57:9C:FA:85:9F",
+         "epson / serial #"
+        ],
+        [
+         "MobilePOS Snack Shack",
+         "ChitK1",
+         "Epson TM-T88VI (S/N X6WY255384)",
+         "Snack Shack",
+         "192.168.0.13",
+         "50:57:9C:FA:7D:50",
+         "epson / serial #"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Shared Office Printers / Copiers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Printer",
+         "Share Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login",
+         "Fax"
+        ],
+        [
+         "Admin Office",
+         "RICOH IM C3500 PCL 6",
+         "Ricoh IM C3500 (S/N 3119R900663)",
+         "Admin Office",
+         "192.168.0.200",
+         "58:38:79:33:F8:C9",
+         "admin / (blank)",
+         "780-477-7353"
+        ],
+        [
+         "Proshop Office",
+         "Xerox AltaLink C8130 PS",
+         "Xerox AltaLink C8130 (S/N EKZ340166)",
+         "Proshop Office",
+         "192.168.0.85",
+         "9C:93:4E:A8:FB:1E",
+         "admin / 1111",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Local (USB) Printers by Workstation"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Location",
+         "Computer Name",
+         "Local Printer (USB)"
+        ],
+        [
+         "Maintenance Building – Office Laptop",
+         "CONNOR",
+         "Brother HL-2270DW"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "POS Receipt Printers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Location",
+         "Computer Name",
+         "Receipt Printer"
+        ],
+        [
+         "Main Bar POS",
+         "HLN-POSD5-1021",
+         "Epson TM-U220 (M188B) USB"
+        ],
+        [
+         "Blue Room POS",
+         "HLN-POSD4-0525",
+         "Epson TM-T88VI"
+        ],
+        [
+         "Fireside / Kitchen POS",
+         "HLN-POSD1-1021",
+         "Epson TM-T88VI (M338A) USB"
+        ],
+        [
+         "Patio POS",
+         "HGC-POS-0825",
+         "Epson TM-T88VII"
+        ],
+        [
+         "Golfshop POS 1",
+         "HLN-GSHO-0922",
+         "Star TSP650II (TSP640II) USB"
+        ],
+        [
+         "Golfshop POS 2",
+         "HLN-GSHO-1022",
+         "Epson TM-U220B (Generic / Text Only, COM1)"
+        ],
+        [
+         "SnackShack POS (seasonal)",
+         "HGC-WKS-003",
+         "Epson TM-T88VI (M338A) USB"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Golfshop POS 2 (HLN-GSHO-1022) prints to its Epson TM-U220B through the Generic / Text Only driver on COM1 — don't swap it for the Epson driver."
+      },
+      {
+       "type": "sub",
+       "text": "Installing a Network Printer on a Workstation"
+      },
+      {
+       "type": "step",
+       "num": 1,
+       "text": "Confirm the printer's share name and model from the tables above."
+      },
+      {
+       "type": "step",
+       "num": 2,
+       "text": "Make sure the user has the relevant group membership for the printer to be used, if access is restricted by department."
+      },
+      {
+       "type": "step",
+       "num": 3,
+       "text": "In File Explorer, browse to \\\\HGC-PDC2022 to see the shared printers, then double-click the printer to install it and its driver."
+      },
+      {
+       "type": "step",
+       "num": 4,
+       "text": "Install manufacturer drivers if Windows doesn't detect the correct model automatically (Ricoh, Xerox, Epson and Star printers typically need vendor drivers)."
+      },
+      {
+       "type": "step",
+       "num": 5,
+       "text": "Send a test print to verify connectivity."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "Network",
+   "children": [
+    {
+     "type": "files",
+     "tabs": [
+      {
+       "tab": "Overview",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "Domain Controller & Core Servers"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server",
+           "Role",
+           "IP Address",
+           "Username",
+           "Password"
+          ],
+          [
+           "HGC-PDC2022",
+           "Domain Controller / Jonas / Print Server / Duo RADIUS",
+           "192.168.0.3",
+           "csupport",
+           "CSInc2017!"
+          ],
+          [
+           "HGC-VHOST2022",
+           "Hyper-V Host — HPE ProLiant DL380 Gen11 (S/N 2M240300W7)",
+           "192.168.0.2 / 192.168.0.8",
+           "CSupport (local)",
+           "CSInc2017!"
+          ],
+          [
+           "HLN-APP2019",
+           "Terminal Server",
+           "192.168.0.61",
+           "csupport",
+           "CSInc2017!"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Active Directory domain: hgc.local (NetBIOS: HGC)"
+        },
+        {
+         "type": "p",
+         "text": "HGC-VHOST2022 is not domain-joined (workgroup) — sign in with the local CSupport account. iLO details: Confirm with Manager."
+        },
+        {
+         "type": "sub",
+         "text": "Active Directory Synchronization"
+        },
+        {
+         "type": "p",
+         "text": "AD sync (Entra Connect) is not used by this club. Microsoft 365 accounts are managed in the cloud."
+        },
+        {
+         "type": "sub",
+         "text": "Redirected / User Folders"
+        },
+        {
+         "type": "p",
+         "text": "This club does not use redirected folders, instead opting for a combination of OneDrive and shared network folders (\\\\HGC-PDC2022\\DATA)."
+        },
+        {
+         "type": "sub",
+         "text": "Jonas / Application Server"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server",
+           "Jonas UNC",
+           "Jonas Username",
+           "Jonas Password"
+          ],
+          [
+           "HGC-PDC2022",
+           "\\\\HGC-PDC2022\\Jonas\\GJCWIN",
+           "CSUPPORT",
+           "SUPCSI"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Router / Firewall"
+        },
+        {
+         "type": "p",
+         "text": "Highlands' FortiGate has been replaced with a UniFi Dream Machine Pro (HGC-UDMPro), located in the Server Room (Blue Room Storage Room). The UDM Pro, switches, point-to-point bridge and access points are managed in the UniFi console (https://unifi.ui.com). Ask your manager for the credentials."
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Device",
+           "WAN",
+           "LAN",
+           "Location"
+          ],
+          [
+           "HGC-UDMPro (UniFi Dream Machine Pro)",
+           "Port 9 — Shaw, 184.70.93.122",
+           "Port 1 → SW01-ServerRoom (port 48)",
+           "Server Room (Blue Room Storage Room)"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "LAN subnet: 192.168.0.0/24"
+        },
+        {
+         "type": "sub",
+         "text": "Switches"
+        },
+        {
+         "type": "p",
+         "text": "All switches are UniFi, managed from the UDM Pro. SW01-ServerRoom is the core switch and STP root; SW02, SW03 and SW05 uplink to it, and SW04 uplinks through SW03."
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Switch",
+           "Model",
+           "Location",
+           "Uplink",
+           "STP Priority"
+          ],
+          [
+           "SW01-ServerRoom",
+           "USW 48 PoE",
+           "Server Room (Blue Room Storage Room)",
+           "Port 48 → HGC-UDMPro port 1",
+           "0 (root)"
+          ],
+          [
+           "SW02-ChefOffice",
+           "USW 48 PoE",
+           "Chef's Office",
+           "Port 48 → SW01 port 11",
+           "4096"
+          ],
+          [
+           "SW03-HeadProOffice",
+           "USW Pro Max 24 PoE",
+           "Proshop – Head Pro's Office",
+           "Port 24 → SW01 port 7",
+           "32768"
+          ],
+          [
+           "SW04-GolfStorage",
+           "USW Ultra 60W",
+           "Proshop – Golf Storage",
+           "Port 7 → SW03 port 23",
+           "32768"
+          ],
+          [
+           "SW05-SnackShack",
+           "USW Lite 8 PoE",
+           "Snack Shack",
+           "Port 8 → SW01 port 13",
+           "32768"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Topology"
+        },
+        {
+         "type": "p",
+         "text": "Shaw (WAN, 184.70.93.122) → HGC-UDMPro → SW01-ServerRoom, which feeds:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "SW02-ChefOffice",
+          "SW05-SnackShack",
+          "SW03-HeadProOffice → SW04-GolfStorage"
+         ]
+        },
+        {
+         "type": "image",
+         "b64": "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wwwwwwwwwwwwwwwwwwwwwgwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwgwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxyhwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww1kqAwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww7TTSVTXTTwgawzSAiDCCzSgjQwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww7ewQ81ffaGCaw+bZGkj7HbHAQQwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww8cccdt/cYQYYw0YgIAEU8YYUQwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww1J5wwwwwwwwwww1QwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwxQwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww0QwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwCiQwwwwwwwwww0wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww0Ndwwwwwwwwwww1Qwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww3e1euP80OuFSw+evOuufffsLQwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww5CdWPTBjfrDaw7bVw9rJ3e4OQQwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww0gqw/wCx2oAUOMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNd/q2pXx50MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMI8IMNUMMAYkMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMIcetNAMMMNUMMMNJMK8cAMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNLPEMMMMMMMMNUMMMMMMMMNLLIEMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMEVAMMMMMMMMMNchEMMMMMMMMMNbAwMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMGRgMMMMMMsMMNW6wMMMMsMMMMNM24MMMMMMMMMMMMMMMMMMMMMMMMMMMMMPXb3eq/334wUEP377RUcf22QmsP+JvN62Bz0aEEMMMMMMMMMMMMMMMMMMMMMMMMMUa483TnHZy0EO3Z3/F5nHR5GsPHa2wYxvHDw0kMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMOMMMMMMMMMMMMMMOMMMMMjgMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMGBEMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMdkQMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMkEEFGEEEEEEsMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMP35WsaAD3rvkEMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMPnLKAIJHHLJEsMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMP//EACwRAAIBAgQFAwQDAQAAAAAAAAERACExEEFQ8CAwUWFxobHBQIGR0WBw4fH/2gAIAQMBAT8Q/pwiuYh1UhFD8wjsX3hAmGtd73aEOIlMgMHKp7/MBL6tXFMSVissLa1l86/l86/l86/l86/UlrwhuUQcgu6LI3oPmC1f4D2j4SVgxAXSMRGR0XrgaaWDFJm4quI0rnwOGnC76YHNHaKixDFascmECQw7accEQEriHkkA0M7E7E7MPSgCzULphEGAAA/UKZLmXDUsnnmm41LJ55puNSyeeabjUTgyAgg6fvzTcajfIIggAAH7KBC+YbjTVqFrASjGemBzMx0fETaZOEp9oCyB1hKjRIIsvXA6UZEGjUJCwLlFoc1OmBeUPbhITN8Dqij9J2o8glW0IMQekghYwkbmMRKK/EAAM8HgEQS36Q4AQtZtOBNL/YAAgdMFhXAyBXomurkKiYhscf4eIMZoPx+oCUeoEgVM6VfFY60Iug9f1Krk+3tBUAcogEIxVqeIm35bEYZPe85RcEb7OCgB0mqgv2jrvxAOq+kBQRFHRv8AE+977/EDZogjnYBwPcOqDoOY+YMoqCBgkCoCDbQwHcwoYZMu3+81QUpy6qpwr73y6/eALQC8oG/v6b95Zu8rC8sTK8JeUrGygbhqpBauNeEvKV3valCm6fuG9LQPODvBauFfrjYjDKLgXCcBk4BRGLEwh8QFIrw14CHrd8oQbEEXb/sBeunIaGAlYaX7HX7/AC+Dr9/l8HX7/L4OvXmBBkIVbdV5gqHrpyFgyiQfJ1si0Xfe3sQil9rZhF4QYLYGddYAUWC/pb//xAAsEQACAQIEBQMEAwEAAAAAAAABEQAhMRBBUPAgMFFhcYHB4ZGhsdFAYHDx/9oACAECAQE/EP8AHGIxqolJAXuAJ23+oKh2+P173jooSSXCXE4jFDPmJVqzhLvHgA7Ystxwl61m8a/m8a/m8a/m8a+QD8a8BIBKgBDelv6CBGHCs4UKigDaygqGISE7wBwB6UCpve/LjqTu5PuvAhLPps8ADgbW976QW4HPRARR1Ti75b/7BmgFv5gElC364YyUAdYt+uB0hxxwgAzC6LB4OPgvEOkQ6So1ABcCFo8HHphihB8EzJ5lh8e41LJzbDvMalk5th3mNSyc2w+PcaiSAGYCgCrzbDvMaiQ4QVyIS1zLD49xpr8Px3i8/Pf64Kke97tDQqKqmTwAcHBk4qgRWlTWUFQ4UpBUA9YAyotJWGlDv0hIQz2dsAs4E5SkpXAKBZwcBAZvgvqH9ol/r+48hgaiAt95QiuJ2+nzgdHshyyFDBLQFhy2UDgkBgl/YPAKsXgBY1l4nNLBAmCkUaylAF1C6nChqlBuG9XJV52RE3x/IMSHGReANQaiRnIYO4wAOH8g4U4mUR6ys7hAB0mq0RNzE5X5ByiAbxMpUQF6ISEnKGAhrFy7ZQONVBNR6ViXLGYoAhKLQ0D1RMUb+nLAQKRQoaQ6LqF1MNS+W2iuC4S9AChtTp99/iUgSrvf57RnWDALOU4Qs5nO6JAycPbGjgxAJtCE3Dve7wd91/UF513vfmbPSZ4Hb6fOB/lgqCE0pCBLAnhiCo+EFYHCQ2J4YgqAowcAlzgIbUBUcN3gCo8DrBzhKfIaa6AGg4Qj143Gvm4183GvHOEFUQ3WtKKKBBoaRgoootWyMN976bMovuuxBYCAGG5WAxOquNvfeM3HHDUvAFR/4l//xAAtEAEAAgECAwcFAQEBAQEAAAABABEhMUFRYfFgcZGhsdHwECCBweFAMFCQgP/aAAgBAQABPxD/AODwKgCrsTqqdVTqqdVTqqdVTqqdVTqqdVTqqdVTqqdVTqqdVTqqdVTqqdVTqqIpERNntPgmrJyolvFlvFiKbMGG7W00M7TyNl7YcyrofGITJJbA1cbRWJRqLSficIwNoX8yyC2Acq4AiLncKhqJtChsoC7otruC5bxZbxZbxZbxZbxYaeaANXwucr2ouuMEAjSq/DvlxrwsqnhMVbA8qfbtP6v0INS9LwxWkChWaDSIS7NnloJ7NpxGWHlY2bWEPeM4IXTsT6IoXW53nSPGtxhppAoVmrFjFMNPDgVS1DhrMHL0dONBY1ERWmGUStsxSiJelOWSpS/CWA2RG6KtO+9yvlvUUarZEV4RcDigJDd5VzO6DtqatdFttuw8AvevtRtYUNAba1e+l/iNOS9xyDNXvZETI1Lo1qOtPhedZUFTliqFKLq2juAJ6P0e0/q/QmCD42uWbsSimDY8/GOYSIaunulMWN0Rai70jHKWHUQcxMXMbvhCKScQAjDk/wCK7dMvAoPBW1HjUWGWnK6Qcg3sVzIleNt5jQbsHRoSsw8FQPEXMHcgxQtwFgFbm6rjDc7GaFxm7iuxTDz1z8QAWF1VwSej9HtPq8v1PqBIpfa1w4PPvjxDkVNgNbZbN1uYiqVorsDZFc85aJZcoUA8g/4mOGEDBo3tSxMiKVM2aGtkcECgSdZrfBVcF4zP7NgAHIOAqXi5iuaEoptgtQoqomG2omAG2Acs8YnbTVltoeHcBPNPo9p2FWuo6Mt/F95b+L7y38X3lv4vvLfxfeW/i+8t/F95b+L7y38X3lv4vvLs/JtVlxlv4vvLfxfeW/i+8t/F95b+L7y38X3lv4vvLfxfeW/i+8t/F94wK00DQ7Zbu5297u5297u5297u5297u5297u5297u5297u5297u527mEDOlus57wjZYNQxses5viizBDWntznNsC6SlnOligYmTVNYeL9nAiXBFDKGBfK3xjlIpCgGhLdm4IfK4dubla2mE1ryxGBBWQsNNVYo22XdSo0PlGcM7uGKQobkEK0FDFyqRKL+nbDIVp1Z0wnTCdMJ0wnTCdMJ0wnTCC0I4CT5XK6srqwSlHBSdMJ0wnTCdMJ0wnTCdMJ0wlADbv8AZkjJRWrOmE6YTphOmE6YTphOmE6YTphOmE6YTphOmE6YTphOmE6YTphOmE6YTphFZmzI9jfV+h/hck/GwyL2AdeKSuwP8KCmLBedBGILZRuAtXHgcccYhmtEKsDsOb/TAPWhkA672Dg8p6P0fs82/VjlgTIecHRWG8k0PChpIOaFcnMTSDARtSK4sIuLVYCHELDFXugyB6gIF3HnW6hCxCRxLVXYya0c4Km2jEivJo3G1wC6VsA76FUYGsuYn1TVUoAWytGDRg6n1HBEaophqXwMzGm6ETHFZVzWHdUK6tmgQKMtVYvSUBFZ6WkfT6XKkUwUJQHdqoZzbD0gWqZde7jDDNQ1gAFLVTNZcTAx42sK+FaFvKEAQDsEhTDk1PKeZeh2N9X6ELl9zDjgcRsWItmp32ENahCreNCbNdojRQEEQE4BbTRLgQ8WW5EMrBRpmEKye28eaVYW33lLVKphiTcDYzUot/RqJqAJUXAxxpeKs2KhfzDR2aKLRMAun7wUyZDBEuszEzdAYKM1warTlEnp7hVXZtRRpiMASjvAghWiFVpBoBkDY6uXVrWej9H7PNsTyG2VIo3CiMKaSQyw2SUwLkV+w01GXnqjG9e9bffLnmmrE2JzmLXCqAU2cRS7q73i4SgAUyIOnG95irh2EhIIBRgMG7L2XiGwaNANWJbfGs7y/wBaSvtQFFLFKwCKtgOYHrDWWquTgKdSoss7rocTQvVdXe8bj2Utp+m2DnEXp68jave/RU2WnJioTUytm7AziqoCtMaRuO28G0pWM4U/LL5+sbVq6Kpy5OMTGos0zd0NjM8y9Dsb6v0Pr+WW0lqdS9ZagKobXLaq2uF4ilWlcWW8Xxlpop+Y5bcv3mJgZaHQdLUgwa5hLjttIyBnhh0v8QFMANKgi91zwLvaLePohQFWW0pjbN6wVtZLWFoZPid09H6P2ebYDGaE1NxHCcmE7/RB5AB4RfxRFhxLaeWEBQZp4r+IeF1AKABG90GNPCVq1hFqr1OHOpiosVkxGYTYGmAymusDWQBOWitU3oeJDAhCrOWg3fA0490NwK1w0Lbw2rrgbwVgJAqN3bqar7o/VorKkW3uxRyrj9tHnl0uyAOsFlQwDllsRQWWhBgTeTDOOAkCZq8jiQRe4GVCIZkraNDg/B3wFpLatIGdrRVzJ5l6HY1ySK6XgflS3LwS3LwS3LwS3LwS3LwS3LwS3LwS3LwS/LwS/LxJfl4kvy8SX5eCW5eCW5eCW5eCUtcrq2Q2B2whO74iC1A7gRE5ReYhgEV2psPl/YBuAXVqyW5eCW5eCFoqOykC0T4Tn+WACAGrJnvnw1E0GIaEhR1KpLV1nP8ALEwqbmMxcRycEluXgluXgluXgluXglbXK66ZlarB+J3fETUAdwIo2p3oihQ1lTS+ywfZimvwd59IaT7VzqVYj3njOrMrO4QR4f6AQILEYzMnf2h+JzkF1AYvcHc4PjzwTd4zd5EYsYCXY6oNHAnyuX+hhrCoG4Xfft2hCwvmeC8j6NQt6swi1zl0JzXjhrxI0w1/0EZJ1DiF33bdo9/c/wBQS4QG2MzH47R7+5/qaCay8w6u0e/uf6gNwZAxdMjz7R7+5/qMqAME3DXv27R7+5/qG0kqA7hr3bdo9/c/1BLlapiqbcu0e/uf6gwjXHmFe7tCYRu6DuDvPpKVUK9GgDebMJOX+HOOruEG39/6LN5EMXTTv7Q/M5y/GjLTz3W2yY5sxHlhupwZUhi8QkjGyTHhGasKFVKulDWs8HLf+hoUygm4Ze/btDeKGJ4JruPCfJ/3AXYjoF6ue48J8ShLhBGK1/0G2gqhxDXu27MAKg4F7Y/sAB5pJdTxqk76g8VjqoLHa7KhMAsdHnL0gGNJzvInO8ich5TkPKch4E5DwJzvInO8iIag8JzvInO8ic7yJzPInM8ifAECWKtAFrGq0NRokAKBkUa4/n2EEBc5S6JzvInO8iZKpfcS/D5TmeRLNB4EtweU+AJzvInO8iWHB3E5nkQTQP4JzvInO8ic7yJzPInwBPgCJasuBaJLBGkTSBQgKohx7G+r9CW4Cn5OBDXFxgZ0WLXLoLb/ABCOncTU7/o6MdADBUuQg2BbWmoqwO6p4JQbrDvFUS0LGtjQW0VatMRjNjuAmHVYBucczZqpgGU5Ujs0ZmaSixSFAV21vJjRFZDoEQb7UbQNFiXDO1iUsa2ytzionKwDtv1xLLunmqLYdpDW8XGGYVNtRIDbnA85qoGlroUAhAA043YoZpQF0UAwCzRVJvDgIuQ5CACbGOQcxt0pqLkcRarUGej9H7PNsF52QBxBwHNgh1sRx9DD3QDZAbugNXC1GwN4hUnTdMozSULTi4ZcnQ6py11qtbSlVNGyAus1FO9ekIw29yTho6h2q8ROPpZHORdQFZH4DwrNGtijnYUUct4kPYu0xVVNdUIZWGghkMuwXU3UVajmYdy25KCLsGaTJiUrQoCmsRWYsDXZMsn4aTbQGwA1uBhDFsFWvfFfRoriGN/deKKa4jB6LRToiGq00uGsWBiHva6aoNFtKbVEdxF1I0w6V2oRcTE+twTV2RSgts8y9Dsb6r0IAaswBbQEGcZOcZGRHbEFlsMuKjp3EvJQ03Tozqz3hgNQjB5vOK18AygIF2KJUEBGQbSFDgEuoPEoAWFBqQ5QSLG7klLWlhkYGatZPEKprfMvtZGyUcF3pdNd0C6oKiooNUKW85bxZbxfomF1WCmx+3Qgd3yFk6mKw+EbELXS2gUcSkb5xhAtmuBbWirjUSNcEpTY1hd09H6P2ebYPte0iVtWad3EI5dzo0gF1XeWIrUF1tCeqARY5BNCZFoFsuGVDlphTCdLGS4arACDoHRXY5zAqoEK0rHcxw00KUux+RruxBFoqE0HIwOLQsva1gNcNYPDGYVkM0nOGvDDLeLLfrdXArhmGS2gv+4hohgy4l43szn+SwohQFDkV8VzQuKhYLc1EqBx20BybBHHGeZeh2NFhhEl6C631hagI3OyQFiRGuMyMFtROptQWznvNHcTU7/o6RKMZSqrlbLV1dNoLFhhGZAijkc3mOwVMom/DwFDTwlx6Oy4QXbA00zyma+QkUjrGLuuXOI2GjPISmAS0U3WJbYA+AaRpotTJl3o+we1kkKJUTC7LQPziE5FxEbqJu0I1RVU6xhBaFKUATgsBGhVuMwyZ/NdVYAIllbXjmva0yYMAEQDGNZ6P0fs8y/UIV5tkKrWWV+htGVrSKIMxoqF4zinKr3SAOrmUKrK4qM5hw3+RoBlfIqW4NUG3LiVkyxy/Etcua6hUGGu97Wy1ALcKDVxkaVctcxmktHL0Yxq3cxQEJ1RmqVoFGu32j5sNiqmGgHJkzvKVqBoCMjY2h1buanvAhtErWlazQVV3QdeTGwqAUpodScQlMiAVurAKHaeZeh2NX8MxSDYjxIZNagKLLWnFfFgxHVwsGw0zsztHQChgEE/IIVct+HtLfj7S34+0dp7gofqCbUcR/k+B/kt+PtLfj7SnYnFf5Gae4CP6lvw9pb8PaW/H2lvx9ok58B7ToL2nQXtEoBRofZYBlutzunQXtOgvadBe06C9p0F7ToL2nQXtOgvadBe06C9p0F7ToL2nQXtOgvadBe06C9p0F7ToL2nQXtOgvadBe0UlADAG3ZDz/6jj8hApQF6f2UhUJUQapjnrGBw3ILBa6HOIgjmgLorTG+s87+kPCs1AQWbmWJpzYLW9Q4wkdzgsjQa2cpZYcUvZsBc00asy0GpaEB5YTDkmHwby0WrUqerbrrFevMaMCnpKDohEM0AC23FWWZtJrU8gena3z/6iFpym6aR4jLLhA3QNArgbEJG4yAKyQznh5jRLdzXyqeZ/Sat/tViq8BlsIoCpNyoNl0hGmUKMK99PhLjaIihYUCJdiZGH6nkIFBaqrjKqs+Z3wOtoKCsAyMoQuqZBDvVZjuyKjFBp1Ls5xEoRtXVeM8oena1II0mSZrq8G1QDUsdpPUvDF/n6QgK0wVtBuQaWX9CC3TeLm+v0hgkB1oqIK9cPOVbSRgGIqji/wARA5AdCfSERLXV7XFIdU/ylj3D2ygHUO3f9x5T1fc9IoMuw0Dv3wILqF+EnazLbswB+Wbn/nVjzm4C0Wz8D9x8tDRx3AY+88p6vvfbxq57wcTcCapR+V+pu/2/fY85ltmZB/J2ke8aWPKKt0I36cX59Juj4kfAuaQfj5xaaEWwlH4/5HlPV/y0CtxKfxNILxueNJum4gfBqbtuL8+kOUVLoQ140nZpcL7iQyQ96R8NYOMLql82pv440j+CCDC6Vcflh9KOFDyibDmOX/seU9X/AGTYcwww+jHBo84+YG7xJv542h+GLHK6JPO01Iu1K+GsXSq4nZEEpNALYE81k8NZ4LPmDmaLhoeY48oIjVueQYmuv+M8p6v8emkAAo3eQcTQcdDzDHlPDZ8wMxr5qJ4axkoNRKexiOS2ay7tjmxxopqHev1FLHuW/wCc8p6v84kj3KYa0U0DuH7iKw2Sj7tzmdiB8iTmYOTnQmsNw1ZkLdpqxItdf5grROM5mU24bPmsL7pzMCtA4/5hLGkzHm9QMUGau0msNh1PzOZgdoHYWwnthpmmYL1BHd+C0Ld0I+etKKVvMco7jceLoG8QdngUUQ2VDv4/5j+nNUEFm+qEgK0N507l2HXaC6hDWgNccoyVaqiIBwCPHFz5XL/NZdEWwtF1BWaBbVfd31TWuZshMuw1YR6BunUlawRRvylnNDADYPPibdhbiAsKBRC2WlPrhR+jYix1GgqOrrW2Y37g5xDgYBYR1dNY6wiA62Ckq0Lt/wA1b07dClBbvQy8fVwTdqs2dqKqO0rmmNRRu0xxjdg7jgUOCOLnyuX+YzzpoK40vc1i5aEoYfHZbzGoQI0rea3h0CISnDSFDAUDXWPCamC5yst56/8AuUAc1dCfIeyfIeyfIeyfIeyfIeyfIeyfIeyfIeyW4dVK/qdd+0VtqPO36nx/xAkUXjDH0nyHsnyHsnyHsnyHsnyHsnyHsnyHsnyHslQqK0H2MJQDVdCfIeyfIeyfIeyfIeyfIeyfIeyfIeyfIeyEgoaW2vKdWe0VtqPF/ifH/EZIR1pn6nyHsnyHsnyHsnyHsnyHsnyHsnyHsnyHsjhgjomj9l4lA1XSfIeyfIeyfIeyfIeyfIeyfIeyfIeyfIeyAAMOitfGp137TV83lPj/AIlME1oZ+p8h7J8h7J8h7J8h7J8h7J8h7J8h7J8h7JQO8Jo/+n4lD6jsLSlA0ClpgPSCdxGUbAa1a1C8ihFNaFFgZco8I0qxthiaDAphiXTvFlHYVS5FDYNzUJBo3NKwTbC8HEWIwwj3vzxcBzIhFAwmBwGrgPy1pCyiyC6aE4WC6q94AJJIE3ERMOjt9uWPdASiBWtDMDVtBdgtILlgYc1CPNnwtQC9td1OMOaJuWAwpvlgrWMnFXqhTVb4dTmT0j9nq/Q+u58OUqwKhxWDeH+wWXWpoqZ5ERSQFwVjFUbNaLid0sSm3BY0alkW56s4iAsGmVAN5b59qrWHQqUWiIlTOVAiwmC16sZg80VADAbcNQFZlTngGUGyjl2KyZgiVCJQSCimJdWCKKLP4tUhrV7p3fYBAtC1fCAwPRgwtvQwt8C5R01hXIul7Vn8McQAa5SAhq2pGIiMe2lifk5T0fo/Z5l/X1uXjg7uooQ0bBeIEPMrqi9ww84ijnrBF4ZscC0QbymrQPKxa2VqJZHR6wqBeMwNG5aHekHYGltLU0GtZf4iE2hDq3WMzcyrGqzCVYbGUvB5UAlijSIJbeIzQ24UoCiAG7L2LzKNQ6AXgXkyaLa2msR5ZNFEG1SNAaz9RJMt0wLpWriKfEGh4GSolO15xCnwkxzPlwa54EMQUZOW6K7hy4lXiIFUFMjkbHDPAI/9PzJDcSbpY/mCaI60W+sUS3Uz2NCCtRN5iUrEnxlNTVd5QEDrITCCkdQ1bU0bObMNAEG+AVc3KnwLRSqw0AQCDWCFA5iLlCvXhxgxeY8SdqJOWlujOabcRWgpQr3hrCKxg4y7dEU1i6Gnci5cwxw5lLLrqi3+1vk4NlpeTByxIJAVBeGqrQ2BzE4FKoutsjbaWrq1WKqa4CIIdlVHg3ig0i8SZrVehRobqs9D6/Z6v0Ictr0wLrVmJexvltGBvWVMl+UW5Kd0o7kOEHX4tgAEFgKpd5WAAWCN1BSm7VZcTI6UlMmQXjRsEJWhF4vQh3FR3IS0aBGbQApt6VtVRjQGSGjRyUGdTMADpQRgyBCr3ZwbloEwQIGgU2abVo5htALWB3lLR7wGpfzBdG2O1syrfLl+0eN0umVFmA4XlzFKyXWCGgaDQO6bxpXFk0Aptuze73gvgLVc1dv4MGCej9H7PNssBDZLwW4xGp2GgtxfAjuuMl1hfEFAvNRhcglbbnTpGhKA2l0lVkiE4Yu7CsG8ErpcqAqLQnNLF2FpcjpgF8nnAEpiCoGAjQvkBsG8Q9ri9jjlyXdqFwT44zKFTJhx7phC40leDwI52Y8T9QZJ3ZyG1VdYmMAq68cTbnrZgxiYvPtiGdSMcG76lyxBWzIn7iRxAGAA27oqgrLiGJbJFtqsDnjdN4JYqVkoNrRyy4bNJU4valBVy7ts8y9D/wBPzJ9LeMM7JkgBZAZdNLvQmefp0VrS7mmTG8ffs2QAsDdXdFaVAeJfZT4UugyUZYNM8AhFcmxm70cFQcU3FFNK1oLs3gUtbxuCLUgnuAd5RQGmAEhtgGxk6MsNERuaRuoUpo5o1ldNrcwGUqxeuSnf7XDRdhg3MPAag4RjpCyUhicrpRs6LFXNIZYjeUThnOCNCwqlhDRkSlve6VKj+IvcgLLxg4Uz0Pr9nq/QiK0jxGoPQnNWWHKrOVOfJyoTJWmpRet72F4RBmExE1KbBeO6FWFmybNNuDTwgB727AMlK2rb01gS1Y2xAYw2OuzEKpvahGBwa1K4awZ4K9YGowGtAXRl+hDphYoqNdOL5QiN5OzVVuLrdzX9q1UAp3DKsgHEBc3UqI2tRbBpYool5IokrFRgG3KV57SqaoAA9qDoXRbrfKMgFtNxpEoOOWu89H6P2ebYAUUd8U1XjLhRS69mlct7CbcYYbv+UkGFtYtojCVnEg2KN9WLieVGpVqZ4siukyzN/TcYq+RvhL3li9BpOuGGhrOBgNFcthei2DlxcJaS6JKjQYAt5gaxpLRbCqoIFDszjESvbxJjT4JgrY3n7QoAJrDBYDiGcsM5bUQWddotwN5vSo2hLhbKkWgWaLLbiDW/3OQg0KMY45dpgXusXWWNlhfKeZeh/wCnmb6kOM6BOgQC2AeIM6BOgToEqtVThTGRWWjR40iXw4RHqLvGAaB+JgqqdzLNTwToE6BOgToE5FO6Vw+acjwMFFOjoPzGlCoAtV1fceEx2DQB1+xWHRg4lfydAnQIB0B3DOgToE6BEdWYcmJCdxVBKasw1uZgABg0xK4fPOR4GYKqnczoE6BOgToErg8DFNU/E6BDitSpJwUiyeFJKHK4qHqwcCn3+zBMlNhrOgToEA3QL11nQJ0CdAiPUXjH3Ta1VWoKWXvVXK4PAyuHzTkeBnI8E6BOgToE6BOgQBoD8MAogE01m0aljBpdazCq6tVXC2MNmVHD/wBTqzOrM6szqzOrM6szqzOrM6szqzOrM6szqzOrM6szqzOrM6szqzOrM6sxVbVXn9g02YZ1ZnVmdWZ1ZnVmdWZ1ZnVmdWZ1ZnVmdWZ1ZnVmdWZ1ZnVmdWZ1ZnVmdWYttuX7BRsUeJOrM6szqzOrM6szqzOrM6symoYSBzX6PMgIKVRHcSdBRhcUCnVmdWZ1ZnVmdWZ1ZnVmdWe2PwHEigq2/QnVfFfKeaRZplnydwaNzouV8kzUEt0IWNBfbk1QwChuXPmf7l3Rahwcr7/CAgCEQqiaUXUZhVLsve2//eShQoUKFChUutcA5r9J2lUYQFjZyxOgEEibhO3JacHcXiyU1ksVF5Dp6q54iFDRbAxm/JpF3rgY05E8mevbkLJoLg4X9N8pjmV1tVlf1QBsaADfbCiOyoDoSv5pX80r+eV/PK/nlfzSv5pX80r+eV/NK/mlfzSv5pX80r+aV/NK/mlfzSv5p8hK/mlQ6wVwe0/m36pLLRIipbqZpwxdw3igrCgeSdZQL6ogsXSiqg4pesKXYJyN4Fq515mIqLOwWyW2UAciczTVci1W5ELeV4jJC4m0W0sAoq70MPP1wlVK3g0s0igEcxZoCuF21rqRvOLtaKgqOA5dNoQP4m1hpEES60PsY11MionMKwyxbhAdDcJm8jUY1j0gi5XQJeAs1aC3EdYyvyYFAHYF1j8wYFwJVwbbgGp5l6HafzbNedWBvXeV7cKre4FlLAhppVM84OgrTIHOpWabHLsuj8RLbdbEVriX4bK5QGtnKMk9lMFrtL1qJyUp3mJAZYr4TUBRAFweEspzqupq42hYW2CIpYg1Fq1iqqlXdb+xKZA2idKSUcOpmQ90FcVqhHOHOKARUEq61zcTp1sl23zxnmXodp/Nv1Fh1iq2LMOatxNofTQ5lnBGwzqUkZcIBSgA32GW7l7GrasQWyhQt85c2UXUDUiYIve6iphsXRylgNgMXnS5fitKgXqCKO6JfAqODYUCLG8AZGg3cw48ZkUpcLCuTWJVE2gSo5VNhRRx+3fyo0BBosWrku3AhxqJa9GDdYZYKy6THRcGRZS12Q1wZLSszDJTMWQQrTDLkgiBVAAMAMvOebeh2nzGobE2nM+Kcz4pzPinM+Kcz4pzPinM+KczHM+Kcz4pzPinM+Kcz4pzPinM+Kcz4pzPinM+Kcz4pzPi+hDQBNK9Xn/+mv/Z",
+         "w": 1000,
+         "h": 661
+        },
+        {
+         "type": "p",
+         "text": "UniFi topology view (November 2026)."
+        },
+        {
+         "type": "sub",
+         "text": "Point-to-Point Bridge"
+        },
+        {
+         "type": "p",
+         "text": "PTP-Golfshop-CartBarn: a UniFi wireless point-to-point bridge pair linking the Golfshop to the Cart Barn. Check link quality in the UniFi console if the Cart Barn loses connectivity."
+        },
+        {
+         "type": "sub",
+         "text": "Wi-Fi"
+        },
+        {
+         "type": "p",
+         "text": "UniFi access points, managed from the UDM Pro."
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "SSID",
+           "Passphrase",
+           "Domain Access"
+          ],
+          [
+           "Private",
+           "highlands1929!",
+           "Yes"
+          ],
+          [
+           "Highlands_Wifi",
+           "highlands1929",
+           "No"
+          ],
+          [
+           "Highlands_Guest",
+           "highlands1234",
+           "No"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "VLANs"
+        },
+        {
+         "type": "p",
+         "text": "Found in UniFi network settings."
+        },
+        {
+         "type": "sub",
+         "text": "ISP / Internet"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Provider",
+           "Account #",
+           "Contact #",
+           "Type",
+           "Static IP"
+          ],
+          [
+           "Shaw (Clubhouse)",
+           "030-0162-4109 / PIN 624109",
+           "1-877-742-9249",
+           "Static",
+           "184.70.93.122 (gateway 184.70.93.121, /30)"
+          ],
+          [
+           "Telus (Maintenance Building)",
+           "Confirm with Manager",
+           "—",
+           "—",
+           "—"
+          ]
+         ]
+        },
+        {
+         "type": "list",
+         "items": [
+          "Shaw Hitron modem is in the basement mechanical room. Shaw does not have a fiber connection to the clubhouse.",
+          "A fiber point-to-point link connects the Clubhouse to the Proshop.",
+          "The Maintenance Building is on Telus with no domain connection. Laptops there are on Wi-Fi; the irrigation computer is hardwired."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Public Website / DNS Domain"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Domain",
+           "DNS Provider",
+           "Name Servers",
+           "Notes"
+          ],
+          [
+           "highlandsgolfclub.com (primary)",
+           "Webnames",
+           "ns1.webnames.ca / ns2.webnames.ca",
+           "Website hosted at 69.20.116.136"
+          ],
+          [
+           "highlandscurbside.com",
+           "Webnames",
+           "—",
+           "Secondary domain"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Webnames login: Confirm with Manager."
+        },
+        {
+         "type": "sub",
+         "text": "Other Devices"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Device",
+           "IP",
+           "Username",
+           "Password",
+           "Location"
+          ],
+          [
+           "Synology DS218 NAS (HGC-EDM-NAS1, S/N 17B0QEN425604)",
+           "https://192.168.0.210:5001",
+           "admin",
+           "0p0&A0N6x#AUAnjb9y (alt on file: RWLexE%a2s&AcU+U)",
+           "Blue Room Storage Room"
+          ],
+          [
+           "APC Smart-UPS 1500 SMT1500RM2UNC (HGC-EDM-UPS1, S/N AS2038343187)",
+           "https://192.168.0.230",
+           "apc",
+           "~~53?ROSE?other?51~~",
+           "Blue Room Storage Room"
+          ],
+          [
+           "Eagle Eye camera system (Guarding Vision)",
+           "192.168.0.89:19050",
+           "admin",
+           "Eagle#2010#",
+           "—"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "UPS authentication phrase: CAT-dog-MOUSE21"
+        },
+        {
+         "type": "sub",
+         "text": "Phone System"
+        },
+        {
+         "type": "p",
+         "text": "Telus Business Connect"
+        },
+        {
+         "type": "sub",
+         "text": "Cameras"
+        },
+        {
+         "type": "p",
+         "text": "Eagle Eye Security"
+        },
+        {
+         "type": "sub",
+         "text": "Cable / TV"
+        },
+        {
+         "type": "p",
+         "text": "Shaw"
+        },
+        {
+         "type": "sub",
+         "text": "Server Room Locations"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Server Room (Blue Room Storage Room) — HGC-UDMPro, SW01-ServerRoom, HGC-VHOST2022 (DL380), Synology NAS, APC UPS.",
+          "Chef's Office — SW02-ChefOffice.",
+          "Proshop — SW03-HeadProOffice (Head Pro's Office), SW04-GolfStorage (Golf Storage).",
+          "Snack Shack — SW05-SnackShack.",
+          "Golfshop / Cart Barn — PTP-Golfshop-CartBarn bridge pair."
+         ]
+        }
+       ]
+      },
+      {
+       "tab": "VPN",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "Server Info"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server Address",
+           "Type",
+           "Pre-Shared Key",
+           "Authentication"
+          ],
+          [
+           "184.70.93.122",
+           "L2TP/IPsec (UniFi UDM Pro)",
+           "Club2323",
+           "RADIUS on HGC-PDC2022 with Duo MFA"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "This VPN is required when connecting to the terminal server (HLN-APP2019) or an office PC from off-site."
+        },
+        {
+         "type": "sub",
+         "text": "Highlands L2TP VPN Setup (Windows built-in client)"
+        },
+        {
+         "type": "sub",
+         "text": "DUO MFA (one-time setup per user)"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Ensure the user is a member of the \"DUO Security\" and \"DuoSSLVPN\" security groups in Active Directory (direct membership only — no nested groups). Adding new users to Duo has an additional cost to the club — make sure this is authorized by Landon."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Log in to the Duo Admin Dashboard (https://admin-1eb72afd.duosecurity.com/login). If you don't have credentials, get Kostya or Dan to do the next steps."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Under the Users tab, click \"Directory Sync\" to import or update the user."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Select the user, scroll down, and add their cell number so they can receive the Duo Mobile activation text."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Back on the Users page, click the link to send the Duo activation link to the user's cell."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "Have the user install Duo Mobile from Google Play or the App Store."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once installed, the user clicks the link in the text message to open the app and complete setup."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "The user follows the guided steps (they must know their domain account credentials). Once done, they can receive Duo push notifications when connecting to the VPN."
+        },
+        {
+         "type": "sub",
+         "text": "On the PC"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Go to Settings → Network & Internet → VPN → Add VPN."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Fill in the connection using the table below, then click Save."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Click Connect and enter the user's domain username and password."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Approve the Duo push on the user's phone. Approve it promptly — the connection times out if the push isn't accepted."
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Field",
+           "Value"
+          ],
+          [
+           "VPN provider",
+           "Windows (built-in)"
+          ],
+          [
+           "Connection name",
+           "Highlands VPN"
+          ],
+          [
+           "Server name or address",
+           "184.70.93.122"
+          ],
+          [
+           "VPN type",
+           "L2TP/IPsec with pre-shared key"
+          ],
+          [
+           "Pre-shared key",
+           "Club2323"
+          ],
+          [
+           "Type of sign-in info",
+           "User name and password"
+          ],
+          [
+           "User name",
+           "the user's domain username"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Troubleshooting"
+        },
+        {
+         "type": "list",
+         "items": [
+          "No Duo push / authentication fails: confirm the user is directly in the \"DUO Security\" and \"DuoSSLVPN\" AD groups, that Duo Mobile is activated, and that RADIUS/Duo authentication is running on HGC-PDC2022.",
+          "Connects but stalls or times out: make sure the user approved the Duo push in time, then retry.",
+          "VPN setup fails on the PC: uninstall the WAN Miniports in Device Manager, reboot the device, and retry."
+         ]
+        }
+       ]
+      },
+      {
+       "tab": "RDP",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "RDP (Remote Desktop)"
+        },
+        {
+         "type": "sub",
+         "text": "Terminal Server"
+        },
+        {
+         "type": "p",
+         "text": "Highlands has a terminal server, HLN-APP2019 (192.168.0.61). Staff working remotely connect to the VPN first, then RDP to HLN-APP2019 with their domain account."
+        },
+        {
+         "type": "sub",
+         "text": "Before You Start — Enable RDP on an Office PC"
+        },
+        {
+         "type": "p",
+         "text": "For users who connect to their own office PC instead of the terminal server: while logged into the CSupport account on the office device, open Remote Desktop settings and enable RDP access. Add the user's account to the list of users allowed to remotely access the PC (check the relevant security group as well)."
+        },
+        {
+         "type": "p",
+         "text": "To create a saved shortcut, open Remote Desktop Connection, enter the device's IP address (from cmd → ipconfig), and save the .rdp shortcut to the desktop."
+        },
+        {
+         "type": "sub",
+         "text": "RDP Setup Checklist"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The terminal server name (HLN-APP2019) or the user's office computer name / IP address.",
+          "VPN access — required for remote (off-site) connections. See VPN.docx for Highlands' L2TP/Duo setup.",
+          "Remote Desktop access is enabled on the target computer, and the user is allowed to sign in remotely (check security groups).",
+          "Sleep/hibernate is disabled on the office computer so it stays reachable.",
+          "The user's domain username and password."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Making the Connection"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Confirm the user is connected to the Highlands VPN (for off-site connections)."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Verify the target computer is online by pinging its name or IP address."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Open Remote Desktop Connection on the user's home computer (Windows key + R, type mstsc, press Enter)."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Enter HLN-APP2019 (or 192.168.0.61), or the office computer name."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Enter the user's domain username (HGC\\username) and password when prompted."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "Accept the security warning to continue connecting."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once connected, verify the user can reach their network drives, Jonas / applications, and any other required resources."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "To save a shortcut for next time: open RDC, enter the server name and username, click Show Options, choose Save As, and save the .rdp file to the desktop — double-click it later to reconnect automatically."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

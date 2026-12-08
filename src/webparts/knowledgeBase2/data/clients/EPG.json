@@ -1,0 +1,1251 @@
+{
+ "name": "Edmonton Petroleum G&CC",
+ "children": [
+  {
+   "type": "folder",
+   "name": "Applications",
+   "children": [
+    {
+     "type": "file",
+     "name": "EPG Applications",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Jonas"
+      },
+      {
+       "type": "p",
+       "text": "Edmonton Petroleum Golf & Country Club uses Jonas throughout the club, including the office, kitchen, restaurant, and other operational areas."
+      },
+      {
+       "type": "sub",
+       "text": "Common Issues"
+      },
+      {
+       "type": "p",
+       "text": "Jonas does not launch: Check that the J: drive (\\\\DC-01\\Jonas) is connected and accessible."
+      },
+      {
+       "type": "sub",
+       "text": "Telephony"
+      },
+      {
+       "type": "p",
+       "text": "Any phone-related questions or issues should be forwarded to Artem."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "General",
+   "children": [
+    {
+     "type": "folder",
+     "name": "Guides",
+     "children": [
+      {
+       "type": "files",
+       "tabs": [
+        {
+         "tab": "Information",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Edmonton Petroleum Golf & Country Club is located at"
+          },
+          {
+           "type": "sub",
+           "text": "51320 Range Road 260"
+          },
+          {
+           "type": "sub",
+           "text": "Spruce Grove, AB"
+          },
+          {
+           "type": "sub",
+           "text": "T7Y 1B1"
+          },
+          {
+           "type": "sub",
+           "text": "Hours of Operation"
+          },
+          {
+           "type": "p",
+           "text": "Monday – Sunday: 6:00 a.m. – 11:00 p.m."
+          },
+          {
+           "type": "sub",
+           "text": "Reception"
+          },
+          {
+           "type": "p",
+           "text": "Phone: 780-470-0700"
+          },
+          {
+           "type": "sub",
+           "text": "Contacts"
+          },
+          {
+           "type": "sub",
+           "text": "Anita Penner (Financial Controller)"
+          },
+          {
+           "type": "p",
+           "text": "Main: 780-470-0700\nCell: 780-278-3779"
+          },
+          {
+           "type": "sub",
+           "text": "Jennifer Cox (General Manager)"
+          },
+          {
+           "type": "p",
+           "text": "Main: 780-470-0700 ext. 113\nDirect: 587-713-4089\nCell: 403-608-1775"
+          },
+          {
+           "type": "sub",
+           "text": "Kayla Cox (F&B Manager)"
+          },
+          {
+           "type": "p",
+           "text": "Main: 780-470-0700\nCell: 780-222-8926"
+          },
+          {
+           "type": "p",
+           "text": "For any on-site visits or if Anita needs to be contacted by phone, call Reception at 780-470-0700 and ask to be transferred to Anita."
+          },
+          {
+           "type": "sub",
+           "text": "Escalation Contacts"
+          },
+          {
+           "type": "p",
+           "text": "General ticket escalation: Dan LeClerc / Kanstantsin Famin"
+          },
+          {
+           "type": "p",
+           "text": "Hardware procurement (cameras, equipment, switches, etc.): Yuri Chervinsky"
+          },
+          {
+           "type": "p",
+           "text": "Advanced network functions: Konstantin Kopylov (K2)"
+          },
+          {
+           "type": "p",
+           "text": "Phone systems: Any phone-related questions or issues should be forwarded to Artem."
+          },
+          {
+           "type": "p",
+           "text": "Servers: Stanislav Alekseichyk"
+          }
+         ]
+        },
+        {
+         "tab": "Network Drives",
+         "blocks": [
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Network Drive",
+             "Group",
+             "Path"
+            ],
+            [
+             "Shared Data (S:)",
+             "Edmonton Shared Data or Domain Admins",
+             "\\\\dc-01\\dfs\\Shared"
+            ],
+            [
+             "Users Private Data (U:)",
+             "All users within the GPO scope",
+             "\\\\epgcc.local\\dfs\\Private\\%username%"
+            ],
+            [
+             "Jonas Data (J:)",
+             "Edmonton Users or Domain Admins",
+             "\\\\dc-01\\Jonas"
+            ],
+            [
+             "Maintenance Share (X:)",
+             "Edmonton Maintenance Shared",
+             "\\\\pc-03215\\Maintenance Share"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "How to Map Drives to a User’s PC"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "For S:, J:, or X:, add the user to the relevant AD group based on the request."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "S:, U:, J:, and X: are mapped automatically through the Drive Maps Group Policy, subject to the group requirements above."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If a drive does not automatically appear, run gpupdate /force, then sign out and sign back in."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If necessary, map the drive manually using the path listed above. For U:, replace %username% with the user’s AD username."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Make sure “Reconnect at sign-in” is enabled."
+          }
+         ]
+        },
+        {
+         "tab": "New User setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Onboarding Process – Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Have the hiring manager/original ticket creator fill in the New User Request Form."
+          },
+          {
+           "type": "p",
+           "text": "Make sure the form includes as much detail as possible, including third-party applications, distribution lists, security groups, and shared folders."
+          },
+          {
+           "type": "p",
+           "text": "EPG uses separate Active Directory and Microsoft 365 accounts. There is no AD synchronization with Microsoft 365. Create accounts and reset passwords separately in each system."
+          },
+          {
+           "type": "p",
+           "text": "Create the new user in the appropriate user OU under Edmonton Clubhouse or Edmonton Maintenance, following the placement of existing users in the same department."
+          },
+          {
+           "type": "p",
+           "text": "Existing named AD accounts use First initial + Last name, for example:"
+          },
+          {
+           "type": "p",
+           "text": "Jennifer Cox → EPGCC\\jcox"
+          },
+          {
+           "type": "p",
+           "text": "Confirm the required Microsoft 365 email address with the ticket creator."
+          },
+          {
+           "type": "p",
+           "text": "If applicable, use a departing user as a template after confirming with the ticket creator. Review copied group memberships. Add the user’s job title in “Description” if other users have their job titles listed."
+          },
+          {
+           "type": "p",
+           "text": "Add the new user to the relevant shared-folder access and security groups based on the New User Request Form."
+          },
+          {
+           "type": "p",
+           "text": "Drive access groups include:"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Network Drive",
+             "AD Group"
+            ],
+            [
+             "Shared Data (S:)",
+             "Edmonton Shared Data"
+            ],
+            [
+             "Jonas Data (J:)",
+             "Edmonton Users"
+            ],
+            [
+             "Maintenance Share (X:)",
+             "Edmonton Maintenance Shared"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "S:, U:, J:, and X: are mapped through the Drive Maps Group Policy. S:, J:, and X: have group-based targeting; U: has no item-level group restriction."
+          },
+          {
+           "type": "sub",
+           "text": "No AD synchronization script is required. Create the Microsoft 365 account separately."
+          },
+          {
+           "type": "p",
+           "text": "Use the Club Support Secret Sharing system when sending passwords:"
+          },
+          {
+           "type": "p",
+           "text": "https://csms.clubsupportinc.com/secrets"
+          },
+          {
+           "type": "sub",
+           "text": "Onboarding Process – Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "Log in to Microsoft 365 with csupport@petroleumgolf.ca."
+          },
+          {
+           "type": "p",
+           "text": "Create the new user with the approved @petroleumgolf.ca email address. Under Licenses, assign the available license requested in the New User Request Form."
+          },
+          {
+           "type": "p",
+           "text": "If an additional license is required, email Licenses@clubsupportinc.com using the following format:"
+          },
+          {
+           "type": "p",
+           "text": "Subject: Add (1/2/etc.) license to Edmonton Petroleum Golf & Country Club"
+          },
+          {
+           "type": "sub",
+           "text": "Body"
+          },
+          {
+           "type": "p",
+           "text": "License is for:"
+          },
+          {
+           "type": "p",
+           "text": "User Requesting License (username@petroleumgolf.ca)"
+          },
+          {
+           "type": "p",
+           "text": "Exchange Online / Business Standard\nMonthly / Yearly Commit"
+          },
+          {
+           "type": "p",
+           "text": "Requested by:"
+          },
+          {
+           "type": "p",
+           "text": "Manager/Controller — Ticket No."
+          },
+          {
+           "type": "p",
+           "text": "Depending on the request, assign mailbox delegation, distribution lists, and other Microsoft 365 group memberships."
+          },
+          {
+           "type": "p",
+           "text": "For shared mailbox access, select the appropriate mailbox in Exchange and add the new user under Read and Manage (Full Access). Grant Send As or Send on Behalf if requested."
+          },
+          {
+           "type": "p",
+           "text": "Verify that the shared mailbox appears in Outlook. If it does not appear automatically, add it manually using the shared-mailbox option available in the user’s Outlook version."
+          }
+         ]
+        },
+        {
+         "tab": "User disable",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Offboarding Process – Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Club Support Policy dictates that accounts are rarely, if ever, deleted once created. Permissions and security group memberships in AD are generally left intact."
+          },
+          {
+           "type": "p",
+           "text": "Reset the password to ensure the user cannot sign in with their previous credentials. Afterwards, right-click the user and select Disable Account if requested."
+          },
+          {
+           "type": "p",
+           "text": "EPG does not synchronize AD with Microsoft 365. No DeltaSync script is required. Complete account changes separately in both systems."
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process – Microsoft 365"
+          },
+          {
+           "type": "sub",
+           "text": "Review the ticket to confirm what needs to be removed and what must be retained."
+          },
+          {
+           "type": "p",
+           "text": "Log in to the Microsoft 365 portal with csupport@petroleumgolf.ca and locate the departing user. Select Block sign-in and Sign out of all sessions to block access and revoke sessions."
+          },
+          {
+           "type": "p",
+           "text": "In Exchange, convert the user’s mailbox into a shared mailbox if it needs to be retained. Complete the conversion before removing the license, and verify that the mailbox’s size and features permit license removal."
+          },
+          {
+           "type": "p",
+           "text": "If requested by the ticket creator, configure Read and Manage (Full Access), Send As, Send on Behalf, or email forwarding in Exchange."
+          },
+          {
+           "type": "p",
+           "text": "Under Licenses, remove the assigned Microsoft 365 license as requested once mailbox retention requirements have been addressed."
+          },
+          {
+           "type": "p",
+           "text": "If the license is not immediately being reassigned and the subscription quantity should be reduced, email Licenses@clubsupportinc.com:"
+          },
+          {
+           "type": "sub",
+           "text": "Subject: Remove (1/2/etc.) license in Edmonton Petroleum Golf & Country Club"
+          },
+          {
+           "type": "sub",
+           "text": "Body"
+          },
+          {
+           "type": "sub",
+           "text": "License is for"
+          },
+          {
+           "type": "sub",
+           "text": "Departing User (username@petroleumgolf.ca)"
+          },
+          {
+           "type": "p",
+           "text": "Exchange Online / Business Standard\nMonthly / Yearly Commit"
+          }
+         ]
+        },
+        {
+         "tab": "Workstation setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "New PC / Laptop Setup Guide – Edmonton Petroleum Golf & Country Club"
+          },
+          {
+           "type": "sub",
+           "text": "STEP 1 – GATHER IMPORTANT INFORMATION"
+          },
+          {
+           "type": "p",
+           "text": "Before replacing the old PC/laptop, collect the following information:"
+          },
+          {
+           "type": "sub",
+           "text": "Required Information"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Confirm whether the user uses VPN, Remote Desktop, OneDrive, or any non-standard applications.",
+            "Record installed printers and any required printing preferences.",
+            "Record the existing PC name and user login. Run hostname and whoami in CMD.",
+            "Record required shared folders, mapped drives, and application shortcuts.",
+            "Arrange for the user to sign in and complete MFA during setup."
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Backup Important User Data"
+          },
+          {
+           "type": "p",
+           "text": "Check Desktop, Documents, Downloads, and other locations where the user stores files. Verify that any OneDrive synchronization or folder redirection has completed before assuming the data is backed up."
+          },
+          {
+           "type": "p",
+           "text": "Back up browser bookmarks and transfer saved passwords using an approved secure method. Remove temporary password exports after the transfer."
+          },
+          {
+           "type": "sub",
+           "text": "Check Folder Redirection / Offline Files"
+          },
+          {
+           "type": "p",
+           "text": "Check whether Desktop and Documents are redirected and whether Offline Files is enabled. Confirm that pending changes have synchronized before retiring the old device."
+          },
+          {
+           "type": "p",
+           "text": "EPG’s existing documentation lists redirected user folders under:"
+          },
+          {
+           "type": "p",
+           "text": "\\\\DC-01\\Private$\\username"
+          },
+          {
+           "type": "sub",
+           "text": "After Information Is Collected"
+          },
+          {
+           "type": "p",
+           "text": "Keep the old device available until the replacement has been tested and the user’s data verified. If reusing its computer name, power off the old device before bringing the replacement onto the domain."
+          },
+          {
+           "type": "p",
+           "text": "After successful migration, remove or repurpose the old device and update its AD computer account and inventory records according to Club Support procedures."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 2 – ADD PC TO THE DOMAIN"
+          },
+          {
+           "type": "sub",
+           "text": "Administrative Access"
+          },
+          {
+           "type": "p",
+           "text": "EPG’s domain controller is DC-01 (10.0.0.10). Use your authorized CSI administrative account when administrative access is required. Contact your supervisor if additional credentials are needed."
+          },
+          {
+           "type": "sub",
+           "text": "Renaming the PC and Joining the Domain"
+          },
+          {
+           "type": "p",
+           "text": "Join the new computer to:"
+          },
+          {
+           "type": "sub",
+           "text": "epgcc.local"
+          },
+          {
+           "type": "p",
+           "text": "Use the EPG- prefix. Existing names include:"
+          },
+          {
+           "type": "list",
+           "items": [
+            "EPG-BBAK-0523",
+            "EPG-APEN-1223",
+            "EPG-JCOX-0224",
+            "EPG-CHEF-0323"
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Confirm the approved device name before joining. The supplied inventory uses a mixture of role-based and other names."
+          },
+          {
+           "type": "p",
+           "text": "Open System Properties → Computer Name → Change, enter the approved computer name and domain, and provide authorized domain credentials when prompted. Restart the computer."
+          },
+          {
+           "type": "p",
+           "text": "Verify that the computer account is placed in the appropriate OU for its department, following the placement of existing computers."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 3 – ADD PRINTERS"
+          },
+          {
+           "type": "sub",
+           "text": "Method 1 – From Server"
+          },
+          {
+           "type": "p",
+           "text": "Browse to:"
+          },
+          {
+           "type": "sub",
+           "text": "\\\\DC-01"
+          },
+          {
+           "type": "p",
+           "text": "Install the required shared printers that are available."
+          },
+          {
+           "type": "p",
+           "text": "The existing EPG printer inventory lists:"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Printer",
+             "IP"
+            ],
+            [
+             "Kitchen – Cook Side / Epson TM-U220B",
+             "10.0.1.100"
+            ],
+            [
+             "Kitchen – Server Side / Epson TM-U220B",
+             "10.0.0.26"
+            ],
+            [
+             "Bar (New) / Epson",
+             "10.0.1.101"
+            ],
+            [
+             "Concessions / Epson TM-T88VI",
+             "10.0.0.27"
+            ],
+            [
+             "Admin Office / Konica Minolta bizhub C454e",
+             "10.0.0.45"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Method 2 – Direct Network or USB Installation"
+          },
+          {
+           "type": "p",
+           "text": "Install any required printers that are not available through the server using Windows printer settings and the appropriate manufacturer driver."
+          },
+          {
+           "type": "p",
+           "text": "Confirm the Pro Shop HP LaserJet 400 Color printer’s current IP before installation."
+          },
+          {
+           "type": "p",
+           "text": "Refer to the EPG printer document for local USB printers and other details. Print a test page and verify the user’s default printer."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 4 – REMOTE DESKTOP / WORK FROM HOME"
+          },
+          {
+           "type": "sub",
+           "text": "Remote Desktop"
+          },
+          {
+           "type": "p",
+           "text": "If remote access is requested, enable Remote Desktop on the office workstation and grant access to the authorized user."
+          },
+          {
+           "type": "p",
+           "text": "Create an RDP shortcut on the device used for remote access, targeting the office workstation’s hostname or approved internal IP address."
+          },
+          {
+           "type": "sub",
+           "text": "VPN Setup"
+          },
+          {
+           "type": "p",
+           "text": "EPG’s UniFi configuration lists L2TP Server, using external RADIUS DC-01."
+          },
+          {
+           "type": "p",
+           "text": "Server address: 162.245.211.73"
+          },
+          {
+           "type": "p",
+           "text": "VPN subnet: 192.168.30.0/28"
+          },
+          {
+           "type": "p",
+           "text": "DNS: 10.0.0.10"
+          },
+          {
+           "type": "p",
+           "text": "Refer to the EPG VPN Setup guide for the complete client configuration."
+          },
+          {
+           "type": "p",
+           "text": "Test remote access by:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Connecting the remote laptop to a mobile hotspot."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Connecting to the approved EPG VPN."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Opening the RDP connection and signing in with the user’s AD account."
+          },
+          {
+           "type": "p",
+           "text": "If the connection fails, record the error and troubleshoot the VPN configuration before changing network drivers."
+          },
+          {
+           "type": "sub",
+           "text": "STEP 5 – USER ACCOUNT CONFIGURATION"
+          },
+          {
+           "type": "sub",
+           "text": "Domain Sign-In and Network Drives"
+          },
+          {
+           "type": "p",
+           "text": "Sign in with the user’s EPG domain account, for example:"
+          },
+          {
+           "type": "sub",
+           "text": "EPGCC\\jcox"
+          },
+          {
+           "type": "p",
+           "text": "Verify that the required drives connect through the Drive Maps Group Policy:"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Network Drive",
+             "Path",
+             "Group Targeting"
+            ],
+            [
+             "Shared Data (S:)",
+             "\\\\dc-01\\dfs\\Shared",
+             "Edmonton Shared Data or Domain Admins"
+            ],
+            [
+             "Users Private Data (U:)",
+             "\\\\epgcc.local\\dfs\\Private\\%username%",
+             "No item-level group restriction"
+            ],
+            [
+             "Jonas (J:)",
+             "\\\\dc-01\\Jonas",
+             "Edmonton Users or Domain Admins"
+            ],
+            [
+             "Maintenance Share (X:)",
+             "\\\\pc-03215\\Maintenance Share",
+             "Edmonton Maintenance Shared"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Test access to the required folders. If the drives do not appear, run gpupdate /force, then sign out and sign back in."
+          },
+          {
+           "type": "sub",
+           "text": "Taskbar Cleanup"
+          },
+          {
+           "type": "p",
+           "text": "Adjust taskbar preferences according to Club Support standards and the user’s requirements. Remove unnecessary shortcuts and pin required applications such as Chrome, Adobe Reader, Word, and Outlook."
+          },
+          {
+           "type": "sub",
+           "text": "Set Default Applications"
+          },
+          {
+           "type": "p",
+           "text": "Configure the required default browser, PDF reader, email client, and Office applications."
+          },
+          {
+           "type": "sub",
+           "text": "Install Additional Applications"
+          },
+          {
+           "type": "p",
+           "text": "Install Jonas and any other applications requested for the user’s role. Verify access to J: before testing Jonas."
+          },
+          {
+           "type": "p",
+           "text": "For POS replacements, confirm the workstation’s Jonas configuration, including its assigned Jonas ID and receipt/order printers."
+          },
+          {
+           "type": "p",
+           "text": "Install camera-viewing software only if requested, using the approved application and access details."
+          },
+          {
+           "type": "sub",
+           "text": "Microsoft 365 Sign-In"
+          },
+          {
+           "type": "p",
+           "text": "Have the user sign in to Microsoft 365 and complete MFA if required."
+          },
+          {
+           "type": "p",
+           "text": "EPG Active Directory and Microsoft 365 accounts are separate and are not synchronized. The Windows domain credentials may differ from the user’s Microsoft 365 credentials."
+          },
+          {
+           "type": "p",
+           "text": "Verify Office activation, Outlook, shared mailboxes, and OneDrive as applicable."
+          },
+          {
+           "type": "sub",
+           "text": "Final Data Restore"
+          },
+          {
+           "type": "p",
+           "text": "Restore backed-up files and browser bookmarks. Transfer saved passwords securely, verify the restored data, and remove temporary exports."
+          },
+          {
+           "type": "sub",
+           "text": "Install Security and Support Software"
+          },
+          {
+           "type": "p",
+           "text": "Install SentinelOne using the approved package supplied by K2."
+          },
+          {
+           "type": "p",
+           "text": "Install TeamViewer using the approved Club Support installer and configure remote access according to current Club Support standards. Share any required credentials through:"
+          },
+          {
+           "type": "p",
+           "text": "https://csms.clubsupportinc.com/secrets"
+          },
+          {
+           "type": "p",
+           "text": "Verify that the device appears in the required support and security management consoles."
+          },
+          {
+           "type": "sub",
+           "text": "Remove Unnecessary Software"
+          },
+          {
+           "type": "p",
+           "text": "Uninstall unnecessary preinstalled applications using an authorized administrator account. Keep UAC enabled."
+          },
+          {
+           "type": "sub",
+           "text": "Final Verification"
+          },
+          {
+           "type": "p",
+           "text": "Confirm that Windows updates, security software, user sign-in, network drives, printers, Jonas, Microsoft 365, and any requested remote access work correctly. Update the device inventory with the new computer name, assigned user, model, and serial number."
+          }
+         ]
+        },
+        {
+         "tab": "Proper Server Shutdown and Startup Procedure",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Consult with Yurii/Stan and any managers before doing any server shutdowns and startups. They are in charge of the regularly scheduled server reboots for most of the clubs. If they are unavailable, contact Kosta as we do not reboot servers without prior consent. If a shutdown is required, here is a general guideline to maintain connectivity:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Notify users and departments of the downtime and provide an accurate timeframe on when services can be fully up and running again."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Schedule the downtime after hours (Usually 10:00 PM to 4:00 AM local time) to prevent any issues in the future."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Shutdown and/or restart the servers as required and log everything that occurs."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "name": "Printers",
+     "blocks": [
+      {
+       "type": "table",
+       "rows": [
+        [
+         "IP",
+         "Username",
+         "Password",
+         "Location",
+         "Type",
+         "Printer Name"
+        ],
+        [
+         "10.0.1.100",
+         "—",
+         "—",
+         "Kitchen – Cook Side",
+         "Network",
+         "Epson TM-U220B"
+        ],
+        [
+         "10.0.0.26",
+         "—",
+         "—",
+         "Kitchen – Server Side",
+         "Network",
+         "Epson TM-U220B"
+        ],
+        [
+         "10.0.1.101",
+         "—",
+         "—",
+         "Behind Bar",
+         "Network",
+         "Bar (New) – Epson"
+        ],
+        [
+         "10.0.0.27",
+         "—",
+         "—",
+         "Concessions Hut",
+         "Network",
+         "Epson TM-T88VI"
+        ],
+        [
+         "10.0.0.45",
+         "—",
+         "—",
+         "Admin Office",
+         "Network",
+         "Konica Minolta bizhub C454e"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Pro Shop Office",
+         "Network",
+         "HP LaserJet 400 Color (M451MW)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Bar 1 POS / EPG-POSB1-0223",
+         "USB",
+         "Epson TM-T88VI (M338A)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Bar 2 POS / PC-03521",
+         "USB",
+         "Epson TM-T88V (M244A)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Dining Room POS / EPG-POSD1-0323",
+         "USB",
+         "Epson TM-T88VI (M338A)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Pro Shop Left POS / EPG-POSP1-0323",
+         "USB",
+         "Epson TM-T88V (M244A)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Pro Shop Right POS / EPG-POSP2-0223",
+         "USB",
+         "Epson TM-T88V (M244A)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Maintenance Manager / EPG-KBLA-0323",
+         "USB",
+         "Brother MFC-L8810cdw (as recorded)"
+        ],
+        [
+         "—",
+         "—",
+         "—",
+         "Concessions POS / EPG-SNACK-0823",
+         "USB",
+         "Epson TM-T88VI (M338A)"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "Network",
+   "children": [
+    {
+     "type": "files",
+     "tabs": [
+      {
+       "tab": "Overview",
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Edmonton Petroleum Golf & Country Club appears in UniFi under “EPG-UDMPro”. Here, network information can be viewed, including APs, switches, and connected devices. To access UniFi, ask your manager for the credentials."
+        },
+        {
+         "type": "p",
+         "text": "EPG UniFi – EPG-UDMPro"
+        },
+        {
+         "type": "p",
+         "text": "Artem – Responsible for phone-related questions and issues."
+        },
+        {
+         "type": "p",
+         "text": "Yuri – Responsible for tech/equipment acquisition and camera installations."
+        },
+        {
+         "type": "p",
+         "text": "Konstantin (K2) – Responsible for most higher-level network functions."
+        },
+        {
+         "type": "p",
+         "text": "Gateway IP: 10.0.0.1"
+        },
+        {
+         "type": "p",
+         "text": "Provider: Bell Clearwave (162.245.211.73) – UDM Pro, WAN1"
+        },
+        {
+         "type": "p",
+         "text": "Domain Name: petroleumgolf.ca / epgcc.local"
+        },
+        {
+         "type": "sub",
+         "text": "Domain Servers"
+        },
+        {
+         "type": "list",
+         "items": [
+          "DC-01 (10.0.0.10) – Windows Server 2019 Standard. Also hosts file shares and Jonas."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Other Servers"
+        },
+        {
+         "type": "list",
+         "items": [
+          "SQL Server: SQL-01 (10.0.0.11) – Windows Server 2019 Standard.",
+          "Virtualization Host: EPG-VHOST2025 (10.0.0.2) – Windows Server 2025 Standard; WORKGROUP."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "VPN Server"
+        },
+        {
+         "type": "p",
+         "text": "Name: L2TP Server"
+        },
+        {
+         "type": "p",
+         "text": "Type: L2TP"
+        },
+        {
+         "type": "p",
+         "text": "Subnet: 192.168.30.0/28"
+        },
+        {
+         "type": "p",
+         "text": "Server Address: 162.245.211.73"
+        },
+        {
+         "type": "p",
+         "text": "RADIUS: DC-01 (10.0.0.10:1812)"
+        },
+        {
+         "type": "p",
+         "text": "DNS: 10.0.0.10"
+        },
+        {
+         "type": "sub",
+         "text": "Phones"
+        },
+        {
+         "type": "p",
+         "text": "Any phone-related questions or issues should be forwarded to Artem."
+        },
+        {
+         "type": "sub",
+         "text": "Wi-Fi Networks"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Petroleum Private: WPA2 network connected to the native network.",
+          "Petroleum Terminals: WPA2 network connected to the native network.",
+          "Petroleum Public: Open network connected to Members WiFi, VLAN 2."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "VLANs"
+        },
+        {
+         "type": "p",
+         "text": "VLAN 1 – Main Network – Subnet: 10.0.0.0/21"
+        },
+        {
+         "type": "p",
+         "text": "VLAN 2 – Members WiFi – Subnet: 192.168.2.0/23"
+        },
+        {
+         "type": "p",
+         "text": "VLAN 100 – Management – Subnet: 10.0.100.0/24"
+        },
+        {
+         "type": "sub",
+         "text": "Server Room Locations"
+        },
+        {
+         "type": "p",
+         "text": "The servers are located on the upper shelves in the storage room next to Anita Penner’s office."
+        }
+       ]
+      },
+      {
+       "tab": "VPN",
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Edmonton Petroleum Golf & Country Club – VPN Setup"
+        },
+        {
+         "type": "p",
+         "text": "Ubiquiti VPN – EPG-UDMPro"
+        }
+       ]
+      },
+      {
+       "tab": "RDP",
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Два изменения к шаблону: вместо удаления WAN Miniports при любой ошибке — проверка ошибки и настроек; перед принятием предупреждения RDP — проверка имени компьютера."
+        },
+        {
+         "type": "sub",
+         "text": "Remote Access Setup – Edmonton Petroleum Golf & Country Club"
+        },
+        {
+         "type": "sub",
+         "text": "Enable RDP"
+        },
+        {
+         "type": "p",
+         "text": "While logged into the CSupport account on the office computer, navigate to Remote Desktop settings and enable RDP access. Allow the user’s account to connect remotely and verify the required RDP permissions."
+        },
+        {
+         "type": "p",
+         "text": "To create the shortcut, open Remote Desktop Connection on the computer used for remote access, enter the office computer’s name or IP address, and save the RDP shortcut to the desktop."
+        },
+        {
+         "type": "sub",
+         "text": "VPN Setup"
+        },
+        {
+         "type": "p",
+         "text": "EPG uses Ubiquiti L2TP VPN. Refer to the separate EPG VPN Setup guide for the complete setup."
+        },
+        {
+         "type": "sub",
+         "text": "Server Address: 162.245.211.73"
+        },
+        {
+         "type": "sub",
+         "text": "RADIUS: DC-01"
+        },
+        {
+         "type": "sub",
+         "text": "Once configured, test the VPN by"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Connecting the laptop to a hotspot."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Starting the VPN."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Signing in with the user’s EPG domain credentials."
+        },
+        {
+         "type": "p",
+         "text": "If VPN setup fails, record the error and verify the VPN settings and credentials before changing network adapters."
+        },
+        {
+         "type": "sub",
+         "text": "RDP Setup"
+        },
+        {
+         "type": "sub",
+         "text": "Make sure you have/check"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The user’s office computer name or IP address, available in Atera.",
+          "VPN access for remote connections.",
+          "Remote Desktop enabled on the office computer and the user added to the permitted users. Check security groups.",
+          "Sleep disabled on the office computer.",
+          "The user’s domain username and password."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "RDP Connection"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Confirm the user is connected to the VPN."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Verify the office computer is online by pinging its computer name or IP address."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Open Remote Desktop Connection on the user’s home computer by pressing Windows + R, typing mstsc, and pressing Enter."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Enter the office computer name or IP address."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Enter the user’s domain username, for example EPGCC\\jcox, and password when prompted."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "If a security warning appears, verify that it refers to the intended office computer before accepting it."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once connected, verify access to the user’s assigned network drives, applications, and any other required resources."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "Create a saved RDP shortcut: open Remote Desktop Connection, click Show Options, enter the office computer name and the user’s domain username, select Save As, and save the .rdp file to the desktop of the computer used for remote access."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2566 @@
+{
+ "name": "Glendale G&CC",
+ "children": [
+  {
+   "type": "folder",
+   "name": "Applications",
+   "children": [
+    {
+     "type": "file",
+     "name": "GLN Applications",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Applications & Software"
+      },
+      {
+       "type": "sub",
+       "text": "Jonas (Club Management Software)"
+      },
+      {
+       "type": "p",
+       "text": "Glendale uses Jonas for club management, membership, F&B point-of-sale, and accounting. Jonas runs from DC-01; workstations and the terminal server connect via the Jonas UNC path."
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Server",
+         "Jonas UNC",
+         "Jonas Username",
+         "Jonas Password"
+        ],
+        [
+         "DC-01",
+         "\\\\DC-01\\Jonas\\GJCWIN",
+         "CSUPPORT",
+         "SUPCSI"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Item",
+         "Details"
+        ],
+        [
+         "Jonas Support",
+         "1-800-352-6647"
+        ],
+        [
+         "Install Files",
+         "\\\\DC-01\\Jonas\\GJCWIN\\TOOLS"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Common Issues"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Jonas won't open or is slow: confirm the workstation can reach DC-01 and the Jonas share before escalating to Jonas support."
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "GGGolf (Tee Sheet / Booking)"
+      },
+      {
+       "type": "p",
+       "text": "GGGolf is the golf tee-time booking system, hosted on SQL-01 (10.0.0.12). Some Proshop staff use GGGolf only and have no Jonas access."
+      },
+      {
+       "type": "sub",
+       "text": "Tagmarshal (Golf Course Pace of Play / Cart Tracking)"
+      },
+      {
+       "type": "p",
+       "text": "Tagmarshal replaced the old Visage system. Its access points (AP-TagmarshalStaging, AP-TagmarshalBarn2) are in the Cart Barn, connected through the PTP-CH-CartBarn bridge — see Network/Overview.docx."
+      },
+      {
+       "type": "sub",
+       "text": "Microsoft 365 / Office 365"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Username",
+         "Password"
+        ],
+        [
+         "csupport@theglendale.com",
+         "78-AiDSupport-#"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Tenant admin account for Glendale's Microsoft 365 users, licenses, and mailboxes. Email domain: theglendale.com."
+      },
+      {
+       "type": "sub",
+       "text": "Phone System"
+      },
+      {
+       "type": "p",
+       "text": "Not managed by Club Support."
+      },
+      {
+       "type": "sub",
+       "text": "Camera System"
+      },
+      {
+       "type": "p",
+       "text": "Not managed by Club Support."
+      },
+      {
+       "type": "sub",
+       "text": "TV / Cable"
+      },
+      {
+       "type": "p",
+       "text": "Shaw / Rogers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "General",
+   "children": [
+    {
+     "type": "folder",
+     "name": "Guides",
+     "children": [
+      {
+       "type": "files",
+       "tabs": [
+        {
+         "tab": "Information",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Glendale Golf & Country Club — General Information"
+          },
+          {
+           "type": "sub",
+           "text": "Address"
+          },
+          {
+           "type": "p",
+           "text": "12410 199 Street NW"
+          },
+          {
+           "type": "p",
+           "text": "Edmonton, Alberta"
+          },
+          {
+           "type": "p",
+           "text": "T5V 1T8"
+          },
+          {
+           "type": "sub",
+           "text": "Main Phone"
+          },
+          {
+           "type": "p",
+           "text": "Main Desk: 780-447-3529"
+          },
+          {
+           "type": "p",
+           "text": "Fax: 780-447-4887"
+          },
+          {
+           "type": "p",
+           "text": "Website: www.theglendale.com"
+          },
+          {
+           "type": "sub",
+           "text": "Hours"
+          },
+          {
+           "type": "p",
+           "text": "Monday to Friday: 8:00 a.m. – 4:00 p.m."
+          },
+          {
+           "type": "p",
+           "text": "Weekends: 8:00 a.m. – 10:00 p.m."
+          },
+          {
+           "type": "p",
+           "text": "Actual operating hours may vary — call ahead to confirm."
+          },
+          {
+           "type": "sub",
+           "text": "Main Contacts"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Name",
+             "Title",
+             "Main",
+             "Cell"
+            ],
+            [
+             "Greg McGarry",
+             "General Manager",
+             "780-447-3529 ext 3",
+             "780-919-9510"
+            ],
+            [
+             "Matthew Kuny",
+             "Financial Controller",
+             "780-447-3529 ext 5",
+             "587-785-7322"
+            ],
+            [
+             "Lindsey Pacaud",
+             "F&B Manager",
+             "780-447-3529 ext 6",
+             "780-399-6236"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Staff Directory"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Name",
+             "Position",
+             "Phone",
+             "Cell"
+            ],
+            [
+             "Greg McGarry",
+             "General Manager",
+             "780-447-3529 x3",
+             "780-919-9510"
+            ],
+            [
+             "Chris Prodahl",
+             "Golf Course & Property Manager",
+             "780-447-3529 x8",
+             "—"
+            ],
+            [
+             "Mark Campbell",
+             "Foreman",
+             "—",
+             "—"
+            ],
+            [
+             "Joel Quigley",
+             "Head Equipment Manager",
+             "—",
+             "—"
+            ],
+            [
+             "Michael Nelson",
+             "Assistant Superintendent",
+             "—",
+             "—"
+            ],
+            [
+             "Jeff Hoffart",
+             "Assistant Superintendent",
+             "—",
+             "—"
+            ],
+            [
+             "Lindsey Pacaud",
+             "F&B Manager",
+             "780-447-3529 x6",
+             "780-399-6236"
+            ],
+            [
+             "Christine Clouter",
+             "F&B Supervisor",
+             "—",
+             "—"
+            ],
+            [
+             "Darrell Sopel",
+             "Head Chef",
+             "780-447-3529 x7",
+             "—"
+            ],
+            [
+             "Asif Khoja",
+             "Sous Chef",
+             "—",
+             "—"
+            ],
+            [
+             "Jeff MacGregor",
+             "Head Golf Professional",
+             "780-447-3529 x4",
+             "—"
+            ],
+            [
+             "Jacob Cartier",
+             "Assistant Golf Professional",
+             "—",
+             "—"
+            ],
+            [
+             "Bruce Hardy",
+             "Assistant Golf Professional",
+             "—",
+             "—"
+            ],
+            [
+             "Dani Villamar",
+             "Senior Accountant",
+             "—",
+             "—"
+            ],
+            [
+             "Alix Evans",
+             "Communication & Memberships Manager",
+             "780-447-3529 x9",
+             "—"
+            ],
+            [
+             "Matthew Kuny",
+             "Financial Controller",
+             "780-447-3529 x5",
+             "587-785-7322"
+            ],
+            [
+             "Felices Gueverra",
+             "Events Manager",
+             "—",
+             "—"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Vendor & Support Contacts"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Vendor",
+             "Service",
+             "Contact"
+            ],
+            [
+             "Telus",
+             "ISP (fiber)",
+             "1-800-361-3311 — Account 2709083 / CSID 1476880"
+            ],
+            [
+             "Ubiquiti UniFi",
+             "UDM Pro, PTP bridge, access points",
+             "Club Support — managed in the UniFi console"
+            ],
+            [
+             "Jonas",
+             "Club management software",
+             "1-800-352-6647"
+            ],
+            [
+             "GoDaddy",
+             "Domain registrar (theglendale.com)",
+             "See Network/Overview.docx"
+            ],
+            [
+             "Shaw / Rogers",
+             "TV / Cable",
+             "—"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "tab": "Network Drives",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Redirected Folders"
+          },
+          {
+           "type": "p",
+           "text": "Glendale uses folder redirection. User folders are stored on DC-01:"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Path"
+            ],
+            [
+             "\\\\DC-01\\private$\\username"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "How to Map a Drive to a User's PC"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Add the user to the relevant security group based on the request."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "If the drive doesn't show up automatically, open File Explorer."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Right-click \"This PC\", then choose \"Map Network Drive\"."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Choose the drive letter and enter the UNC path for the share."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Make sure \"Reconnect at sign-in\" is checked."
+          }
+         ]
+        },
+        {
+         "tab": "New User Setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Onboarding Process — Active Directory"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Have the hiring manager / original ticket creator fill in a New User Request Form, with as much detail as possible (department, third-party applications, distribution lists, security groups, Jonas or GGGolf access, etc.)."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Create the new user on the domain controller (DC-01, domain glendale.local (NetBIOS: GLENDALE)), in the proper OU/folder for their department."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If applicable, use a departing user in the same role as a template for group memberships (confirm with the ticket creator first)."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Add the user's job title to the AD \"Description\" field if that's the existing convention for other users."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "If the user needs VPN access, add them to the \"VPN Users\" security group (see Network/VPN.docx)."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "If the user needs the terminal server, confirm they can sign in to RD-01 (see Network/RDP.docx)."
+          },
+          {
+           "type": "step",
+           "num": 7,
+           "text": "Use the Club Support Secret Sharing system to send any generated passwords — never send them in plain email."
+          },
+          {
+           "type": "sub",
+           "text": "Onboarding Process — Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "Glendale does not use AD sync — Microsoft 365 accounts are created and managed directly in the cloud. Email domain: theglendale.com."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to Microsoft 365 with the csupport@theglendale.com account."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Create the user and assign the license requested on the New User Request Form. If a license is not available, request it through our standard process."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If mailbox delegation, distribution lists, or shared-mailbox access is requested, configure it in Exchange (e.g. grant \"Read and Manage\" on a shared mailbox)."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If Outlook doesn't auto-add a shared mailbox, add it manually: right-click the account name in the folder pane → Add shared folder or mailbox → enter the mailbox address."
+          },
+          {
+           "type": "sub",
+           "text": "Jonas Account"
+          },
+          {
+           "type": "p",
+           "text": "Jonas accounts should be handled internally by the club controller. Please speak to your point of contact regarding this setup."
+          }
+         ]
+        },
+        {
+         "tab": "User Disable",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "User Disable / Offboarding"
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process — Active Directory"
+          },
+          {
+           "type": "p",
+           "text": "Club Support policy: rarely, if ever, delete accounts once created. Permissions and security group memberships are generally left intact."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Reset the password so the user cannot sign in with their previous credentials."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Right-click the user and select \"Disable\", if requested by the ticket."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Remove the user from the \"VPN Users\" security group if they had VPN access."
+          },
+          {
+           "type": "sub",
+           "text": "Offboarding Process — Microsoft 365"
+          },
+          {
+           "type": "p",
+           "text": "Glendale does not use AD sync, so the Microsoft 365 account must be handled separately. The process differs by ticket — double check what the creator wants removed vs. retained."
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to the Microsoft 365 portal with csupport@theglendale.com and find the user to be offboarded."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Press both \"Block Sign-in\" and \"Sign Out Of All Sessions\" to prevent further access."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "If the license isn't being immediately transferred to another user, remove it under Licenses."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "In Exchange, convert the mailbox to a shared mailbox. If Read Access, Send, or Send As access is requested, grant it here. Set up email forwarding if requested."
+          },
+          {
+           "type": "sub",
+           "text": "Jonas Account"
+          },
+          {
+           "type": "p",
+           "text": "Handled by Club"
+          }
+         ]
+        },
+        {
+         "tab": "Workstation Setup",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "New PC / Laptop Setup Guide"
+          },
+          {
+           "type": "sub",
+           "text": "Step 1 — Gather Important Information"
+          },
+          {
+           "type": "p",
+           "text": "Before replacing the old PC/laptop, collect:"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Whether the user uses VPN, Remote Desktop, or the terminal server (works remotely).",
+            "Whether the user uses OneDrive (may require re-login/MFA reset).",
+            "Any non-standard applications, and whether the user needs Jonas, GGGolf, or both.",
+            "Printer information (which printers they need access to — see General/Printers.docx).",
+            "Existing PC name (cmd → hostname) and login details (cmd → whoami).",
+            "The user's current password."
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Back up bookmarks, saved passwords, and anything in Downloads to the desktop/documents/OneDrive before wiping the old machine. Desktop/Documents are redirected to DC-01, but always verify rather than assuming data is server-synced."
+          },
+          {
+           "type": "sub",
+           "text": "Step 2 — Add PC to the Domain"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Log in to the domain controller (DC-01) under your CSI-NAME account, or ask your supervisor for the csupport credentials."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Go to This PC → Properties → Domain or Workgroup → Change, and join the domain (glendale.local). This requires a restart and domain admin credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Step 3 — Add Printers"
+          },
+          {
+           "type": "p",
+           "text": "Install printers from the DC-01 print shares (see General/Printers.docx). Print a test page to confirm connectivity once installed."
+          },
+          {
+           "type": "sub",
+           "text": "Step 4 — Remote Desktop / Work From Home"
+          },
+          {
+           "type": "p",
+           "text": "Enable RDP on the new device (see Network/RDP.docx) and verify the user's account has remote access permissions."
+          },
+          {
+           "type": "p",
+           "text": "Glendale uses a UniFi L2TP VPN through the Windows built-in VPN client (see Network/VPN.docx) — NOT FortiClient or SonicWall. Test the VPN by connecting the laptop to a hotspot, starting the VPN, and logging in with the user's credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Step 5 — User Account Configuration"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Clean up the taskbar (Settings → Personalization → Taskbar) and remove unnecessary icons (e.g. Copilot); pin the ones the user actually needs (browser, Office apps, Jonas shortcut).",
+            "Set default applications (Word, Excel, Outlook, browser).",
+            "Install any non-standard applications requested (see GLN Applications.docx).",
+            "Have the user sign in to Microsoft services and complete MFA setup if required.",
+            "Restore Downloads contents and re-import browser bookmarks/passwords.",
+            "Install SentinelOne and TeamViewer per standard Club Support procedure, and confirm the device appears in Atera.",
+            "Remove any leftover antivirus from the previous provider (Sophos, Trend Micro) if present.",
+            "Disable UAC as the admin account and remove leftover manufacturer bloatware."
+           ]
+          }
+         ]
+        },
+        {
+         "tab": "Proper Server Shutdown and Startup Procedure",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Consult with the assigned server administrator and Glendale management before doing any server shutdown or startup — servers are not rebooted without prior consent. If a shutdown is required:"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Notify users and departments of the downtime, with an accurate timeframe for when services will be back up."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Schedule the downtime after hours (typically 11:00 PM – 4:00 AM MST/MDT) to minimize impact."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Shut down and/or restart the servers in the correct order, and log everything that occurs."
+          },
+          {
+           "type": "sub",
+           "text": "Servers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Server",
+             "Role",
+             "IP Address"
+            ],
+            [
+             "DC-01",
+             "Domain Controller / Jonas / Print Server / RADIUS (VPN) / DNS",
+             "10.0.0.11"
+            ],
+            [
+             "SQL-01",
+             "Application Server — GGGolf",
+             "10.0.0.12"
+            ],
+            [
+             "RD-01",
+             "Terminal Server",
+             "10.0.0.13"
+            ],
+            [
+             "GLN-VHOST2022",
+             "Hyper-V Host — Dell PowerEdge T640 (S/N GLY0P23)",
+             "10.0.0.6 / 10.0.0.254"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Start-up / Shutdown Order"
+          },
+          {
+           "type": "p",
+           "text": "GLN-VHOST2022 is the Hyper-V host for DC-01, SQL-01 and RD-01. Shut down RD-01 and SQL-01 first, then DC-01, then the host. On start-up, power on GLN-VHOST2022 first (through iDRAC if needed), then start DC-01, then SQL-01 and RD-01."
+          },
+          {
+           "type": "p",
+           "text": "iDRAC details for GLN-VHOST2022: Confirm with Manager."
+          }
+         ]
+        },
+        {
+         "tab": "Backup and Recovery",
+         "blocks": [
+          {
+           "type": "sub",
+           "text": "Overview"
+          },
+          {
+           "type": "p",
+           "text": "Glendale's servers are backed up with Cove Data Protection (N-able), Club Support's managed backup platform. Cove is cloud-first: the Backup Manager agent on each protected device sends deduplicated, encrypted backups directly to N-able's cloud storage, so a copy of the data is always kept off-site. All devices are managed centrally from the Cove management console."
+          },
+          {
+           "type": "sub",
+           "text": "Accessing Cove"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Cove management console: https://backup.management — sign in with your Club Support Cove account and select the Glendale customer.",
+            "Backup Manager (on the protected device itself): open the Backup Manager app, or browse to http://localhost:5000 on that server."
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Protected Devices"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Device",
+             "Role"
+            ],
+            [
+             "GLN-VHOST2022",
+             "Hyper-V Host"
+            ],
+            [
+             "DC-01",
+             "Domain Controller / Jonas / Print Server / Redirected Folders"
+            ],
+            [
+             "SQL-01",
+             "GGGolf"
+            ],
+            [
+             "RD-01",
+             "Terminal Server"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Daily / Routine Checks"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "In the Cove console, filter to Glendale and review each device's last session status."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Investigate anything showing Failed, Completed with errors, or a last successful backup older than expected."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "For errors, open the device's session details (or Backup Manager on the server) to see which files or data source failed."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "If a device hasn't reported in, check that the server is online and the Backup Service Controller service is running on it."
+          },
+          {
+           "type": "sub",
+           "text": "Restore Procedures"
+          },
+          {
+           "type": "p",
+           "text": "Before any server-level restore, consult the server team and Glendale management — the same consent rules as the Proper Server Shutdown and Startup Procedure apply."
+          },
+          {
+           "type": "sub",
+           "text": "Restoring Files or Folders"
+          },
+          {
+           "type": "step",
+           "num": 1,
+           "text": "Open Backup Manager on the device the data came from (or use remote access from the Cove console)."
+          },
+          {
+           "type": "step",
+           "num": 2,
+           "text": "Go to the Restore tab and select the Files and Folders data source."
+          },
+          {
+           "type": "step",
+           "num": 3,
+           "text": "Choose the backup session (date/time) to restore from."
+          },
+          {
+           "type": "step",
+           "num": 4,
+           "text": "Browse to and select the files or folders needed."
+          },
+          {
+           "type": "step",
+           "num": 5,
+           "text": "Choose to restore to the original location or to an alternate folder. Restoring to an alternate location is safer when the user still has a current copy."
+          },
+          {
+           "type": "step",
+           "num": 6,
+           "text": "Start the restore and confirm with the user that the data is correct."
+          },
+          {
+           "type": "p",
+           "text": "Redirected user folders (\\\\DC-01\\private$) and Jonas data live on DC-01, so most restores are done from that server. GGGolf data is on SQL-01."
+          },
+          {
+           "type": "sub",
+           "text": "Full Server / Disaster Recovery"
+          },
+          {
+           "type": "p",
+           "text": "If a server is lost entirely, Cove supports bare-metal recovery to new hardware or a VM, and (where configured) a continuously updated standby image using Recovery Console. This is an escalation-level task. Contact the server team before starting."
+          }
+         ]
+        },
+        {
+         "tab": "Device Inventory",
+         "blocks": [
+          {
+           "type": "p",
+           "text": "Built from the Atera export (November 2026), with locations, Jonas IDs, monitors and printers carried over from the club's previous device sheets. Devices are split into linked tables — match rows by Computer Name."
+          },
+          {
+           "type": "sub",
+           "text": "Servers"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Server",
+             "Role",
+             "IP Address",
+             "OS"
+            ],
+            [
+             "DC-01",
+             "Domain Controller / Jonas / Print Server / RADIUS (VPN) / DNS",
+             "10.0.0.11",
+             "Windows Server 2019 Std (Hyper-V VM)"
+            ],
+            [
+             "SQL-01",
+             "Application Server — GGGolf",
+             "10.0.0.12",
+             "Windows Server 2019 Std (Hyper-V VM)"
+            ],
+            [
+             "RD-01",
+             "Terminal Server",
+             "10.0.0.13",
+             "Windows Server 2022 Std (Hyper-V VM)"
+            ],
+            [
+             "GLN-VHOST2022",
+             "Hyper-V Host — Dell PowerEdge T640 (S/N GLY0P23)",
+             "10.0.0.6 / 10.0.0.254",
+             "Windows Server 2022 Std"
+            ]
+           ]
+          },
+          {
+           "type": "p",
+           "text": "See Network/Overview.docx for server credentials."
+          },
+          {
+           "type": "sub",
+           "text": "Network Equipment"
+          },
+          {
+           "type": "list",
+           "items": [
+            "Gateway/Firewall: GLN-UDMPro (UniFi Dream Machine Pro) — 10.0.0.1, Switch Room",
+            "Switches: Aruba Instant On SW01 (48-port) and SW02 (24-port), D-Link DGS-1100-24P and Juniper EX3300 in the Switch Room; Aruba SW03 (8-port) in the Proshop Office; UniFi SW-CartBarnCeiling in the Cart Barn",
+            "Point-to-point bridge: PTP-CH-CartBarn (Clubhouse to Cart Barn)",
+            "Wi-Fi: 9 UniFi access points"
+           ]
+          },
+          {
+           "type": "p",
+           "text": "Full detail in Network/Overview.docx."
+          },
+          {
+           "type": "sub",
+           "text": "Workstations & Laptops — Identity / Hardware"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location / User Area",
+             "Computer Name",
+             "Last Logged-In User",
+             "Serial Number",
+             "Make / Model",
+             "Jonas ID"
+            ],
+            [
+             "Clubhouse – GM Desktop (Greg McGarry)",
+             "GLN-GMCG-0320",
+             "gmcgarry",
+             "MJ0BCZ36",
+             "Lenovo 10T7002CUS",
+             "T5"
+            ],
+            [
+             "Clubhouse – GM Laptop (Greg McGarry)",
+             "HLN-GMCG-LAP",
+             "gmcgarry",
+             "NXVPVAA0092180A6CD7600",
+             "Acer TravelMate P215-53",
+             "—"
+            ],
+            [
+             "Clubhouse – Controller Desktop (Matthew Kuny)",
+             "GLN-MKUN-0320",
+             "mkuny",
+             "MJ0BCZ4L",
+             "Lenovo 10T7002CUS",
+             "T3"
+            ],
+            [
+             "Clubhouse – Controller Laptop (Matthew Kuny)",
+             "PC-04890",
+             "mkuny",
+             "NXVPUAA00312403B737600",
+             "Acer TravelMate P215-53",
+             "MK"
+            ],
+            [
+             "Clubhouse – Senior Accountant Desktop (Dani Villamar)",
+             "GLN-DVIL-0421",
+             "dvillamar",
+             "MJ0EAWLD",
+             "Lenovo 11DT002AUS",
+             "T8"
+            ],
+            [
+             "Clubhouse – Senior Accountant Laptop (Dani Villamar)",
+             "PC-12403B6D7600",
+             "dvillamar",
+             "NXVPUAA00312403B6D7600",
+             "Acer TravelMate P215-53",
+             "—"
+            ],
+            [
+             "Clubhouse – Communications & Memberships Desktop (Alix Evans)",
+             "GLN-AEVA-0121",
+             "aevans",
+             "GNKJL83",
+             "Dell OptiPlex 3080",
+             "G3"
+            ],
+            [
+             "Clubhouse – Communications & Memberships Laptop (Alix Evans)",
+             "GLN-AEVA-1121",
+             "aevans",
+             "MP227KEK",
+             "Lenovo 20VG",
+             "—"
+            ],
+            [
+             "Clubhouse – F&B Manager Laptop (Lindsey Pacaud)",
+             "LT-3890",
+             "lpacaud",
+             "NXVPUAA00312403BE77600",
+             "Acer TravelMate P215-53",
+             "—"
+            ],
+            [
+             "Clubhouse – F&B Manager (Lindsey Pacaud)",
+             "GLN-LAP-0426",
+             "lpacaud",
+             "MZ03JXCC",
+             "Lenovo 12RQ003KUS",
+             "—"
+            ],
+            [
+             "Clubhouse – Events Desktop",
+             "GLN-EVEN-0521",
+             "events",
+             "40R2DD3",
+             "Dell OptiPlex 7080 Micro",
+             "T9"
+            ],
+            [
+             "Clubhouse – Shared Desktop",
+             "GLN-CHOU-0821",
+             "Clubhouse",
+             "MJ0EXSZ2",
+             "Lenovo 11LV004TUS",
+             "T9"
+            ],
+            [
+             "Clubhouse – Laptop (formerly Matthew Kuny)",
+             "PC-04007",
+             "clubhouse",
+             "NXVPVAA0081472C9CF7600",
+             "Acer TravelMate P215-53",
+             "—"
+            ],
+            [
+             "Clubhouse – Laptop (formerly RGilmore)",
+             "PC-03836",
+             "events",
+             "LR0BU87E",
+             "Lenovo 20RW",
+             "—"
+            ],
+            [
+             "Clubhouse – Communications Laptop",
+             "PC-02797",
+             "sgrubio",
+             "PF0TT4RB",
+             "Lenovo 20H50048US",
+             "—"
+            ],
+            [
+             "Clubhouse – Laptop",
+             "PC-04666",
+             "bkuny",
+             "MP227S80",
+             "Lenovo 20VG",
+             "—"
+            ],
+            [
+             "Kitchen – Chefs' Desktop (Darrell Sopel / Asif Khoja)",
+             "PC-04199",
+             "dsopel",
+             "MJ0D9X2K",
+             "Lenovo 10T7002CUS",
+             "T1"
+            ],
+            [
+             "Kitchen – Head Chef Laptop (Darrell Sopel)",
+             "DSOPEL11P",
+             "dsopel",
+             "T4N0CV07F727167",
+             "ASUS Vivobook X1502VA",
+             "—"
+            ],
+            [
+             "Proshop – Desktop",
+             "GLN-BKUN-0320",
+             "bkuny",
+             "MJ0BCZ30",
+             "Lenovo 10T7002CUS",
+             "G7"
+            ],
+            [
+             "Proshop – Head Golf Pro Laptop (Jeff MacGregor)",
+             "GLN-JMAC-0320L",
+             "jmacgregor",
+             "LR0BU87S",
+             "Lenovo 20RW",
+             "M8"
+            ],
+            [
+             "Proshop – Assistant Golf Pro Laptop (Jacob Cartier)",
+             "GLN-JCAR-0121",
+             "jcartier",
+             "MJ0DJCXG",
+             "Lenovo 20RD005HUS",
+             "TX"
+            ],
+            [
+             "Proshop – Assistant Golf Pro Laptop (Bruce Hardy, old)",
+             "PC-03840",
+             "mstetsko",
+             "LR0BU49G",
+             "Lenovo 20RW",
+             "GGGolf only"
+            ],
+            [
+             "Proshop – Laptop (Bruce Hardy)",
+             "BHARDY10B",
+             "mkuny",
+             "NXVPVAA0092180A6CF7600",
+             "Acer TravelMate P215-53",
+             "—"
+            ],
+            [
+             "Proshop – Golf Simulator 1 (non-domain)",
+             "GLN-GOLFSIM1-2025",
+             "LEGION",
+             "PF5TCQXE",
+             "Lenovo Legion 90YE0015CF",
+             "N/A"
+            ],
+            [
+             "Proshop – Golf Simulator 2 (non-domain)",
+             "GLN-GOLFSIM2-20",
+             "LEGION",
+             "PF5V88Y2",
+             "Lenovo Legion 90YE0015CF",
+             "N/A"
+            ],
+            [
+             "Greens – Assistant Superintendent Laptop (Mike Nelson)",
+             "GLN-MNEL-0320L",
+             "mnelson",
+             "LR0BU46K",
+             "Lenovo 20RW",
+             "TX"
+            ],
+            [
+             "Greens – Desktop",
+             "GLN-DHEI-0320",
+             "ctorrance",
+             "MJ0BF2TW",
+             "Lenovo 10T7002CUS",
+             "T9"
+            ],
+            [
+             "Greens – Head Equipment Manager Laptop (Joel Quigley)",
+             "GLN-JQUI-1223",
+             "jquigley",
+             "NXVPUAA0031471B94B7600",
+             "Acer TravelMate P215-53",
+             "—"
+            ],
+            [
+             "Greens – Assistant Superintendent Laptop (Jeff Hoffart)",
+             "GLN-JHOF-0224",
+             "RSchmaltz",
+             "NXVPVAA00P21002E137600",
+             "Acer TravelMate P215-53",
+             "—"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Workstations & Laptops — Warranty / Peripherals"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "Warranty",
+             "Monitor 1",
+             "Monitor 2",
+             "Local Printer (USB)"
+            ],
+            [
+             "GLN-GMCG-0320",
+             "Out of Warranty",
+             "ASUS VE24E",
+             "ASUS VA24HE",
+             "—"
+            ],
+            [
+             "HLN-GMCG-LAP",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-MKUN-0320",
+             "Out of Warranty",
+             "ASUS VA24DQ",
+             "ASUS VE248",
+             "—"
+            ],
+            [
+             "PC-04890",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-DVIL-0421",
+             "Apr 2021 – Apr 2024",
+             "ASUS VE248",
+             "ASUS VE248",
+             "—"
+            ],
+            [
+             "PC-12403B6D7600",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-AEVA-0121",
+             "Expired Jan 2024",
+             "ASUS VE248",
+             "ASUS VE248",
+             "—"
+            ],
+            [
+             "GLN-AEVA-1121",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "LT-3890",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-LAP-0426",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-EVEN-0521",
+             "Expired May 2024",
+             "ASUS VA24D",
+             "ASUS VA24D",
+             "—"
+            ],
+            [
+             "GLN-CHOU-0821",
+             "Apr 2021 – Apr 2024",
+             "ASUS VA24E",
+             "Acer SB241Y",
+             "—"
+            ],
+            [
+             "PC-04007",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "PC-03836",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "PC-02797",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "PC-04666",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "PC-04199",
+             "Out of Warranty",
+             "Acer S220HQL",
+             "ASUS VE278",
+             "Brother MFC-9130CW"
+            ],
+            [
+             "DSOPEL11P",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-BKUN-0320",
+             "Out of Warranty",
+             "—",
+             "—",
+             "Brother MFC-9130CW"
+            ],
+            [
+             "GLN-JMAC-0320L",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-JCAR-0121",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "PC-03840",
+             "Out of Warranty",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "BHARDY10B",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-GOLFSIM1-2025",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-GOLFSIM2-20",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-MNEL-0320L",
+             "Out of Warranty",
+             "—",
+             "Acer SB241Y",
+             "—"
+            ],
+            [
+             "GLN-DHEI-0320",
+             "Out of Warranty",
+             "Dell P2412HB",
+             "Acer SB241Y",
+             "—"
+            ],
+            [
+             "GLN-JQUI-1223",
+             "—",
+             "—",
+             "—",
+             "—"
+            ],
+            [
+             "GLN-JHOF-0224",
+             "—",
+             "—",
+             "—",
+             "—"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Workstations & Laptops — OS / Atera Status"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "OS",
+             "Last Seen (Atera)",
+             "Internal IP"
+            ],
+            [
+             "GLN-GMCG-0320",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.13"
+            ],
+            [
+             "HLN-GMCG-LAP",
+             "Win 11 Pro 26H2",
+             "Nov 26, 2026",
+             "10.0.0.233"
+            ],
+            [
+             "GLN-MKUN-0320",
+             "Win 11 Pro 25H2",
+             "Nov 27, 2026",
+             "10.0.1.41"
+            ],
+            [
+             "PC-04890",
+             "Win 11 Pro 25H2",
+             "Nov 24, 2026",
+             "10.0.1.68"
+            ],
+            [
+             "GLN-DVIL-0421",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.42"
+            ],
+            [
+             "PC-12403B6D7600",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.0.209"
+            ],
+            [
+             "GLN-AEVA-0121",
+             "Win 11 Pro 25H2",
+             "Nov 27, 2026",
+             "10.0.1.36"
+            ],
+            [
+             "GLN-AEVA-1121",
+             "Win 11 Pro 26H2",
+             "Nov 25, 2026",
+             "Remote"
+            ],
+            [
+             "LT-3890",
+             "Win 11 Pro 25H2",
+             "Nov 17, 2026",
+             "Remote"
+            ],
+            [
+             "GLN-LAP-0426",
+             "Win 11 Pro 25H2",
+             "Nov 27, 2026",
+             "10.0.1.100"
+            ],
+            [
+             "GLN-EVEN-0521",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.14"
+            ],
+            [
+             "GLN-CHOU-0821",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.76"
+            ],
+            [
+             "PC-04007",
+             "Win 11 Pro 26H2",
+             "Nov 21, 2026",
+             "Remote"
+            ],
+            [
+             "PC-03836",
+             "Win 11 Pro 26H2",
+             "Nov 23, 2026",
+             "Remote"
+            ],
+            [
+             "PC-02797",
+             "Win 10 Pro 22H2",
+             "May 20, 2026",
+             "10.0.1.111"
+            ],
+            [
+             "PC-04666",
+             "Win 10 Pro 22H2",
+             "Nov 17, 2026",
+             "Remote"
+            ],
+            [
+             "PC-04199",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.59"
+            ],
+            [
+             "DSOPEL11P",
+             "Win 11 Pro 25H2",
+             "Nov 22, 2026",
+             "Remote"
+            ],
+            [
+             "GLN-BKUN-0320",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.64"
+            ],
+            [
+             "GLN-JMAC-0320L",
+             "Win 11 Pro 26H2",
+             "Nov 24, 2026",
+             "10.0.1.59"
+            ],
+            [
+             "GLN-JCAR-0121",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.21"
+            ],
+            [
+             "PC-03840",
+             "Win 11 Pro 25H2",
+             "Nov 18, 2026",
+             "10.0.1.119"
+            ],
+            [
+             "BHARDY10B",
+             "Win 11 Pro 25H2",
+             "Nov 19, 2026",
+             "10.0.1.98"
+            ],
+            [
+             "GLN-GOLFSIM1-2025",
+             "Win 11 Home 25H2",
+             "Apr 6, 2026",
+             "—"
+            ],
+            [
+             "GLN-GOLFSIM2-20",
+             "Win 11 Home 25H2",
+             "Apr 6, 2026",
+             "10.0.1.48"
+            ],
+            [
+             "GLN-MNEL-0320L",
+             "Win 11 Pro 26H2",
+             "Nov 27, 2026",
+             "10.0.1.45"
+            ],
+            [
+             "GLN-DHEI-0320",
+             "Win 11 Pro 26H2",
+             "Nov 25, 2026",
+             "10.0.1.70"
+            ],
+            [
+             "GLN-JQUI-1223",
+             "Win 11 Business 26H2",
+             "Nov 27, 2026",
+             "10.0.1.19"
+            ],
+            [
+             "GLN-JHOF-0224",
+             "Win 11 Business 25H2",
+             "Nov 27, 2026",
+             "10.0.1.34"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "POS Terminals"
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Location",
+             "Computer Name",
+             "Login",
+             "Serial Number",
+             "Jonas ID"
+            ],
+            [
+             "Bar POS",
+             "GLN-POSF1-0320",
+             "pos",
+             "MJ0BCZ4B",
+             "F1"
+            ],
+            [
+             "Restaurant POS (Fireplace Side)",
+             "GLN-POSF2-0320",
+             "pos",
+             "MJ0BL4ER",
+             "F2"
+            ],
+            [
+             "Kitchen Entrance POS",
+             "GLN-POSF4-0119",
+             "pos",
+             "MJ07UFAM",
+             "F4"
+            ],
+            [
+             "Proshop POS 1",
+             "GLN-POSG1-0320",
+             "golfshop",
+             "MJ0BL4F2",
+             "G1"
+            ],
+            [
+             "Proshop POS 2 / GGGolf",
+             "GLN-GGGO-0522",
+             "gggolf",
+             "MJ0H5FSF",
+             "G2"
+            ],
+            [
+             "Concessions POS (Golf Side, seasonal)",
+             "PC-03842",
+             "pos",
+             "MJ0BL4FE",
+             "S2"
+            ],
+            [
+             "Concessions POS (Pool Side, seasonal)",
+             "PC-03833",
+             "pos",
+             "MJ0BF314",
+             "S1"
+            ]
+           ]
+          },
+          {
+           "type": "table",
+           "rows": [
+            [
+             "Computer Name",
+             "Make / Model",
+             "Warranty",
+             "Monitor",
+             "Receipt Printer",
+             "Last Seen"
+            ],
+            [
+             "GLN-POSF1-0320",
+             "Lenovo 10T7002CUS",
+             "Out of Warranty",
+             "Lenovo touchscreen",
+             "Epson TM-T88III (M129C) USB, S/N D6KG171297",
+             "Nov 27, 2026"
+            ],
+            [
+             "GLN-POSF2-0320",
+             "Lenovo 10T7002CUS",
+             "Out of Warranty",
+             "Lenovo touchscreen",
+             "Epson TM-T88V (M244A) USB, S/N MXKF808322",
+             "Nov 27, 2026"
+            ],
+            [
+             "GLN-POSF4-0119",
+             "Lenovo 10T7002CUS",
+             "Out of Warranty",
+             "Lenovo touchscreen",
+             "Kitchen Entrance Chit (network, 10.0.0.222)",
+             "Nov 26, 2026"
+            ],
+            [
+             "GLN-POSG1-0320",
+             "Lenovo 10T7002CUS",
+             "Out of Warranty",
+             "Lenovo touchscreen",
+             "Epson TM-T88V (M244A) USB, S/N MXKF400415",
+             "Nov 27, 2026"
+            ],
+            [
+             "GLN-GGGO-0522",
+             "Lenovo 11MY001YUS",
+             "May 2022 – May 2025",
+             "Lenovo touchscreen",
+             "Epson TM-T88III USB",
+             "Nov 27, 2026"
+            ],
+            [
+             "PC-03842",
+             "Lenovo 10T7002CUS",
+             "Out of Warranty",
+             "Lenovo touchscreen",
+             "Epson M338A USB",
+             "Oct 14, 2026"
+            ],
+            [
+             "PC-03833",
+             "Lenovo 10T7002CUS",
+             "Out of Warranty",
+             "Lenovo touchscreen",
+             "Epson TM-T88VI USB",
+             "Oct 14, 2026"
+            ]
+           ]
+          },
+          {
+           "type": "sub",
+           "text": "Printers / Copiers"
+          },
+          {
+           "type": "p",
+           "text": "Full detail (IP, MAC, login, model) is in General/Printers.docx."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "file",
+     "name": "Printers",
+     "blocks": [
+      {
+       "type": "sub",
+       "text": "Order Printers (Kitchen / Bar)"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Share Name",
+         "Network Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login"
+        ],
+        [
+         "Bar Printer",
+         "EPFA4278ENSN4",
+         "Epson TM-T88VI (M338A), S/N X6WY252605",
+         "On top of bar",
+         "10.0.1.223",
+         "50:57:9C:FA:42:78",
+         "epson / X6WY252605"
+        ],
+        [
+         "Kitchen Printer",
+         "UB-EFA1519ENPC",
+         "Epson TM-U220B (M188B), S/N F6WF304657",
+         "On line in kitchen",
+         "10.0.0.221",
+         "B0:E8:92:FA:15:19",
+         "—"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Network Chit Printers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Share Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Serial"
+        ],
+        [
+         "Kitchen Entrance Chit",
+         "Epson TM-T88V (M244A)",
+         "Beside kitchen entrance",
+         "10.0.0.222",
+         "00:00:48:18:E2:A3",
+         "MXKF808324"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Shared Office Printers / Copiers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Printer",
+         "Share Name",
+         "Model",
+         "Location",
+         "IP",
+         "MAC",
+         "Login",
+         "Fax"
+        ],
+        [
+         "Admin Printer",
+         "RICOH IM C3500 PCL 6",
+         "Ricoh IM C3510 (S/N 3110RB01369)",
+         "Print Room",
+         "10.0.0.200",
+         "58:38:79:A8:E6:90",
+         "admin / (blank)",
+         "780-447-4887"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Scan-to-email account: scanner@theglendale.com / GLN-Scan-SCR!"
+      },
+      {
+       "type": "sub",
+       "text": "Local (USB) Printers by Workstation"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Location",
+         "Computer Name",
+         "Local Printer (USB)"
+        ],
+        [
+         "Kitchen – Chefs' Desktop (Darrell Sopel / Asif Khoja)",
+         "PC-04199",
+         "Brother MFC-9130CW"
+        ],
+        [
+         "Proshop – Desktop",
+         "GLN-BKUN-0320",
+         "Brother MFC-9130CW"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "POS Receipt Printers"
+      },
+      {
+       "type": "table",
+       "rows": [
+        [
+         "Location",
+         "Computer Name",
+         "Receipt Printer"
+        ],
+        [
+         "Bar POS",
+         "GLN-POSF1-0320",
+         "Epson TM-T88III (M129C) USB, S/N D6KG171297"
+        ],
+        [
+         "Restaurant POS (Fireplace Side)",
+         "GLN-POSF2-0320",
+         "Epson TM-T88V (M244A) USB, S/N MXKF808322"
+        ],
+        [
+         "Kitchen Entrance POS",
+         "GLN-POSF4-0119",
+         "Kitchen Entrance Chit (network, 10.0.0.222)"
+        ],
+        [
+         "Proshop POS 1",
+         "GLN-POSG1-0320",
+         "Epson TM-T88V (M244A) USB, S/N MXKF400415"
+        ],
+        [
+         "Proshop POS 2 / GGGolf",
+         "GLN-GGGO-0522",
+         "Epson TM-T88III USB"
+        ],
+        [
+         "Concessions POS (Golf Side, seasonal)",
+         "PC-03842",
+         "Epson M338A USB"
+        ],
+        [
+         "Concessions POS (Pool Side, seasonal)",
+         "PC-03833",
+         "Epson TM-T88VI USB"
+        ]
+       ]
+      },
+      {
+       "type": "sub",
+       "text": "Installing a Network Printer on a Workstation"
+      },
+      {
+       "type": "step",
+       "num": 1,
+       "text": "Confirm the printer's share name and model from the tables above."
+      },
+      {
+       "type": "step",
+       "num": 2,
+       "text": "Make sure the user has the relevant group membership for the printer to be used, if access is restricted by department."
+      },
+      {
+       "type": "step",
+       "num": 3,
+       "text": "In File Explorer, browse to \\\\DC-01 to see the shared printers, then double-click the printer to install it and its driver."
+      },
+      {
+       "type": "step",
+       "num": 4,
+       "text": "Install manufacturer drivers if Windows doesn't detect the correct model automatically (Ricoh and Epson printers typically need vendor drivers)."
+      },
+      {
+       "type": "step",
+       "num": 5,
+       "text": "Send a test print to verify connectivity."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "folder",
+   "name": "Network",
+   "children": [
+    {
+     "type": "files",
+     "tabs": [
+      {
+       "tab": "Overview",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "Domain Controller & Core Servers"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server",
+           "Role",
+           "IP Address",
+           "Username",
+           "Password"
+          ],
+          [
+           "DC-01",
+           "Domain Controller / Jonas / Print Server / RADIUS (VPN) / DNS",
+           "10.0.0.11",
+           "csupport",
+           "CSInc2017!"
+          ],
+          [
+           "SQL-01",
+           "Application Server — GGGolf",
+           "10.0.0.12",
+           "csupport",
+           "CSInc2017!"
+          ],
+          [
+           "RD-01",
+           "Terminal Server",
+           "10.0.0.13",
+           "csupport",
+           "CSInc2017!"
+          ],
+          [
+           "GLN-VHOST2022",
+           "Hyper-V Host — Dell PowerEdge T640 (S/N GLY0P23)",
+           "10.0.0.6 / 10.0.0.254",
+           "CSupport (local)",
+           "CSInc2017!"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Active Directory domain: glendale.local (NetBIOS: GLENDALE)"
+        },
+        {
+         "type": "p",
+         "text": "GLN-VHOST2022 is not domain-joined (workgroup) — sign in with the local CSupport account. iDRAC details: Confirm with Manager."
+        },
+        {
+         "type": "sub",
+         "text": "Active Directory Synchronization"
+        },
+        {
+         "type": "p",
+         "text": "AD sync (Entra Connect) is not used by this club. Microsoft 365 accounts are managed in the cloud."
+        },
+        {
+         "type": "sub",
+         "text": "Redirected / User Folders"
+        },
+        {
+         "type": "p",
+         "text": "Redirected folders are active and stored at \\\\DC-01\\private$."
+        },
+        {
+         "type": "sub",
+         "text": "Jonas / Application Server"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server",
+           "Jonas UNC",
+           "Jonas Username",
+           "Jonas Password"
+          ],
+          [
+           "DC-01",
+           "\\\\DC-01\\Jonas\\GJCWIN",
+           "CSUPPORT",
+           "SUPCSI"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "GGGolf (tee sheet / booking) runs on SQL-01 (10.0.0.12)."
+        },
+        {
+         "type": "sub",
+         "text": "Router / Firewall"
+        },
+        {
+         "type": "p",
+         "text": "Glendale's gateway is a UniFi Dream Machine Pro (GLN-UDMPro) in the Switch Room. The UDM Pro, the Cart Barn bridge and the access points are managed in the UniFi console (Ubiquiti Site Manager, https://unifi.ui.com). Ask your manager for the credentials."
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Device",
+           "IP",
+           "MAC",
+           "Location"
+          ],
+          [
+           "GLN-UDMPro (UniFi Dream Machine Pro)",
+           "10.0.0.1",
+           "62:22:32:96:75:4A",
+           "Switch Room"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "LAN subnet: 10.0.0.0/21 (255.255.248.0)"
+        },
+        {
+         "type": "sub",
+         "text": "Switches"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Host Name",
+           "Model",
+           "IP",
+           "MAC",
+           "Serial",
+           "Location"
+          ],
+          [
+           "GLN-SW01-AR48GPOE",
+           "Aruba Instant On 1830 48G 24p PoE (JL815A)",
+           "10.0.0.241",
+           "A0:A0:01:CE:9D:40",
+           "VN2BKYG1XB",
+           "Switch Room"
+          ],
+          [
+           "GLN-SW02-AR24GPOE",
+           "Aruba Instant On 1830 24G 12p PoE (JL813A)",
+           "10.0.0.242",
+           "A0:A0:01:B3:B2:80",
+           "VN33KYD4FR",
+           "Switch Room"
+          ],
+          [
+           "GLN-SW03-1830-8G",
+           "Aruba Instant On 1830 8G (JL810A)",
+           "10.0.0.243",
+           "0C:97:5F:5C:92:A0",
+           "VN44KY90RV",
+           "Proshop Office"
+          ],
+          [
+           "D-Link",
+           "D-Link DGS-1100-24P",
+           "—",
+           "—",
+           "—",
+           "Switch Room"
+          ],
+          [
+           "Juniper",
+           "Juniper EX3300",
+           "—",
+           "—",
+           "—",
+           "Switch Room"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Aruba Instant On switches: username CSupport, password Confirm with Manager."
+        },
+        {
+         "type": "sub",
+         "text": "UniFi Devices (Bridge, Cart Barn Switch, Access Points)"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Name",
+           "Type",
+           "IP",
+           "Uplink",
+           "Location"
+          ],
+          [
+           "GLN-UDMPro",
+           "Gateway",
+           "10.0.0.1",
+           "Telus WAN",
+           "Switch Room"
+          ],
+          [
+           "PTP-CH-CartBarn",
+           "Point-to-point bridge",
+           "10.0.1.61",
+           "Clubhouse ↔ Cart Barn",
+           "—"
+          ],
+          [
+           "SW-CartBarnCeiling",
+           "UniFi switch",
+           "10.0.1.46",
+           "PTP-CH-CartBarn port 1",
+           "Cart Barn ceiling"
+          ],
+          [
+           "AP-AdminOffice",
+           "Access point",
+           "10.0.1.86",
+           "Wired",
+           "Admin Office"
+          ],
+          [
+           "AP-BanquetArea",
+           "Access point",
+           "10.0.1.87",
+           "Wired",
+           "Banquet Area"
+          ],
+          [
+           "AP-Lounge",
+           "Access point",
+           "10.0.1.62",
+           "Wired",
+           "Lounge"
+          ],
+          [
+           "AP-Proshop",
+           "Access point",
+           "10.0.1.56",
+           "Wired",
+           "Proshop"
+          ],
+          [
+           "AP-ProshopExterior",
+           "Access point",
+           "10.0.1.67",
+           "Wired (Fast Ethernet)",
+           "Proshop exterior"
+          ],
+          [
+           "AP-Greens",
+           "Access point",
+           "10.0.1.91",
+           "Wired",
+           "Greens"
+          ],
+          [
+           "AP-DrivingRange",
+           "Access point",
+           "10.0.1.70",
+           "Via DrivingRangeAP",
+           "Driving range (offline Nov 2026)"
+          ],
+          [
+           "AP-TagmarshalStaging",
+           "Access point",
+           "10.0.1.89",
+           "SW-CartBarnCeiling port 5",
+           "Cart Barn — Tagmarshal (offline Nov 2026)"
+          ],
+          [
+           "AP-TagmarshalBarn2",
+           "Access point",
+           "10.0.1.68",
+           "Mesh via AP-TagmarshalStaging",
+           "Cart Barn — Tagmarshal (offline Nov 2026)"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The Cart Barn is connected to the Clubhouse by the PTP-CH-CartBarn wireless bridge; SW-CartBarnCeiling sits behind it and feeds the Tagmarshal access points."
+        },
+        {
+         "type": "sub",
+         "text": "Wi-Fi"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "SSID",
+           "Passphrase",
+           "Domain Access"
+          ],
+          [
+           "Glendale Private",
+           "NHDqZJK5",
+           "Yes"
+          ],
+          [
+           "Glendale Guest",
+           "Open",
+           "No"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "VLANs"
+        },
+        {
+         "type": "p",
+         "text": "Found in UniFi network settings."
+        },
+        {
+         "type": "sub",
+         "text": "ISP / Internet"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Provider",
+           "Account #",
+           "Contact #",
+           "Type",
+           "Static IP"
+          ],
+          [
+           "Telus",
+           "2709083 / CSID 1476880",
+           "1-800-361-3311",
+           "Fiber, static",
+           "204.191.242.74 (block .74–.76, gateway 204.191.242.73, /29)"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Public Website / DNS Domain"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Domain",
+           "Registrar",
+           "Website / Member Site Hosting",
+           "Email"
+          ],
+          [
+           "theglendale.com",
+           "GoDaddy (account PIN 8310)",
+           "Jonas",
+           "Microsoft 365"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "GoDaddy login on file from the previous provider's intake: 77840913 / Ek0qhwB7UE66_84yjWha."
+        },
+        {
+         "type": "sub",
+         "text": "Phone System"
+        },
+        {
+         "type": "p",
+         "text": "Not managed by Club Support."
+        },
+        {
+         "type": "sub",
+         "text": "Cameras"
+        },
+        {
+         "type": "p",
+         "text": "Not managed by Club Support."
+        },
+        {
+         "type": "sub",
+         "text": "Cable / TV"
+        },
+        {
+         "type": "p",
+         "text": "Shaw / Rogers"
+        },
+        {
+         "type": "sub",
+         "text": "Server Room Locations"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Switch Room — GLN-UDMPro, GLN-VHOST2022 (Dell PowerEdge T640), GLN-SW01, GLN-SW02, D-Link DGS-1100-24P, Juniper EX3300.",
+          "Proshop Office — GLN-SW03.",
+          "Cart Barn — SW-CartBarnCeiling and the Cart Barn end of PTP-CH-CartBarn."
+         ]
+        }
+       ]
+      },
+      {
+       "tab": "VPN",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "Server Info"
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Server Address",
+           "Type",
+           "Pre-Shared Key",
+           "IP Range",
+           "Authentication"
+          ],
+          [
+           "204.191.242.74",
+           "L2TP/IPsec (UniFi UDM Pro)",
+           "Club2323!",
+           "192.168.200.x (29 usable hosts)",
+           "RADIUS on DC-01"
+          ]
+         ]
+        },
+        {
+         "type": "p",
+         "text": "VPN clients use DC-01 (10.0.0.11) for DNS. This VPN is required when connecting to the terminal server (RD-01) or an office PC from off-site."
+        },
+        {
+         "type": "sub",
+         "text": "Granting Access"
+        },
+        {
+         "type": "p",
+         "text": "Add the user to the \"VPN Users\" security group in Active Directory. Authentication is handled by RADIUS on DC-01 using the user's domain credentials."
+        },
+        {
+         "type": "sub",
+         "text": "Glendale L2TP VPN Setup (Windows built-in client)"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Go to Settings → Network & Internet → VPN → Add VPN."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Fill in the connection using the table below, then click Save."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Click Connect and enter the user's domain username and password."
+        },
+        {
+         "type": "table",
+         "rows": [
+          [
+           "Field",
+           "Value"
+          ],
+          [
+           "VPN provider",
+           "Windows (built-in)"
+          ],
+          [
+           "Connection name",
+           "Glendale VPN"
+          ],
+          [
+           "Server name or address",
+           "204.191.242.74"
+          ],
+          [
+           "VPN type",
+           "L2TP/IPsec with pre-shared key"
+          ],
+          [
+           "Pre-shared key",
+           "Club2323!"
+          ],
+          [
+           "Type of sign-in info",
+           "User name and password"
+          ],
+          [
+           "User name",
+           "the user's domain username"
+          ]
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Troubleshooting"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Authentication fails: confirm the user is in the \"VPN Users\" AD group and that the RADIUS service on DC-01 is running.",
+          "Connected but can't reach servers by name: confirm the VPN adapter is using 10.0.0.11 for DNS.",
+          "VPN setup fails on the PC: uninstall the WAN Miniports in Device Manager, reboot the device, and retry."
+         ]
+        }
+       ]
+      },
+      {
+       "tab": "RDP",
+       "blocks": [
+        {
+         "type": "sub",
+         "text": "RDP (Remote Desktop)"
+        },
+        {
+         "type": "sub",
+         "text": "Terminal Server"
+        },
+        {
+         "type": "p",
+         "text": "Glendale has a terminal server, RD-01 (10.0.0.13). Staff working remotely connect to the VPN first, then RDP to RD-01 with their domain account."
+        },
+        {
+         "type": "sub",
+         "text": "Before You Start — Enable RDP on an Office PC"
+        },
+        {
+         "type": "p",
+         "text": "For users who connect to their own office PC instead of the terminal server: while logged into the CSupport account on the office device, open Remote Desktop settings and enable RDP access. Add the user's account to the list of users allowed to remotely access the PC (check the relevant security group as well)."
+        },
+        {
+         "type": "p",
+         "text": "To create a saved shortcut, open Remote Desktop Connection, enter the device's IP address (from cmd → ipconfig), and save the .rdp shortcut to the desktop."
+        },
+        {
+         "type": "sub",
+         "text": "RDP Setup Checklist"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The terminal server name (RD-01) or the user's office computer name / IP address.",
+          "VPN access — required for remote (off-site) connections. See VPN.docx for Glendale's L2TP setup.",
+          "Remote Desktop access is enabled on the target computer, and the user is allowed to sign in remotely (check security groups).",
+          "Sleep/hibernate is disabled on the office computer so it stays reachable.",
+          "The user's domain username and password."
+         ]
+        },
+        {
+         "type": "sub",
+         "text": "Making the Connection"
+        },
+        {
+         "type": "step",
+         "num": 1,
+         "text": "Confirm the user is connected to the Glendale VPN (for off-site connections)."
+        },
+        {
+         "type": "step",
+         "num": 2,
+         "text": "Verify the target computer is online by pinging its name or IP address."
+        },
+        {
+         "type": "step",
+         "num": 3,
+         "text": "Open Remote Desktop Connection on the user's home computer (Windows key + R, type mstsc, press Enter)."
+        },
+        {
+         "type": "step",
+         "num": 4,
+         "text": "Enter RD-01 (or 10.0.0.13), or the office computer name."
+        },
+        {
+         "type": "step",
+         "num": 5,
+         "text": "Enter the user's domain username (GLENDALE\\username) and password when prompted."
+        },
+        {
+         "type": "step",
+         "num": 6,
+         "text": "Accept the security warning to continue connecting."
+        },
+        {
+         "type": "step",
+         "num": 7,
+         "text": "Once connected, verify the user can reach their network drives, Jonas / applications, and any other required resources."
+        },
+        {
+         "type": "step",
+         "num": 8,
+         "text": "To save a shortcut for next time: open RDC, enter the server name and username, click Show Options, choose Save As, and save the .rdp file to the desktop — double-click it later to reconnect automatically."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

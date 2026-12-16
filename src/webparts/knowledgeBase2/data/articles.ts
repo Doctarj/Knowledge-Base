@@ -1,3 +1,4 @@
+/* eslint-disable max-lines */
 // Knowledge Base articles: policies, security, patching & maintenance, server guides, tools, process playbooks, client templates.
 // Sourced from team emails (see each article's source and updated date). Rendered with the client DocBlock renderer.
 import type { DocBlock } from './types';
@@ -234,7 +235,7 @@ export const ARTICLES: KbArticle[] = [
      ],
      [
       "GeoPolicy-Exclusions group not found",
-      "Do not create it. Escalate to your team lead for tenant setup."
+      "The tenant has not been set up yet. See \"GeoPolicy-Exclusions Group Setup\" or escalate to your team lead."
      ],
      [
       "PIM option not visible",
@@ -1631,6 +1632,422 @@ export const ARTICLES: KbArticle[] = [
    {
     "type": "p",
     "text": "Watch the Everything filter during the first third of your shift. Clients sometimes add urgent or unrelated requests to an existing ticket; if its technician has not started yet, the reply could sit unnoticed for hours. If something needs immediate attention, step in or get it in front of someone who can help."
+   }
+  ]
+ },
+ {
+  "id": "quickbooks-inventory",
+  "section": "playbooks",
+  "icon": "🧾",
+  "title": "QuickBooks Product Codes, Inventory & Invoicing",
+  "summary": "Use the same QB product code from purchase to invoice; invoice only received inventory; switch codes by our cost.",
+  "source": "Alona Taratuta, Accounting (sent to the team 2026-11-02)",
+  "updated": "2026-11-02",
+  "blocks": [
+   {
+    "type": "note",
+    "text": "QuickBooks (QB) tracks inventory by product code. The code used when an item is purchased must be exactly the same code used when it is sold to the client. A different code creates inventory discrepancies even if the product is the same."
+   },
+   {
+    "type": "sub",
+    "text": "1. Switch product codes"
+   },
+   {
+    "type": "p",
+    "text": "Three codes, chosen by Club Support’s purchase cost before tax, not by the price we charge the client:"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Code",
+      "Our purchase cost"
+     ],
+     [
+      "111SWITCH-$0-$500",
+      "Less than $500"
+     ],
+     [
+      "111SWITCH-$500-$1000",
+      "$500 to $1,000"
+     ],
+     [
+      "111SWITCH-$1000-$UP",
+      "Over $1,000"
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "2. Invoice only purchased and received inventory"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Sell only products that have been purchased and received into inventory in QB.",
+     "Before issuing a client invoice, check which product code was used for the purchase and use the same one."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If the client must be invoiced before the products arrive, do not issue the invoice yourself. Contact Tania or Alona. They will issue a deposit invoice, convert the estimate into the final invoice once everything is received, and apply the deposit against it. This keeps inventory, HST/income tax reporting and CRA compliance correct."
+   },
+   {
+    "type": "sub",
+    "text": "3. Old estimates"
+   },
+   {
+    "type": "p",
+    "text": "Estimates created with the previous product codes must not be converted to invoices by you. Ask Tania or Alona; they prepare the invoice with the new codes and give it to you to send."
+   },
+   {
+    "type": "sub",
+    "text": "4. CSMS ↔ QuickBooks reconciliation"
+   },
+   {
+    "type": "p",
+    "text": "CSMS inventory is reconciled against QB, and every discrepancy has to be investigated. To avoid that:"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Enter every purchase order in CSMS.",
+     "Assign the correct client to each order.",
+     "Select the correct QB product code.",
+     "Use the same code throughout purchasing, receiving and invoicing.",
+     "Enter all inventory information accurately and consistently."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "5. Office use vs. resale"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Items for Club Support’s own use: not entered into inventory, whatever their size or value.",
+     "Items bought for resale without a client yet: enter them into inventory with the right QB code, and assign them to Club Support in CSMS until the client is known."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "What decides it is the intended use, not size, cost or whether a client is assigned. See also \"Purchasing Requests\"."
+   }
+  ]
+ },
+ {
+  "id": "technician-onboarding",
+  "section": "policies",
+  "icon": "🎓",
+  "title": "New Technician Training & Onboarding Program",
+  "summary": "5-week program: orientation, shadowing, guided work, solo site visits, sign-off competencies.",
+  "source": "Cameron Gray, Service Manager (Onboarding and Training for Technicians.docx, 2026-08-11)",
+  "updated": "2026-08-11",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Gives new technicians a structured introduction to the company, our clubs, our processes and the environments we work in. Senior technicians guide, coach and give feedback while evaluating technical ability, communication, professionalism, problem solving and independence. Goal: the technician can confidently attend customer sites, work with key personnel, troubleshoot common issues, follow company procedures and escalate appropriately."
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Stage",
+      "Timeline",
+      "Focus"
+     ],
+     [
+      "1",
+      "Weeks 1–2",
+      "Company, club & process orientation"
+     ],
+     [
+      "2",
+      "Weeks 1–2 (overlaps stage 1)",
+      "Shadowing & practical technical training"
+     ],
+     [
+      "3",
+      "Weeks 3–4",
+      "Guided independent work"
+     ],
+     [
+      "4",
+      "Week 5",
+      "Independent site visits & evaluation"
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Stage 1 — Company, club & process orientation"
+   },
+   {
+    "type": "p",
+    "text": "Understand not only how to complete a task but why it is done and how it affects the customer."
+   },
+   {
+    "type": "list",
+    "items": [
+     "How clubs work: General Management, Controllers/Accounting, Head Pros/Golf Ops, Food & Beverage, Executive Chefs, Golf Course Superintendents, Facilities, Admin staff, Department heads, Membership. How IT issues affect each.",
+     "Key contacts: who to contact at each site, who can approve work or changes, who handles which issues, when to escalate, professional boundaries.",
+     "Navigating sites: location, access, parking, check-in, who to report to, server rooms and network equipment, where equipment is stored, site security and unique procedures (e.g. check-in at Hamilton Golf & Country Club or Hamilton Cricket Club).",
+     "Computer deployment & PXE: preparing workstations, imaging and provisioning, standard configurations, naming, post-deployment configuration, verification, documenting the handover.",
+     "CSMS: creating and reviewing tickets, reading ticket history, recording work, updating status, documenting unresolved issues, escalating. Accurate documentation is part of technical support, not admin work."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Stage 2 — Shadowing & practical training"
+   },
+   {
+    "type": "list",
+    "items": [
+     "Shadowing: preparing for a visit, reviewing tickets before arriving, scoping an issue, systematic troubleshooting, documenting, managing time, knowing when to escalate. Seniors explain the reasoning behind decisions.",
+     "Cabling: running, routing and terminating cables, keystone jacks, testing, finding faults, labelling, patch panels, racks, documenting. Work must be neat, safe and maintainable by another technician.",
+     "Server rooms & network equipment: racks, patch panels, switches, routers/firewalls, servers, UPS, wireless, telecom equipment. Understand the purpose; do not modify critical infrastructure during initial training.",
+     "Customer introductions & site tours with key contacts.",
+     "Basic troubleshooting — printers (connectivity, queues, drivers, configuration, hardware vs software), network & cabling (disconnected or faulty cables, connectivity tests, switch ports), phones (handsets, connectivity, PoE, extension/config, when to escalate), workstations (hardware, network, logins, peripherals, software). Aim for a repeatable process, not memorized fixes.",
+     "Computer setup with a senior: prepare, connect, deploy, configure, verify connectivity, confirm applications and services, test peripherals, document, confirm ready for the user."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Stage 3 — Guided independent work"
+   },
+   {
+    "type": "p",
+    "text": "The new technician leads: reviews tickets, plans the day, chooses the approach, communicates with customers, does and documents the work, decides when to escalate. Seniors stay available but let them try first. Mistakes are learning opportunities if safe procedures are followed and communicated. Seniors assess decision-making (logic, root cause, prioritizing, staying calm, clear communication) and record strengths and development areas to decide any extra training."
+   },
+   {
+    "type": "sub",
+    "text": "Stage 4 — Independent site visits & evaluation"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Review the ticket before attending."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Prepare tools and equipment."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Arrive on time."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Follow site-specific check-in."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Work with the right customer contact."
+   },
+   {
+    "type": "step",
+    "num": 6,
+    "text": "Troubleshoot and resolve where possible."
+   },
+   {
+    "type": "step",
+    "num": 7,
+    "text": "Escalate appropriately."
+   },
+   {
+    "type": "step",
+    "num": 8,
+    "text": "Document the work."
+   },
+   {
+    "type": "step",
+    "num": 9,
+    "text": "Update the CSMS ticket."
+   },
+   {
+    "type": "step",
+    "num": 10,
+    "text": "Tell the customer the outcome."
+   },
+   {
+    "type": "p",
+    "text": "Success is not solving everything alone; it is knowing when and how to escalate. Customer feedback (professionalism, communication, punctuality, attitude, confidence, explanations, responsiveness) is one input. At the end of week 5 there is a formal review meeting with management/senior staff covering performance and the technician’s own feedback on the program."
+   },
+   {
+    "type": "sub",
+    "text": "Sign-off competencies"
+   },
+   {
+    "type": "table",
+    "rows": [
+     [
+      "Competency",
+      "Required outcome"
+     ],
+     [
+      "Customer communication",
+      "Communicates professionally with customers"
+     ],
+     [
+      "Site navigation",
+      "Navigates common customer locations independently"
+     ],
+     [
+      "Site procedures",
+      "Understands site-specific check-in and access"
+     ],
+     [
+      "CSMS",
+      "Manages and documents tickets effectively"
+     ],
+     [
+      "Computer deployment",
+      "Performs standard workstation setup"
+     ],
+     [
+      "Cabling",
+      "Understands basic installation and termination"
+     ],
+     [
+      "Troubleshooting",
+      "Follows a structured process"
+     ],
+     [
+      "Documentation",
+      "Writes clear, useful technical notes"
+     ],
+     [
+      "Escalation",
+      "Knows when and how to ask for help"
+     ],
+     [
+      "Time management",
+      "Manages assigned work effectively"
+     ],
+     [
+      "Professionalism",
+      "Represents the company appropriately"
+     ],
+     [
+      "Independence",
+      "Does routine site work with limited supervision"
+     ]
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "After onboarding"
+   },
+   {
+    "type": "p",
+    "text": "Training continues: advanced networking, server administration, cybersecurity, Microsoft technologies, cloud, VoIP, wireless, hardware deployment, backup and DR, security systems, advanced troubleshooting, customer service, documentation standards. After each onboarding cycle management reviews what worked, what didn’t and what to change, and updates this program."
+   }
+  ]
+ },
+ {
+  "id": "geopolicy-group-setup",
+  "section": "security",
+  "icon": "🧱",
+  "title": "GeoPolicy-Exclusions Group Setup (per tenant)",
+  "summary": "One-time tenant setup: create GeoPolicy-Exclusions, exclude it from the Geo-Block CA policy, enable PIM.",
+  "source": "Nikolas Kita, Systems Administrator (GeoPolicy-Setup-Instructions.docx, 2026-03-19)",
+  "updated": "2026-03-19",
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Every client tenant needs a security group named GeoPolicy-Exclusions, excluded from the geo-block Conditional Access policy and with PIM enabled. Done once per tenant; after that, travel exclusions are scheduled on the group (see \"Geo-Exclusion Requests\"), and users are added and removed automatically."
+   },
+   {
+    "type": "sub",
+    "text": "Part 1 — Create the group and add it to the CA policy"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Sign in at entra.microsoft.com with an admin account."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Identity → Groups → All groups → + New group."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Group type: Security. Name: GeoPolicy-Exclusions. Description: \"Users temporarily excluded from the geo restriction Conditional Access policy for approved travel\". Membership type: Assigned. Leave the rest as default and click Create."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Protection → Conditional Access → Policies. Open \"Geo-Block Canada\" (or the policy with \"Geo\" in the name; confirm with the team before proceeding)."
+   },
+   {
+    "type": "step",
+    "num": 5,
+    "text": "Users → Exclude → Select excluded users and groups → GeoPolicy-Exclusions → Select."
+   },
+   {
+    "type": "step",
+    "num": 6,
+    "text": "Save. Do not change any other settings in the CA policy; only the Exclude section."
+   },
+   {
+    "type": "sub",
+    "text": "Part 2 — Enable PIM on the group"
+   },
+   {
+    "type": "step",
+    "num": 1,
+    "text": "Identity → Groups → All groups → open GeoPolicy-Exclusions."
+   },
+   {
+    "type": "step",
+    "num": 2,
+    "text": "Open Privileged Identity Management in the group menu (scroll down or look under Activity)."
+   },
+   {
+    "type": "step",
+    "num": 3,
+    "text": "Click Enable PIM and confirm with Yes."
+   },
+   {
+    "type": "step",
+    "num": 4,
+    "text": "Verify you see the \"Eligible assignments\" and \"Active assignments\" tabs."
+   },
+   {
+    "type": "note",
+    "text": "If the \"Enable PIM\" button still shows after refreshing, it is a known Microsoft UI bug. If the assignment tabs are visible, setup is complete."
+   },
+   {
+    "type": "sub",
+    "text": "Completion checklist"
+   },
+   {
+    "type": "list",
+    "items": [
+     "GeoPolicy-Exclusions security group created.",
+     "Group excluded from the Geo-Block Canada CA policy.",
+     "PIM enabled (Eligible/Active assignment tabs visible).",
+     "Tenant name and notes logged and reported to the team."
+    ]
+   },
+   {
+    "type": "sub",
+    "text": "Stop and contact the team if"
+   },
+   {
+    "type": "list",
+    "items": [
+     "The Geo-Block CA policy cannot be found or has a different name.",
+     "PIM is not available in the tenant.",
+     "Errors appear when saving the CA policy or enabling PIM.",
+     "The group already exists with a different configuration."
+    ]
    }
   ]
  }
